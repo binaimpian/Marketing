@@ -1,0 +1,253 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Katalog Rumah</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,800;1,700;1,800&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#203A68;--blue:#2B55A0;--deep:#14264A;--gold:#F5B82E;--sand:#C1925A;--cream:#F7F3EA;--ink:#3A4C70}
+body{font-family:Poppins,sans-serif;color:var(--navy);background:#ddd}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:#fff;page-break-after:always}
+.pad{padding:16mm 15mm}
+h2{font-weight:800;font-size:30pt;line-height:1.05}
+.eyebrow{font-size:9pt;font-weight:700;letter-spacing:3px;color:var(--sand);text-transform:uppercase}
+.serif{font-family:'Playfair Display',serif;font-style:italic}
+.pno{position:absolute;bottom:9mm;right:15mm;font-size:8pt;color:#9aa3b5;letter-spacing:2px}
+.brandfoot{position:absolute;bottom:9mm;left:15mm;font-size:8pt;color:#9aa3b5;letter-spacing:2px;font-weight:600}
+/* cover */
+.cover{background:linear-gradient(165deg,var(--blue) 0%,var(--navy) 55%,var(--deep) 100%);color:#fff}
+.cover .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:10mm 10mm}
+.cover .logo{position:absolute;top:18mm;left:50%;transform:translateX(-50%);width:52mm}
+.cover .t{position:absolute;top:70mm;width:100%;text-align:center}
+.cover .t .k{font-size:11pt;letter-spacing:6px;color:var(--gold);font-weight:700}
+.cover .t h1{font-size:54pt;font-weight:900;line-height:.95;margin-top:4mm}
+.cover .t .s{font-family:'Playfair Display';font-style:italic;font-size:22pt;color:#FFD86B;margin-top:3mm}
+.cover .house{position:absolute;bottom:34mm;left:10mm;right:10mm}
+.cover .yr{position:absolute;bottom:14mm;width:100%;text-align:center;font-size:9pt;letter-spacing:4px;color:rgba(255,255,255,.7);font-weight:600}
+/* intro */
+.intro p{font-size:10.5pt;line-height:1.7;color:var(--ink);margin-top:5mm;max-width:150mm}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin-top:10mm}
+.card{background:var(--cream);border-radius:5mm;padding:7mm}
+.card .i{width:12mm;height:12mm;border-radius:50%;background:var(--navy);color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13pt}
+.card b{display:block;font-size:12pt;margin-top:4mm}
+.card span{font-size:9pt;color:var(--ink);line-height:1.6;display:block;margin-top:1.5mm}
+.incl{margin-top:10mm;background:var(--navy);color:#fff;border-radius:5mm;padding:8mm 9mm}
+.incl h3{font-size:13pt;font-weight:800;color:var(--gold)}
+.incl ul{list-style:none;columns:2;margin-top:4mm;font-size:9.5pt;line-height:2}
+.incl li:before{content:"✓ ";color:var(--gold);font-weight:800}
+/* index */
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:7mm}
+.idx .m{border:1px solid #e6e1d4;border-radius:5mm;overflow:hidden}
+.idx .m .im{background:linear-gradient(180deg,#DCE8F7,#F7F3EA)}
+.idx .m .tx{padding:4mm 5mm}
+.idx .m .tx b{font-size:13pt}.idx .m .tx span{display:block;font-size:8.5pt;color:var(--ink)}
+.idx .m .tx i{display:block;margin-bottom:1mm;font-style:normal;font-size:8pt;font-weight:700;color:var(--sand);letter-spacing:2px}
+table.cmp{width:100%;border-collapse:collapse;margin-top:6mm;font-size:9pt}
+.cmp th{background:var(--navy);color:#fff;font-weight:700;padding:3mm;text-align:center;font-size:8.5pt;letter-spacing:1px}
+.cmp th:first-child{text-align:left;border-radius:3mm 0 0 0}.cmp th:last-child{border-radius:0 3mm 0 0}
+.cmp td{padding:1.9mm 3mm;text-align:center;border-bottom:1px solid #eee6d6;color:var(--ink)}
+.cmp td:first-child{text-align:left;font-weight:600;color:var(--navy)}
+.cmp tr:nth-child(even) td{background:var(--cream)}
+/* model page */
+.model .hero{height:118mm;background:linear-gradient(180deg,#CFE0F5 0%,#EEF3FA 60%,var(--cream) 100%);position:relative}
+.model .hero svg{position:absolute;bottom:0;left:0;width:100%}
+.model .num{position:absolute;top:12mm;left:15mm;font-family:'Playfair Display';font-style:italic;font-weight:800;font-size:44pt;color:rgba(32,58,104,.15)}
+.model .badge{position:absolute;top:14mm;right:15mm;background:var(--navy);color:#fff;font-size:8pt;font-weight:700;letter-spacing:2px;padding:2mm 4mm;border-radius:10mm}
+.model .body{padding:9mm 15mm 0}
+.model .nm{display:flex;justify-content:space-between;align-items:flex-end}
+.model .nm h2{font-size:32pt}
+.model .nm .serif{font-size:13pt;color:var(--sand);margin-top:1mm}
+.chips{display:flex;gap:3mm;margin-top:6mm}
+.chip{flex:1;background:var(--cream);border-radius:3.5mm;padding:3.5mm;text-align:center}
+.chip b{display:block;font-size:16pt;font-weight:800}.chip span{font-size:7.5pt;letter-spacing:1px;color:var(--ink);font-weight:600}
+.two{display:grid;grid-template-columns:1.05fr 1fr;gap:8mm;margin-top:7mm}
+.two h4{font-size:9pt;letter-spacing:2px;font-weight:700;color:var(--sand);margin-bottom:3mm}
+.feat{list-style:none;font-size:9.5pt;line-height:1.95;color:var(--ink)}
+.feat li:before{content:"";display:inline-block;width:2mm;height:2mm;background:var(--gold);border-radius:50%;margin-right:3mm;vertical-align:middle}
+.plan{border:1px solid #e6e1d4;border-radius:4mm;padding:3mm;background:#fff}
+.price{margin-top:6mm;display:flex;align-items:center;justify-content:space-between;background:var(--navy);color:#fff;border-radius:4mm;padding:5mm 7mm}
+.price small{font-size:8pt;letter-spacing:2px;color:#FFD86B;font-weight:600}
+.price b{display:block;font-size:22pt;font-weight:800}
+.price .cta{background:var(--gold);color:var(--navy);font-weight:800;font-size:9.5pt;padding:3mm 5mm;border-radius:10mm}
+.note{font-size:7pt;color:#9aa3b5;margin-top:2.5mm}
+/* process */
+.steps{margin-top:10mm;position:relative}
+.steps:before{content:"";position:absolute;left:7mm;top:5mm;bottom:5mm;width:.6mm;background:var(--gold)}
+.st{display:flex;gap:7mm;margin-bottom:7mm;position:relative}
+.st .n{flex:none;width:14mm;height:14mm;border-radius:50%;background:var(--navy);color:var(--gold);font-weight:800;font-size:14pt;display:flex;align-items:center;justify-content:center;border:1mm solid #fff}
+.st b{font-size:12.5pt}.st span{display:block;font-size:9.5pt;color:var(--ink);line-height:1.6;margin-top:1mm}
+.team{position:absolute;bottom:0;left:0;right:0;height:92mm;background:var(--cream)}
+.team img{position:absolute;bottom:0;height:86mm}
+.team .cap{position:absolute;right:15mm;top:14mm;text-align:right;width:70mm}
+.team .cap b{font-size:16pt;font-weight:800;display:block;line-height:1.2}
+.team .cap span{font-size:9pt;color:var(--ink)}
+/* back */
+.back{background:linear-gradient(165deg,var(--navy),var(--deep));color:#fff;text-align:center}
+.back .logo{width:60mm;margin:30mm auto 0;display:block}
+.back h2{font-size:34pt;margin-top:16mm;line-height:1.1}
+.back .serif{font-size:16pt;color:#FFD86B;margin-top:3mm}
+.back .c{margin:14mm auto 0;width:130mm;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:5mm;padding:8mm;text-align:left;font-size:11pt;line-height:2.1}
+.back .c b{color:var(--gold);display:inline-block;width:32mm;font-size:9pt;letter-spacing:2px}
+.back .btn{display:inline-block;margin-top:12mm;background:var(--gold);color:var(--navy);font-weight:800;font-size:13pt;padding:4mm 10mm;border-radius:12mm}
+.ph{background:rgba(245,184,46,.25);border-radius:1mm;padding:0 1mm}
+.back .ph{background:rgba(245,184,46,.2)}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="page cover"><div class="grid"></div>
+<img class="logo" src="logo.svg">
+<div class="t"><div class="k">KATALOG REKAAN RUMAH</div><h1>BINA RUMAH<br>IMPIAN ANDA</h1><div class="s">di atas tanah sendiri</div></div>
+<div class="house" id="coverHouse"></div>
+<div class="yr">EDISI 2027 · BINA IMPIAN EMPIRE</div>
+</section>
+
+<!-- 2 INTRO -->
+<section class="page intro"><div class="pad">
+<div class="eyebrow">Kenapa Bina Impian Empire</div>
+<h2>Rumah anda,<br>cara anda.</h2>
+<p>Anda dah ada tanah, atau sedang merancang? Kami bantu dari lakaran pertama sampai kunci di tangan. Pilih rekaan dari katalog ini atau ubah suai ikut keperluan keluarga anda, dengan bajet yang jelas dari awal.</p>
+<div class="cards">
+ <div class="card"><div class="i">1</div><b>Rekaan fleksibel</b><span>Setiap model boleh diubah suai: tambah bilik, besarkan dapur, tukar fasad.</span></div>
+ <div class="card"><div class="i">2</div><b>Harga telus</b><span>Sebut harga terperinci sebelum mula. Tiada kos tersembunyi.</span></div>
+ <div class="card"><div class="i">3</div><b>Urus dari A–Z</b><span>Pelan, permit PBT, pembinaan dan serahan kunci, semua kami uruskan.</span></div>
+ <div class="card"><div class="i">4</div><b>Team yang dekat</b><span>Seorang pegawai khas untuk anda, update progres sepanjang pembinaan.</span></div>
+</div>
+<div class="incl"><h3>Pakej termasuk*</h3><ul>
+ <li>Pelan arkitek & struktur</li><li>Kelulusan pelan PBT</li>
+ <li>Kerja tanah & asas</li><li>Pendawaian & paip</li>
+ <li>Jubin & cat siap</li><li>Pintu, tingkap & grill</li>
+ <li>Kabinet dapur asas</li><li>Pemantauan tapak</li>
+</ul></div>
+<div class="note">*Senarai contoh. Sila sahkan skop pakej sebenar dengan pegawai kami.</div>
+</div><div class="brandfoot">BINA IMPIAN EMPIRE</div><div class="pno">02</div></section>
+
+<!-- 3 INDEX -->
+<section class="page"><div class="pad">
+<div class="eyebrow">Koleksi 2027</div>
+<h2>4 rekaan pilihan</h2>
+<div class="idx" id="idx"></div><table class="cmp" id="cmp"></table>
+</div><div class="brandfoot">BINA IMPIAN EMPIRE</div><div class="pno">03</div></section>
+
+<div id="models"></div>
+
+<!-- PROCESS -->
+<section class="page"><div class="pad">
+<div class="eyebrow">Proses kami</div>
+<h2>5 langkah ke<br>rumah impian</h2>
+<div class="steps">
+ <div class="st"><div class="n">1</div><div><b>Konsultasi percuma</b><span>Ceritakan impian, bajet dan lokasi tanah anda kepada pegawai kami.</span></div></div>
+ <div class="st"><div class="n">2</div><div><b>Pilih rekaan & sebut harga</b><span>Pilih model katalog atau ubah suai. Terima sebut harga terperinci.</span></div></div>
+ <div class="st"><div class="n">3</div><div><b>Pelan & kelulusan</b><span>Kami sediakan pelan dan uruskan permohonan kelulusan PBT.</span></div></div>
+ <div class="st"><div class="n">4</div><div><b>Pembinaan</b><span>Kerja bermula. Update progres berkala terus ke telefon anda.</span></div></div>
+ <div class="st"><div class="n">5</div><div><b>Serah kunci</b><span>Pemeriksaan akhir bersama anda, kemudian rumah sedia diduduki.</span></div></div>
+</div></div>
+<div class="team">
+ <img src="IMG_1760.png" style="left:6mm"><img src="IMG_1852.png" style="left:30mm"><img src="IMG_1960.png" style="left:56mm;height:82mm">
+ <div class="cap"><b>Team kami sedia<br>bantu anda.</b><span>Jumpa kami di pejabat atau minta kami datang ke tapak anda.</span></div>
+</div><div class="pno">08</div></section>
+
+<!-- BACK -->
+<section class="page back">
+<img class="logo" src="logo.svg">
+<h2>Jom mulakan<br>rumah impian anda.</h2>
+<div class="serif">Konsultasi pertama percuma.</div>
+<div class="c">
+ <div><b>WHATSAPP</b>014-799 2354</div>
+ <div><b>ALAMAT</b><span class="ph">[Alamat pejabat]</span></div>
+ <div><b>INSTAGRAM</b><span class="ph">[@akaun_ig]</span></div>
+ <div><b>WAKTU</b><span class="ph">[Isnin–Sabtu, 9 pg – 6 ptg]</span></div>
+</div>
+<div class="btn">WhatsApp kami sekarang →</div>
+</section>
+
+<script>
+/* ---------- house illustrations (viewBox 600x300, ground at y=280) ---------- */
+const C={wall:'#FFFFFF',wall2:'#EDE6D8',roof:'#203A68',roof2:'#2B55A0',trim:'#C1925A',glass:'#9CC3E6',door:'#8A5A35',grass:'#7FB069',grass2:'#5E9450'};
+const win=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${C.glass}" stroke="${C.roof}" stroke-width="3"/><line x1="${x+w/2}" y1="${y}" x2="${x+w/2}" y2="${y+h}" stroke="${C.roof}" stroke-width="2"/>`;
+const door=(x,y,w,h)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${C.door}" stroke="${C.roof}" stroke-width="3"/><circle cx="${x+w-8}" cy="${y+h/2}" r="3" fill="${C.gold||'#F5B82E'}"/>`;
+const tree=(x,s=1)=>`<g transform="translate(${x},280) scale(${s})"><rect x="-5" y="-50" width="10" height="50" fill="#8A5A35"/><circle cx="0" cy="-70" r="32" fill="${C.grass2}"/><circle cx="-18" cy="-58" r="22" fill="${C.grass}"/><circle cx="18" cy="-60" r="22" fill="${C.grass}"/></g>`;
+const ground=`<rect x="0" y="278" width="600" height="22" fill="${C.grass}"/><rect x="0" y="278" width="600" height="5" fill="${C.grass2}"/>`;
+const H={
+ melati:()=>`${tree(60,.9)}${tree(545,1.1)}
+  <rect x="120" y="150" width="360" height="130" fill="${C.wall}" stroke="${C.roof}" stroke-width="3"/>
+  <rect x="120" y="150" width="140" height="130" fill="${C.wall2}" stroke="${C.roof}" stroke-width="3"/>
+  <polygon points="105,152 495,152 470,118 130,118" fill="${C.roof}"/>
+  <rect x="100" y="148" width="400" height="8" fill="${C.trim}"/>
+  ${win(140,180,100,60)}${door(290,190,50,90)}${win(370,180,90,55)}
+  <rect x="270" y="275" width="90" height="5" fill="#ccc"/>${ground}`,
+ kenanga:()=>`${tree(55)}${tree(555,.9)}
+  <rect x="110" y="160" width="380" height="120" fill="${C.wall}" stroke="${C.roof}" stroke-width="3"/>
+  <polygon points="90,165 300,70 510,165" fill="${C.roof}"/>
+  <polygon points="230,165 330,110 430,165" fill="${C.roof2}"/>
+  <rect x="250" y="165" width="160" height="115" fill="${C.wall2}" stroke="${C.roof}" stroke-width="3"/>
+  ${win(130,190,90,60)}${door(300,195,56,85)}${win(370,195,30,50)}
+  <rect x="440" y="190" width="40" height="60" fill="${C.glass}" stroke="${C.roof}" stroke-width="3"/>
+  <rect x="250" y="160" width="160" height="7" fill="${C.trim}"/>${ground}`,
+ cempaka:()=>`${tree(50,1.1)}${tree(560)}
+  <rect x="120" y="170" width="380" height="110" fill="${C.wall}" stroke="${C.roof}" stroke-width="3"/>
+  <rect x="170" y="70" width="270" height="100" fill="${C.wall}" stroke="${C.roof}" stroke-width="3"/>
+  <rect x="170" y="70" width="110" height="210" fill="${C.wall2}" stroke="${C.roof}" stroke-width="3"/>
+  <rect x="155" y="58" width="300" height="14" fill="${C.roof}"/><rect x="105" y="160" width="410" height="12" fill="${C.roof}"/>
+  ${win(185,90,80,55)}${win(300,90,120,55)}
+  <rect x="300" y="72" width="120" height="6" fill="${C.trim}"/>
+  ${door(195,200,56,80)}${win(300,195,90,60)}${win(410,195,70,60)}
+  <rect x="130" y="200" width="30" height="60" fill="${C.glass}" stroke="${C.roof}" stroke-width="3"/>${ground}`,
+ teratai:()=>`${tree(45,1.2)}${tree(565,1)}
+  ${[150,230,300,370,450].map(x=>`<rect x="${x-5}" y="230" width="10" height="50" fill="${C.door}"/>`).join('')}
+  <rect x="130" y="140" width="340" height="92" fill="#E9D5B5" stroke="${C.roof}" stroke-width="3"/>
+  <polygon points="100,145 200,55 400,55 500,145" fill="${C.roof}"/>
+  <polygon points="200,55 220,30 380,30 400,55" fill="${C.roof2}"/>
+  <polygon points="240,145 300,95 360,145" fill="${C.trim}"/>
+  ${win(150,165,70,48)}${door(275,160,50,72)}${win(380,165,70,48)}
+  <rect x="255" y="232" width="90" height="8" fill="${C.door}"/><rect x="265" y="245" width="70" height="6" fill="${C.door}"/><rect x="275" y="258" width="50" height="6" fill="${C.door}"/>
+  <rect x="120" y="226" width="360" height="8" fill="${C.trim}"/>${ground}`
+};
+const svg=(k,extra='')=>`<svg viewBox="0 0 600 300" ${extra}>${H[k]()}</svg>`;
+
+/* ---------- floor plans (viewBox 300x200) ---------- */
+const room=(x,y,w,h,t,f='#F7F3EA')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" stroke="#203A68" stroke-width="2"/><text x="${x+w/2}" y="${y+h/2+3}" text-anchor="middle" font-size="9" font-family="Poppins" font-weight="600" fill="#3A4C70">${t}</text>`;
+const PL={
+ melati:[[0,0,100,80,'Bilik Utama'],[100,0,60,40,'B. Air'],[100,40,60,40,'Bilik 2'],[160,0,140,80,'Ruang Tamu','#fff'],[0,80,90,70,'Bilik 3'],[90,80,50,35,'B. Air'],[140,80,160,70,'Makan & Dapur','#fff'],[0,150,300,50,'Porch','#E7EEF8']],
+ kenanga:[[0,0,95,75,'Bilik Utama'],[95,0,50,40,'B. Air'],[145,0,155,85,'Ruang Tamu','#fff'],[0,75,80,60,'Bilik 2'],[80,75,65,60,'Bilik 3'],[145,85,90,50,'Makan','#fff'],[235,85,65,50,'Dapur'],[0,135,80,25,'B. Air'],[80,135,65,25,'B. Air'],[145,135,90,25,'Bilik 4'],[0,160,300,40,'Porch 2 kereta','#E7EEF8']],
+ cempaka:[[0,0,100,70,'Bilik Tetamu'],[100,0,50,35,'B. Air'],[150,0,150,90,'Ruang Tamu','#fff'],[0,70,150,80,'Makan & Dapur','#fff'],[150,90,70,60,'Surau'],[220,90,80,60,'Stor'],[0,150,300,50,'Porch 3 kereta','#E7EEF8']],
+ teratai:[[0,0,100,80,'Bilik Utama'],[100,0,60,40,'B. Air'],[100,40,60,40,'Bilik 2'],[160,0,140,90,'Serambi & Tamu','#fff'],[0,80,80,60,'Bilik 3'],[80,80,80,60,'Bilik 4'],[160,90,80,50,'Makan','#fff'],[240,90,60,50,'Dapur'],[0,140,100,30,'B. Air'],[100,140,200,30,'Ruang Solat'],[0,170,300,30,'Tangga & Anjung','#E7EEF8']]
+};
+const plan=k=>`<svg viewBox="-4 -4 308 208" width="100%">${PL[k].map(r=>room(...r)).join('')}</svg>`;
+
+/* ---------- models ---------- */
+const M=[
+ {k:'melati',nm:'Seri Melati',tag:'Banglo moden 1 tingkat',type:'BANGLO 1 TINGKAT',bil:3,ba:2,tk:1,feat:['Fasad moden dengan bumbung rata','Ruang tamu & dapur konsep terbuka','Porch untuk 2 kereta','Sesuai untuk keluarga kecil','Mudah ditambah bilik pada masa depan']},
+ {k:'kenanga',nm:'Seri Kenanga',tag:'Banglo keluarga 1 tingkat',type:'BANGLO 1 TINGKAT',bil:4,ba:3,tk:1,feat:['Bumbung condong klasik, siling tinggi','Bilik utama dengan bilik air sendiri','Dapur basah & kering berasingan','Porch 2 kereta berbumbung','Pilihan paling popular']},
+ {k:'cempaka',nm:'Seri Cempaka',tag:'Banglo moden 2 tingkat',type:'BANGLO 2 TINGKAT',bil:5,ba:4,tk:2,feat:['4 bilik di tingkat atas, 1 bilik tetamu di bawah','Ruang solat khas & stor','Tingkap besar, cahaya semula jadi','Porch untuk 3 kereta','Balkoni di bilik utama']},
+ {k:'teratai',nm:'Seri Teratai',tag:'Rumah kampung moden bertiang',type:'RUMAH KAMPUNG MODEN',bil:4,ba:3,tk:1,feat:['Rekaan tradisional Melayu, bahan moden','Bertiang: sejuk & selamat dari banjir','Serambi luas untuk tetamu','Ruang solat & dapur besar','Sesuai untuk tanah kampung / pusaka']}
+];
+document.getElementById('coverHouse').innerHTML=svg('cempaka','width="100%"');
+document.getElementById('idx').innerHTML=M.map((m,i)=>`<div class="m"><div class="im">${svg(m.k,'width="100%" style="display:block"')}</div><div class="tx"><i>0${i+1} · ${m.type}</i><b>${m.nm}</b><span>${m.bil} bilik · ${m.ba} bilik air · ${m.tk} tingkat</span></div></div>`).join('');
+const row=(t,f)=>`<tr><td>${t}</td>${M.map(f).join('')}</tr>`;
+document.getElementById('cmp').innerHTML=`<tr><th>Perbandingan</th>${M.map(m=>`<th>${m.nm}</th>`).join('')}</tr>`+
+ row('Jenis',m=>`<td>${m.type.toLowerCase().replace(/^./,c=>c.toUpperCase())}</td>`)+
+ row('Bilik tidur',m=>`<td>${m.bil}</td>`)+row('Bilik air',m=>`<td>${m.ba}</td>`)+row('Tingkat',m=>`<td>${m.tk}</td>`)+
+ row('Porch',m=>`<td>${m.k=='cempaka'?'3 kereta':'2 kereta'}</td>`)+
+ row('Ruang solat',m=>`<td>${['cempaka','teratai'].includes(m.k)?'✓':'Pilihan'}</td>`)+
+ row('Keluasan (kps)',m=>`<td><span class="ph">____</span></td>`)+
+ row('Harga dari',m=>`<td><span class="ph">RM ___k</span></td>`);
+document.getElementById('models').innerHTML=M.map((m,i)=>`
+<section class="page model">
+ <div class="hero"><div class="num">0${i+1}</div><div class="badge">${m.type}</div>${svg(m.k,'preserveAspectRatio="xMidYMax meet"')}</div>
+ <div class="body">
+  <div class="nm"><div><div class="eyebrow">Model 0${i+1}</div><h2>${m.nm}</h2><div class="serif">${m.tag}</div></div></div>
+  <div class="chips">
+   <div class="chip"><b>${m.bil}</b><span>BILIK TIDUR</span></div>
+   <div class="chip"><b>${m.ba}</b><span>BILIK AIR</span></div>
+   <div class="chip"><b>${m.tk}</b><span>TINGKAT</span></div>
+   <div class="chip"><b class="ph">____</b><span>KAKI PERSEGI</span></div>
+  </div>
+  <div class="two">
+   <div><h4>CIRI-CIRI</h4><ul class="feat">${m.feat.map(f=>`<li>${f}</li>`).join('')}</ul></div>
+   <div><h4>PELAN LANTAI${m.tk>1?' (TINGKAT BAWAH)':''}</h4><div class="plan">${plan(m.k)}</div></div>
+  </div>
+  <div class="price"><div><small>HARGA BINA DARI*</small><b>RM <span class="ph" style="background:rgba(245,184,46,.3)">___,___</span></b></div><div class="cta">Tanya sebut harga →</div></div>
+  <div class="note">*Harga, keluasan & pelan di atas ialah contoh sahaja. Harga sebenar bergantung pada lokasi tanah, keadaan tapak dan spesifikasi pilihan.</div>
+ </div>
+ <div class="pno">0${i+4}</div>
+</section>`).join('');
+</script>
+</body></html>
