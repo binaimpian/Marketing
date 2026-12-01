@@ -1,25 +1,27 @@
 # IG Story Poll – Bina Impian Empire
 
 15 story poll (1080×1920), **setiap 2 hari**, 1 – 29 Januari 2027.
+Dua gaya bergilir: **Team** (gambar team sales tanya soalan) dan **Pilih Satu** (belah serong A vs B).
+Semua sekali pandang: `png/00-semua-poll.jpg`.
 
 ## Jadual
-| # | Tarikh | Soalan | Pilihan A | Pilihan B | Gambar |
-|---|---|---|---|---|---|
-| 01 | Jumaat, 1 Jan | 2027 tahun bina rumah impian? | InsyaAllah, YA! | Tengok dulu | `png/01-2027-01-01.png` |
-| 02 | Ahad, 3 Jan | Rumah impian korang, macam mana? | Teres moden | Banglo | `png/02-2027-01-03.png` |
-| 03 | Selasa, 5 Jan | Bina rumah: ikut bajet atau ikut impian? | Ikut bajet | Ikut impian | `png/03-2027-01-05.png` |
-| 04 | Khamis, 7 Jan | Dah ada tanah sendiri? | Dah ada! | Belum lagi | `png/04-2027-01-07.png` |
-| 05 | Sabtu, 9 Jan | Dapur idaman korang? | Dapur basah | Dapur kering | `png/05-2027-01-09.png` |
-| 06 | Isnin, 11 Jan | Nak duduk mana? | Kampung | Bandar | `png/06-2027-01-11.png` |
-| 07 | Rabu, 13 Jan | Pilih konsep rumah: | Moden minimalis | Klasik Melayu | `png/07-2027-01-13.png` |
-| 08 | Jumaat, 15 Jan | Berapa bilik tidur ideal? | 3 bilik | 4 bilik ke atas | `png/08-2027-01-15.png` |
-| 09 | Ahad, 17 Jan | Rumah satu tingkat atau dua? | 1 tingkat | 2 tingkat | `png/09-2027-01-17.png` |
-| 10 | Selasa, 19 Jan | Beli rumah siap atau bina sendiri? | Beli siap | Bina sendiri | `png/10-2027-01-19.png` |
-| 11 | Khamis, 21 Jan | Ruang paling penting dalam rumah? | Ruang tamu | Dapur | `png/11-2027-01-21.png` |
-| 12 | Sabtu, 23 Jan | Halaman rumah nak buat apa? | Taman & pokok | Porch kereta besar | `png/12-2027-01-23.png` |
-| 13 | Isnin, 25 Jan | Bumbung pilihan korang? | Bumbung rata | Bumbung condong | `png/13-2027-01-25.png` |
-| 14 | Rabu, 27 Jan | Bila plan nak mula bina rumah? | Tahun 2027 | Masih plan lagi | `png/14-2027-01-27.png` |
-| 15 | Jumaat, 29 Jan | Warna dinding luar rumah? | Putih / cerah | Gelap / bold | `png/15-2027-01-29.png` |
+| # | Tarikh | Soalan | Pilihan A | Pilihan B | Gaya | Gambar |
+|---|---|---|---|---|---|---|
+| 01 | Jumaat, 1 Jan | Tahun ni nak mula yang mana dulu? | Simpan duit | Cari tanah | Team | `png/01-2027-01-01.png` |
+| 02 | Ahad, 3 Jan | Rumah idaman ada kolam renang? | Mesti ada! | Tak perlu | Pilih Satu | `png/02-2027-01-03.png` |
+| 03 | Selasa, 5 Jan | Ruang solat khas dalam rumah, perlu? | Wajib ada | Tak perlu | Team | `png/03-2027-01-05.png` |
+| 04 | Khamis, 7 Jan | Porch untuk berapa kereta? | 1–2 kereta | 3 ke atas | Pilih Satu | `png/04-2027-01-07.png` |
+| 05 | Sabtu, 9 Jan | Lantai rumah, pilih yang mana? | Jubin | Vinyl kayu | Team | `png/05-2027-01-09.png` |
+| 06 | Isnin, 11 Jan | Tingkap besar atau kecil? | Besar & terang | Kecil & privasi | Pilih Satu | `png/06-2027-01-11.png` |
+| 07 | Rabu, 13 Jan | Nak bilik kerja (home office)? | Nak! | Tak perlu | Team | `png/07-2027-01-13.png` |
+| 08 | Jumaat, 15 Jan | Rumah pintar atau rumah biasa? | Smart home | Biasa cukup | Pilih Satu | `png/08-2027-01-15.png` |
+| 09 | Ahad, 17 Jan | Bina rumah: guna loan atau tunai? | Loan | Tunai | Team | `png/09-2027-01-17.png` |
+| 10 | Selasa, 19 Jan | Ruang terbuka atau bersekat? | Open plan | Ada sekatan | Pilih Satu | `png/10-2027-01-19.png` |
+| 11 | Khamis, 21 Jan | Bilik tetamu: perlu ke tak? | Perlu | Tak perlu | Team | `png/11-2027-01-21.png` |
+| 12 | Sabtu, 23 Jan | Belakang rumah nak buat apa? | Laman rumput | Gazebo | Pilih Satu | `png/12-2027-01-23.png` |
+| 13 | Isnin, 25 Jan | Warna dalam rumah? | Neutral | Berwarna | Team | `png/13-2027-01-25.png` |
+| 14 | Rabu, 27 Jan | Pagar rumah tinggi atau rendah? | Tinggi | Rendah | Pilih Satu | `png/14-2027-01-27.png` |
+| 15 | Jumaat, 29 Jan | Nak tengok rumah contoh kami? | Nak! | Nanti dulu | Team | `png/15-2027-01-29.png` |
 
 ## Cara post (±1 minit)
 1. Buka IG → Story → pilih gambar hari tu dari folder `png/`.

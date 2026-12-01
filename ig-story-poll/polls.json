@@ -1,107 +1,160 @@
 [
  {
-  "date": "2027-01-01",
+  "s": "team",
   "tag": "AZAM 2027",
-  "q": "2027 tahun bina rumah impian?",
-  "a": "InsyaAllah, YA!",
-  "b": "Tengok dulu"
+  "q": "Tahun ni nak mula yang mana dulu?",
+  "a": "Simpan duit",
+  "b": "Cari tanah",
+  "p": "IMG_1824",
+  "side": "right",
+  "bg": "yellow",
+  "date": "2027-01-01"
  },
  {
-  "date": "2027-01-03",
+  "s": "split",
   "tag": "IMPIAN",
-  "q": "Rumah impian korang, macam mana?",
-  "a": "Teres moden",
-  "b": "Banglo"
+  "q": "Rumah idaman ada kolam renang?",
+  "a": "Mesti ada!",
+  "b": "Tak perlu",
+  "ea": "🏊",
+  "eb": "🙅",
+  "date": "2027-01-03"
  },
  {
-  "date": "2027-01-05",
-  "tag": "BAJET",
-  "q": "Bina rumah: ikut bajet atau ikut impian?",
-  "a": "Ikut bajet",
-  "b": "Ikut impian"
- },
- {
-  "date": "2027-01-07",
-  "tag": "TANAH",
-  "q": "Dah ada tanah sendiri?",
-  "a": "Dah ada!",
-  "b": "Belum lagi"
- },
- {
-  "date": "2027-01-09",
-  "tag": "DAPUR",
-  "q": "Dapur idaman korang?",
-  "a": "Dapur basah",
-  "b": "Dapur kering"
- },
- {
-  "date": "2027-01-11",
-  "tag": "LOKASI",
-  "q": "Nak duduk mana?",
-  "a": "Kampung",
-  "b": "Bandar"
- },
- {
-  "date": "2027-01-13",
-  "tag": "DESIGN",
-  "q": "Pilih konsep rumah:",
-  "a": "Moden minimalis",
-  "b": "Klasik Melayu"
- },
- {
-  "date": "2027-01-15",
-  "tag": "BILIK",
-  "q": "Berapa bilik tidur ideal?",
-  "a": "3 bilik",
-  "b": "4 bilik ke atas"
- },
- {
-  "date": "2027-01-17",
-  "tag": "TINGKAT",
-  "q": "Rumah satu tingkat atau dua?",
-  "a": "1 tingkat",
-  "b": "2 tingkat"
- },
- {
-  "date": "2027-01-19",
-  "tag": "PILIHAN",
-  "q": "Beli rumah siap atau bina sendiri?",
-  "a": "Beli siap",
-  "b": "Bina sendiri"
- },
- {
-  "date": "2027-01-21",
+  "s": "team",
   "tag": "RUANG",
-  "q": "Ruang paling penting dalam rumah?",
-  "a": "Ruang tamu",
-  "b": "Dapur"
+  "q": "Ruang solat khas dalam rumah, perlu?",
+  "a": "Wajib ada",
+  "b": "Tak perlu",
+  "p": "IMG_1760",
+  "side": "left",
+  "bg": "blue",
+  "date": "2027-01-05"
  },
  {
-  "date": "2027-01-23",
-  "tag": "LUAR RUMAH",
-  "q": "Halaman rumah nak buat apa?",
-  "a": "Taman & pokok",
-  "b": "Porch kereta besar"
+  "s": "split",
+  "tag": "PORCH",
+  "q": "Porch untuk berapa kereta?",
+  "a": "1–2 kereta",
+  "b": "3 ke atas",
+  "ea": "🚗",
+  "eb": "🚙🚗🚕",
+  "date": "2027-01-07"
  },
  {
-  "date": "2027-01-25",
-  "tag": "BUMBUNG",
-  "q": "Bumbung pilihan korang?",
-  "a": "Bumbung rata",
-  "b": "Bumbung condong"
+  "s": "team",
+  "tag": "HMM…",
+  "q": "Lantai rumah, pilih yang mana?",
+  "a": "Jubin",
+  "b": "Vinyl kayu",
+  "p": "IMG_1848",
+  "side": "left",
+  "bg": "cream",
+  "date": "2027-01-09"
  },
  {
-  "date": "2027-01-27",
-  "tag": "TEMPOH",
-  "q": "Bila plan nak mula bina rumah?",
-  "a": "Tahun 2027",
-  "b": "Masih plan lagi"
+  "s": "split",
+  "tag": "TINGKAP",
+  "q": "Tingkap besar atau kecil?",
+  "a": "Besar & terang",
+  "b": "Kecil & privasi",
+  "ea": "🌞",
+  "eb": "🔒",
+  "date": "2027-01-11"
  },
  {
-  "date": "2027-01-29",
-  "tag": "WARNA",
-  "q": "Warna dinding luar rumah?",
-  "a": "Putih / cerah",
-  "b": "Gelap / bold"
+  "s": "team",
+  "tag": "KERJA",
+  "q": "Nak bilik kerja (home office)?",
+  "a": "Nak!",
+  "b": "Tak perlu",
+  "p": "IMG_1822",
+  "side": "left",
+  "bg": "blue",
+  "date": "2027-01-13"
+ },
+ {
+  "s": "split",
+  "tag": "TEKNOLOGI",
+  "q": "Rumah pintar atau rumah biasa?",
+  "a": "Smart home",
+  "b": "Biasa cukup",
+  "ea": "📱",
+  "eb": "🏠",
+  "date": "2027-01-15"
+ },
+ {
+  "s": "team",
+  "tag": "BAJET",
+  "q": "Bina rumah: guna loan atau tunai?",
+  "a": "Loan",
+  "b": "Tunai",
+  "p": "IMG_1960",
+  "side": "right",
+  "bg": "yellow",
+  "date": "2027-01-17"
+ },
+ {
+  "s": "split",
+  "tag": "SUSUN ATUR",
+  "q": "Ruang terbuka atau bersekat?",
+  "a": "Open plan",
+  "b": "Ada sekatan",
+  "ea": "🛋️",
+  "eb": "🚪",
+  "date": "2027-01-19"
+ },
+ {
+  "s": "team",
+  "tag": "TETAMU",
+  "q": "Bilik tetamu: perlu ke tak?",
+  "a": "Perlu",
+  "b": "Tak perlu",
+  "p": "IMG_1736",
+  "side": "left",
+  "bg": "cream",
+  "date": "2027-01-21"
+ },
+ {
+  "s": "split",
+  "tag": "LAMAN",
+  "q": "Belakang rumah nak buat apa?",
+  "a": "Laman rumput",
+  "b": "Gazebo",
+  "ea": "🌿",
+  "eb": "⛱️",
+  "date": "2027-01-23"
+ },
+ {
+  "s": "team",
+  "tag": "CAT",
+  "q": "Warna dalam rumah?",
+  "a": "Neutral",
+  "b": "Berwarna",
+  "p": "IMG_1852",
+  "side": "left",
+  "bg": "blue",
+  "date": "2027-01-25"
+ },
+ {
+  "s": "split",
+  "tag": "PAGAR",
+  "q": "Pagar rumah tinggi atau rendah?",
+  "a": "Tinggi",
+  "b": "Rendah",
+  "ea": "🧱",
+  "eb": "🌼",
+  "date": "2027-01-27"
+ },
+ {
+  "s": "team",
+  "tag": "JOM!",
+  "q": "Nak tengok rumah contoh kami?",
+  "a": "Nak!",
+  "b": "Nanti dulu",
+  "p": "IMG_1824",
+  "side": "right",
+  "bg": "blue",
+  "date": "2027-01-29"
  }
 ]

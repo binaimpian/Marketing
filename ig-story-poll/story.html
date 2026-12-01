@@ -1,32 +1,67 @@
 <!doctype html><html><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,800&family=Anton&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff}
-body{background:radial-gradient(120% 70% at 50% 0%,#2B55A0 0%,#203A68 55%,#14264A 100%);position:relative}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:90px 90px}
-.logo{position:absolute;top:150px;left:50%;transform:translateX(-50%);width:230px}
-.pill{position:absolute;top:400px;left:50%;transform:translateX(-50%);background:#F5B82E;color:#203A68;font-weight:800;font-size:34px;letter-spacing:4px;padding:14px 40px;border-radius:60px;white-space:nowrap}
-.kicker{position:absolute;top:520px;width:100%;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:58px;color:#FFD86B}
-.q{position:absolute;top:620px;left:90px;right:90px;text-align:center;font-weight:800;font-size:92px;line-height:1.12}
-.slot{position:absolute;top:1130px;left:140px;right:140px;height:330px;border:4px dashed rgba(255,216,107,.55);border-radius:40px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.35);font-size:30px;font-weight:600;letter-spacing:2px;text-align:center}
-.hint{position:absolute;top:1520px;width:100%;text-align:center;font-size:36px;font-weight:600;color:#ECEEF2}
-.hint b{color:#F5B82E}
-.foot{position:absolute;bottom:170px;width:100%;text-align:center;font-size:30px;letter-spacing:3px;color:rgba(255,255,255,.6);font-weight:600}
-.clean .slot{border-color:transparent;color:transparent}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;position:relative}
+.sticker{position:absolute;width:560px;background:#fff;border-radius:34px;box-shadow:0 18px 50px rgba(0,0,0,.3);overflow:hidden;font-family:-apple-system,Helvetica,Arial,sans-serif;z-index:5;transform:rotate(-3deg)}
+.sticker .t{padding:28px 30px 16px;text-align:center;font-weight:700;font-size:32px;color:#111}
+.sticker .o{display:flex;border-top:2px solid #eee}
+.sticker .o div{flex:1;padding:28px 8px;text-align:center;font-weight:800;font-size:34px;background:linear-gradient(90deg,#e53e8a,#f5a623);-webkit-background-clip:text;color:transparent}
+.sticker .o div+div{border-left:2px solid #eee}
+.clean .sticker{display:none}
+.logo{position:absolute;width:190px;z-index:4}
+.tag{position:absolute;font-weight:800;font-size:30px;letter-spacing:4px;padding:12px 30px;border-radius:40px;z-index:4}
+/* ---------- TEAM ---------- */
+.team .logo{top:120px;left:80px}
+.team .tag{top:140px;right:80px}
+.team .q{position:absolute;top:330px;left:80px;right:80px;font-weight:800;font-size:96px;line-height:1.08;z-index:3}
+.team .q small{display:block;font-family:'Playfair Display';font-style:italic;font-size:50px;margin-bottom:18px}
+.team .ring{position:absolute;bottom:-260px;width:900px;height:900px;border-radius:50%}
+.team .person{position:absolute;bottom:0;height:1150px;z-index:2}
+.team.left .person{left:-30px}.team.left .ring{left:-260px}
+.team.right .person{right:-30px}.team.right .ring{right:-260px}
+.team.left .sticker{right:50px;top:1250px}
+.team.right .sticker{left:50px;top:1250px}
+.team .foot{position:absolute;bottom:90px;font-weight:700;font-size:28px;letter-spacing:3px;z-index:3}
+.team.left .foot{right:80px}.team.right .foot{left:80px}
+.bg-blue{background:linear-gradient(170deg,#2B55A0,#14264A);color:#fff}
+.bg-blue .tag{background:#F5B82E;color:#203A68}.bg-blue small{color:#FFD86B}.bg-blue .ring{background:#3466B8}.bg-blue .foot{color:rgba(255,255,255,.7)}
+.bg-yellow{background:linear-gradient(170deg,#FFD86B,#F5B82E);color:#203A68}
+.bg-yellow .tag{background:#203A68;color:#fff}.bg-yellow small{color:#2B55A0}.bg-yellow .ring{background:rgba(255,255,255,.35)}.bg-yellow .foot{color:#203A68}
+.bg-cream{background:#F7F3EA;color:#203A68}
+.bg-cream .tag{background:#C1925A;color:#fff}.bg-cream small{color:#C1925A}.bg-cream .ring{background:#EDE3CF}.bg-cream .foot{color:#3A4C70}
+/* ---------- SPLIT ---------- */
+.split{background:#14264A;color:#fff}
+.split .A{position:absolute;inset:0;background:#2B55A0;clip-path:polygon(0 0,100% 0,100% 42%,0 68%)}
+.split .top{position:absolute;top:110px;width:100%;text-align:center;z-index:3}
+.split .tag{position:static;display:inline-block;background:#F5B82E;color:#203A68}
+.split .q{margin:34px 80px 0;font-weight:800;font-size:70px;line-height:1.1}
+.split .opt{position:absolute;text-align:center;z-index:3}
+.split .opt .e{font-size:190px;line-height:1.1}
+.split .opt .l{font-family:Anton;font-size:96px;letter-spacing:1px}
+.split .oa{top:560px;left:70px}.split .oa .l{color:#fff}
+.split .ob{bottom:330px;right:70px}.split .ob .l{color:#F5B82E}
+.split .vs{position:absolute;top:1060px;left:50%;transform:translate(-50%,-50%);width:170px;height:170px;border-radius:50%;background:#F5B82E;color:#203A68;font-family:Anton;font-size:76px;display:flex;align-items:center;justify-content:center;border:9px solid #fff;z-index:4}
+.split .sticker{left:50%;top:975px;transform:translateX(-50%) rotate(-3deg)}
+.split:not(.clean) .vs{display:none}
+.split .logo{bottom:100px;left:50%;transform:translateX(-50%);width:160px}
 </style></head><body>
-<div class="grid"></div>
-<img class="logo" src="logo.svg">
-<div class="pill" id="tag"></div>
-<div class="kicker">Jom undi!</div>
-<div class="q" id="q"></div>
-<div class="slot" id="slot"></div>
-<div class="hint">Tekan pilihan anda 👆</div>
-<div class="foot">BINA RUMAH IMPIAN ANDA BERSAMA KAMI</div>
 <script>
-const p=new URLSearchParams(location.search);
-document.getElementById('tag').textContent='POLL · '+p.get('tag');
-document.getElementById('q').textContent=p.get('q');
-document.getElementById('slot').innerHTML='LETAK STICKER POLL DI SINI<br>'+p.get('a')+' / '+p.get('b');
-if(p.get('clean'))document.body.classList.add('clean');
+const p=new URLSearchParams(location.search),b=document.body,g=k=>p.get(k)||'';
+const S=`<div class="sticker"><div class="t">POLL</div><div class="o"><div>${g('a')}</div><div>${g('b')}</div></div></div>`;
+if(g('s')=='team'){
+ b.className='team '+g('side')+' bg-'+g('bg');
+ const logo=g('bg')=='blue'?'logo.svg':'logo-dark.svg';
+ b.innerHTML=`<img class="logo" src="${logo}"><div class="tag">${g('tag')}</div>
+ <div class="q"><small>Team kami nak tahu…</small>${g('q')}</div>
+ <div class="ring"></div><img class="person" src="team/${g('p')}.png">${S}
+ <div class="foot">BINA IMPIAN EMPIRE</div>`;
+}else{
+ b.className='split';
+ b.innerHTML=`<div class="A"></div><div class="top"><div class="tag">${g('tag')}</div><div class="q">${g('q')}</div></div>
+ <div class="opt oa"><div class="e">${g('ea')}</div><div class="l">${g('a')}</div></div>
+ <div class="opt ob"><div class="e">${g('eb')}</div><div class="l">${g('b')}</div></div>
+ <div class="vs">VS</div>${S}<img class="logo" src="logo.svg">`;
+}
+if(g('clean'))b.classList.add('clean');
 </script></body></html>
