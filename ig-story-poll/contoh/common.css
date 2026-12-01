@@ -1,0 +1,8 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;position:relative}
+.sticker{position:absolute;left:50%;transform:translateX(-50%) rotate(-2deg);width:640px;background:#fff;border-radius:34px;box-shadow:0 18px 50px rgba(0,0,0,.3);overflow:hidden;font-family:-apple-system,Helvetica,Arial,sans-serif}
+.sticker .t{padding:30px 36px 18px;text-align:center;font-weight:700;font-size:34px;color:#111}
+.sticker .o{display:flex;border-top:2px solid #eee}
+.sticker .o div{flex:1;padding:30px 10px;text-align:center;font-weight:800;font-size:38px;background:linear-gradient(90deg,#e53e8a,#f5a623);-webkit-background-clip:text;color:transparent}
+.sticker .o div+div{border-left:2px solid #eee}
+.clean .sticker{display:none}
