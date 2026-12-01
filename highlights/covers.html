@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#fff}
+.cover{width:1080px;height:1920px;background:radial-gradient(70% 40% at 50% 50%,#2B55A0 0%,#203A68 60%,#14264A 100%);display:flex;align-items:center;justify-content:center;position:relative}
+.cover .ring{width:560px;height:560px;border-radius:50%;border:10px solid #F5B82E;display:flex;align-items:center;justify-content:center}
+.cover svg{width:300px;height:300px}
+/* mockup */
+#mock{width:1170px;background:#fff;padding:40px 44px 50px;font-family:-apple-system,Helvetica,Arial,sans-serif;color:#111}
+.top{display:flex;align-items:center;gap:60px}
+.av{width:220px;height:220px;border-radius:50%;background:#203A68;display:flex;align-items:center;justify-content:center;border:6px solid #fff;box-shadow:0 0 0 4px #e1306c}
+.av img{width:160px}
+.stats{display:flex;gap:70px;text-align:center;font-size:30px}.stats b{display:block;font-size:40px}
+.bio{margin-top:26px;font-size:30px;line-height:1.45}.bio b{font-size:32px}
+.btns{display:flex;gap:14px;margin-top:26px}.btns div{flex:1;background:#efefef;border-radius:16px;padding:18px;text-align:center;font-weight:600;font-size:28px}
+.hl{display:flex;flex-wrap:wrap;gap:30px 34px;margin-top:40px}
+.h{flex:none;width:150px;text-align:center;font-size:24px}
+.h .c{width:150px;height:150px;border-radius:50%;border:3px solid #dbdbdb;padding:6px}
+.h .c div{width:100%;height:100%;border-radius:50%;background:#203A68;display:flex;align-items:center;justify-content:center;border:5px solid #F5B82E}
+.h .c svg{width:64px;height:64px}
+.h span{display:block;margin-top:10px}
+
+.lbl{color:#e1306c;font-size:22px;font-weight:700;margin-top:18px}
+</style></head><body>
+<div id="covers"></div>
+<div id="mock"></div>
+<script>
+const S='fill="none" stroke="#F5B82E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"';
+const I={
+ home:`<path d="M10 46 L50 12 L90 46"/><path d="M20 38 V88 H80 V38"/><rect x="40" y="60" width="20" height="28"/>`,
+ plan:`<rect x="12" y="14" width="76" height="72" rx="4"/><path d="M12 46 H50 V86 M50 46 V14 M50 62 H88"/><path d="M28 30 h6"/>`,
+ tag:`<path d="M50 12 H86 V48 L48 86 L14 52 Z"/><circle cx="70" cy="28" r="6"/><path d="M38 52 l12 12"/>`,
+ key:`<circle cx="32" cy="50" r="18"/><path d="M50 50 H88 M76 50 v14 M86 50 v10"/>`,
+ helmet:`<path d="M32 90 V22 M20 90 H44 M32 22 H90 M32 22 H12 V32 H22 M32 22 L46 10 M80 22 V46"/><rect x="73" y="46" width="14" height="11"/><path d="M32 40 L44 22 M32 58 L44 40 H32"/>`,
+ star:`<path d="M50 12 l11 23 25 3 -18 17 5 25 -23 -12 -23 12 5 -25 -18 -17 25 -3 z"/>`,
+ steps:`<path d="M10 86 H34 V64 H58 V42 H82 V18"/><circle cx="82" cy="18" r="5"/>`,
+ team:`<circle cx="34" cy="34" r="12"/><circle cx="68" cy="34" r="12"/><path d="M12 82 a22 22 0 0 1 44 0 M46 82 a22 22 0 0 1 44 0"/>`,
+ poll:`<rect x="14" y="52" width="16" height="34"/><rect x="42" y="30" width="16" height="56"/><rect x="70" y="14" width="16" height="72"/>`,
+ faq:`<circle cx="50" cy="50" r="38"/><path d="M38 40 a12 12 0 1 1 18 10 c-4 3 -6 5 -6 10"/><circle cx="50" cy="72" r="1.5"/>`,
+ chat:`<path d="M14 20 H86 V66 H44 L24 84 V66 H14 Z"/><path d="M30 38 H70 M30 50 H58"/>`
+};
+const HL=[['MULA SINI','home'],['REKAAN','plan'],['PAKEJ','tag'],['SIAP','key'],['PROGRES','helmet'],['TESTIMONI','star'],['PROSES','steps'],['TEAM','team'],['POLL','poll'],['FAQ','faq'],['HUBUNGI','chat']];
+const svg=k=>`<svg viewBox="0 0 100 100" ${S}>${I[k]}</svg>`;
+document.getElementById('covers').innerHTML=HL.map(([n,k],i)=>`<div class="cover" id="c${i}"><div class="ring">${svg(k)}</div></div>`).join('');
+document.getElementById('mock').innerHTML=`<div class="top"><div class="av"><img src="../ig-story-poll/logo.svg"></div>
+<div class="stats"><div><b>—</b>posts</div><div><b>—</b>followers</div><div><b>—</b>following</div></div></div>
+<div class="bio"><b>Bina Impian Empire</b><br>🏠 Bina rumah impian di atas tanah sendiri<br>📐 Rekaan fleksibel · harga telus · urus A–Z<br>📲 WhatsApp 014-799 2354 · konsultasi percuma 👇</div>
+<div class="btns"><div>Follow</div><div>Message</div><div>WhatsApp</div></div>
+<div class="fold"><div class="hl">${HL.map(([n,k])=>`<div class="h"><div class="c"><div>${svg(k)}</div></div><span>${n=="FAQ"?n:n[0]+n.slice(1).toLowerCase()}</span></div>`).join('')}</div>
+<div class="lbl">Di telefon, ±4–5 highlight pertama nampak tanpa swipe → susun yang paling penting dulu</div></div>`;
+window.HL=HL;
+</script></body></html>
