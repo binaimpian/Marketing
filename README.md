@@ -4,3 +4,4 @@
 | Folder | Isi |
 |---|---|
 | [`poster-open-day/`](poster-open-day/) | Poster media sosial Open Day, 21 November 2026 |
+| [`ig-story-poll/`](ig-story-poll/) | 15 story poll IG, setiap 2 hari (Disember 2026) |

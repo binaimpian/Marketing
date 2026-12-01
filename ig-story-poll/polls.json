@@ -1,0 +1,17 @@
+[
+ {"date":"2026-12-02","tag":"IMPIAN","q":"Rumah impian korang, macam mana?","a":"Teres moden","b":"Banglo"},
+ {"date":"2026-12-04","tag":"BAJET","q":"Bina rumah: ikut bajet atau ikut impian?","a":"Ikut bajet","b":"Ikut impian"},
+ {"date":"2026-12-06","tag":"TANAH","q":"Dah ada tanah sendiri?","a":"Dah ada!","b":"Belum lagi"},
+ {"date":"2026-12-08","tag":"DAPUR","q":"Dapur idaman korang?","a":"Dapur basah","b":"Dapur kering"},
+ {"date":"2026-12-10","tag":"LOKASI","q":"Nak duduk mana?","a":"Kampung","b":"Bandar"},
+ {"date":"2026-12-12","tag":"DESIGN","q":"Pilih konsep rumah:","a":"Moden minimalis","b":"Klasik Melayu"},
+ {"date":"2026-12-14","tag":"BILIK","q":"Berapa bilik tidur ideal?","a":"3 bilik","b":"4 bilik ke atas"},
+ {"date":"2026-12-16","tag":"TINGKAT","q":"Rumah satu tingkat atau dua?","a":"1 tingkat","b":"2 tingkat"},
+ {"date":"2026-12-18","tag":"PILIHAN","q":"Beli rumah siap atau bina sendiri?","a":"Beli siap","b":"Bina sendiri"},
+ {"date":"2026-12-20","tag":"RUANG","q":"Ruang paling penting dalam rumah?","a":"Ruang tamu","b":"Dapur"},
+ {"date":"2026-12-22","tag":"LUAR RUMAH","q":"Halaman rumah nak buat apa?","a":"Taman & pokok","b":"Porch kereta besar"},
+ {"date":"2026-12-24","tag":"BUMBUNG","q":"Bumbung pilihan korang?","a":"Bumbung rata","b":"Bumbung condong"},
+ {"date":"2026-12-26","tag":"TEMPOH","q":"Bila plan nak mula bina rumah?","a":"Tahun 2027","b":"Masih plan lagi"},
+ {"date":"2026-12-28","tag":"WARNA","q":"Warna dinding luar rumah?","a":"Putih / cerah","b":"Gelap / bold"},
+ {"date":"2026-12-30","tag":"AZAM 2027","q":"2027 tahun bina rumah impian?","a":"InsyaAllah, YA!","b":"Tengok dulu"}
+]

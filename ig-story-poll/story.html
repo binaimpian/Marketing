@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff}
+body{background:radial-gradient(120% 70% at 50% 0%,#2B55A0 0%,#203A68 55%,#14264A 100%);position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:90px 90px}
+.logo{position:absolute;top:150px;left:50%;transform:translateX(-50%);width:230px}
+.pill{position:absolute;top:400px;left:50%;transform:translateX(-50%);background:#F5B82E;color:#203A68;font-weight:800;font-size:34px;letter-spacing:4px;padding:14px 40px;border-radius:60px;white-space:nowrap}
+.kicker{position:absolute;top:520px;width:100%;text-align:center;font-family:'Playfair Display',serif;font-style:italic;font-size:58px;color:#FFD86B}
+.q{position:absolute;top:620px;left:90px;right:90px;text-align:center;font-weight:800;font-size:92px;line-height:1.12}
+.slot{position:absolute;top:1130px;left:140px;right:140px;height:330px;border:4px dashed rgba(255,216,107,.55);border-radius:40px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.35);font-size:30px;font-weight:600;letter-spacing:2px;text-align:center}
+.hint{position:absolute;top:1520px;width:100%;text-align:center;font-size:36px;font-weight:600;color:#ECEEF2}
+.hint b{color:#F5B82E}
+.foot{position:absolute;bottom:170px;width:100%;text-align:center;font-size:30px;letter-spacing:3px;color:rgba(255,255,255,.6);font-weight:600}
+.clean .slot{border-color:transparent;color:transparent}
+</style></head><body>
+<div class="grid"></div>
+<img class="logo" src="logo.svg">
+<div class="pill" id="tag"></div>
+<div class="kicker">Jom undi!</div>
+<div class="q" id="q"></div>
+<div class="slot" id="slot"></div>
+<div class="hint">Tekan pilihan anda 👆</div>
+<div class="foot">BINA RUMAH IMPIAN ANDA BERSAMA KAMI</div>
+<script>
+const p=new URLSearchParams(location.search);
+document.getElementById('tag').textContent='POLL · '+p.get('tag');
+document.getElementById('q').textContent=p.get('q');
+document.getElementById('slot').innerHTML='LETAK STICKER POLL DI SINI<br>'+p.get('a')+' / '+p.get('b');
+if(p.get('clean'))document.body.classList.add('clean');
+</script></body></html>
