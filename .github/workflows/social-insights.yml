@@ -1,0 +1,48 @@
+name: Social – laporan analitik
+
+# Laporan mingguan setiap Isnin 9:00 pagi waktu Malaysia (01:00 UTC),
+# atau jalankan sendiri dengan julat tarikh pilihan.
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Dari tarikh (YYYY-MM-DD). Kosong = 7 hari lepas"
+        required: false
+      until:
+        description: "Hingga tarikh (YYYY-MM-DD). Kosong = hari ni"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests pyyaml
+
+      - name: Jana laporan
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          SINCE: ${{ inputs.since }}
+          UNTIL: ${{ inputs.until }}
+        run: |
+          ARGS=""
+          [ -n "$SINCE" ] && ARGS="$ARGS --since $SINCE"
+          [ -n "$UNTIL" ] && ARGS="$ARGS --until $UNTIL"
+          python social/scripts/insights_report.py $ARGS
+
+      - name: Commit laporan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports
+          git diff --cached --quiet || (git commit -m "reports: laporan analitik" && git push)

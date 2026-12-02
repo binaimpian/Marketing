@@ -1,0 +1,61 @@
+name: Social – terbitkan post dari queue
+
+# Semak social/queue/ setiap 15 minit dan terbitkan post yang dah sampai masanya
+# ke Facebook Page dan Instagram. Perlu secret META_PAGE_TOKEN.
+# Nota: jadual (cron) GitHub hanya berjalan pada branch default (main).
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (tunjuk sahaja, tak post)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ada post dalam queue?
+        id: check
+        run: |
+          if ls social/queue/*.y*ml >/dev/null 2>&1; then echo "has=true" >> "$GITHUB_OUTPUT"; else echo "has=false" >> "$GITHUB_OUTPUT"; echo "Queue kosong."; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.check.outputs.has == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Pasang pakej
+        if: steps.check.outputs.has == 'true'
+        run: pip install requests pyyaml
+
+      - name: Terbitkan
+        if: steps.check.outputs.has == 'true'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          SOCIAL_IMAGE_BRANCH: ${{ github.ref_name }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python social/scripts/post_queue.py --dry-run
+          else
+            python social/scripts/post_queue.py
+          fi
+
+      - name: Commit keputusan
+        if: always() && steps.check.outputs.has == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A social/queue social/posted
+          git diff --cached --quiet || (git commit -m "social: kemas kini status post" && git push)
