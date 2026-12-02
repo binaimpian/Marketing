@@ -1,0 +1,31 @@
+{
+  "nama": "HT TT BUKIT KUCHING 8",
+  "vo_skrip": "Lebar panjangnya 33 × 31 kaki, bersamaan 789 kaki persegi, 3 bilik dan 2 bilik air",
+  "vo_durasi": 8.8,
+  "ekor_senyap": 1.0,
+  "lebar_kaki": 33,
+  "panjang_kaki": 31,
+  "keluasan_kps": 789,
+
+  "_nota_masa": "Masa (saat) setiap babak ikut VO. Laraskan jika VO baharu berbeza.",
+  "masa": {
+    "pelan": 0.0,
+    "dimensi_lebar": 0.4,
+    "dimensi_panjang": 1.4,
+    "keluasan": 2.8,
+    "bilik": [5.2, 5.6, 6.0],
+    "bilik_air": [7.0, 7.4],
+    "penutup": 8.8
+  },
+
+  "_nota_bilik": "Susun atur ANGGARAN dalam koordinat 0..1 (x ke kanan = lebar, y ke bawah = panjang). Ubah ikut pelan lantai sebenar. jenis: bilik | bilik_air | lain",
+  "bilik": [
+    {"label": "Bilik Utama", "jenis": "bilik",     "x": 0.00, "y": 0.00, "w": 0.42, "h": 0.40},
+    {"label": "Bilik Air 1", "jenis": "bilik_air", "x": 0.42, "y": 0.00, "w": 0.16, "h": 0.22},
+    {"label": "Bilik 2",     "jenis": "bilik",     "x": 0.58, "y": 0.00, "w": 0.42, "h": 0.40},
+    {"label": "Ruang Tamu",  "jenis": "lain",      "x": 0.00, "y": 0.40, "w": 0.55, "h": 0.60},
+    {"label": "Bilik Air 2", "jenis": "bilik_air", "x": 0.55, "y": 0.40, "w": 0.15, "h": 0.24},
+    {"label": "Bilik 3",     "jenis": "bilik",     "x": 0.70, "y": 0.40, "w": 0.30, "h": 0.28},
+    {"label": "Dapur",       "jenis": "lain",      "x": 0.55, "y": 0.68, "w": 0.45, "h": 0.32}
+  ]
+}
