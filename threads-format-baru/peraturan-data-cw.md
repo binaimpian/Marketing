@@ -24,6 +24,14 @@
 - Topik larangan: hina atau rendahkan keluarga, terutama mak.
 
 ## Syarikat
+- Renovation: hanya projek besar (tambah bilik, besarkan dapur, dll). Kerja kecil (contoh betulkan siling) tidak diterima.
+- Link di bio: dijawab manusia, bukan robot. Team sales agihkan leads kepada ahli sales.
 - Kontraktor berdaftar CIDB gred G3. Bayaran ikut progress pembinaan; personal loan diterima.
 - Tempoh bina ikut perjanjian 6 bulan; rumah kecil ada yang siap 2–3 bulan (cerita owner).
 - Kawasan: Selangor, Negeri Sembilan, Melaka, Johor, Perak, sempadan Pahang.
+
+## Values (Doa Pagi & Values + CTA malam)
+- Doa Pagi: doa Al-Quran, zikir dan selawat ringkas dibenarkan. Sebut surah & ayat, maksud, manfaat. Tiada tafsir mendalam.
+- Elak tema sensitif (kematian, sakit berat, isu rumah tangga, hutang).
+- Nama Bina Impian Empire boleh disebut, sekali seminggu dalam Values malam; selebihnya CTA neutral.
+- Kempen Raya 2027: tema raikan Raya di rumah baru, mula sekarang. Jangan janji tarikh siap (perjanjian 6 bulan).
