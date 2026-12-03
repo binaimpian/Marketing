@@ -1,20 +1,28 @@
-# Video Pelan Lantai – Slim River
+# Video Pelan Lantai
 
-`video-pelan-slim-river.mp4`: 1920×1080, 9.8 saat, gaya sama seperti video contoh TEMPLATE_PELAN.
-Rumah 35' × 37', 1,075 kaki persegi, 3 bilik tidur, 2 bilik air.
+Video animasi pelan lantai 1920×1080, 9.8 saat, gaya sama seperti video contoh TEMPLATE_PELAN.
+
+| Video | Rumah |
+|---|---|
+| `video-pelan-slim-river.mp4` | Slim River: 35' × 37', 1,075 kps, 3 bilik tidur, 2 bilik air |
+| `video-pelan-sg-manggis-3.mp4` | Sg. Manggis 3: 20' × 30', 560 kps, 1 bilik tidur, 1 bilik air, surau |
 
 ## Cara buat semula / tukar data
-Edit bahagian `DATA RUMAH` dalam `render_landskap.py` (lokasi, ukuran, keluasan), kemudian:
+Data setiap rumah (lokasi, ukuran, keluasan, dinding, pintu, tingkap, bilik) ada dalam folder `rumah/`.
+Edit fail rumah, kemudian:
 
 ```bash
-python3 render_landskap.py
+python3 render_pelan.py rumah/sg_manggis_3.py
 ```
 
-Untuk pelan lain, koordinat dinding/bilik (`WALLS`, `LABELS`, `BEDROOMS`, `BATHS`) perlu dikemas kini ikut gambar pelan.
+Untuk semak satu frame dahulu: `python3 render_pelan.py rumah/sg_manggis_3.py 7.4` (simpan `still-7.4.png`).
+
+Rumah baru: salin fail dalam `rumah/`, tukar koordinat ikut pelan (pelan dengan ukuran kaki paling mudah, contoh `sg_manggis_3.py`).
 
 | Fail | Isi |
 |---|---|
-| `pelan.png` | Pelan asal |
-| `render_landskap.py` | Skrip lukis & animasi |
+| `render_pelan.py` | Skrip lukis & animasi |
+| `rumah/*.py` | Data setiap rumah |
+| `pelan-slim-river.png`, `pelan-sg-manggis-3.pdf` | Pelan asal |
 | `template-audio.m4a` | Audio dari video contoh |
 | `fonts/` | Montserrat (OFL) |

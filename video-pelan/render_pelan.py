@@ -1,21 +1,19 @@
 """Video pelan lantai gaya TEMPLATE_PELAN (1920x1080, 30fps, 9.8s).
-Jalankan:  python3 render_landskap.py            -> video
-           python3 render_landskap.py 4.0 7.4     -> still pada saat tertentu
+Jalankan:  python3 render_pelan.py rumah/sg_manggis_3.py           -> video
+           python3 render_pelan.py rumah/sg_manggis_3.py 4.0 7.4   -> still pada saat tertentu
+Data setiap rumah (ukuran, dinding, pintu, bilik) dalam folder rumah/.
 """
-import os, sys, subprocess, math
+import os, sys, subprocess, math, runpy
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H, FPS, DUR = 1920, 1080, 30, 9.8
 SS = 2  # supersample untuk lapisan statik
-
-# ---------------- DATA RUMAH ----------------
-LOKASI = "SLIM RIVER"
-LEBAR, PANJANG = 35, 37          # kaki
-KELUASAN = 1075                   # kaki persegi
 AUDIO = os.path.join(HERE, "template-audio.m4a")  # audio dari video contoh
 
+C = runpy.run_path(sys.argv[1])
+LOKASI, LEBAR, PANJANG, KELUASAN = C["LOKASI"], C["LEBAR"], C["PANJANG"], C["KELUASAN"]
 # ---------------- WARNA ----------------
 BG1, BG2 = (15, 31, 79), (8, 19, 50)
 FLOOR = (24, 47, 101)
@@ -37,47 +35,17 @@ def F(w, s):
     if k not in _fc: _fc[k] = ImageFont.truetype(os.path.join(FD, f"Montserrat-{w}.ttf"), s)
     return _fc[k]
 
-# ---------------- GEOMETRI PELAN (koordinat gambar asal 739x714) ----------------
-PX0, PY0, PX1, PY1 = 12, 10, 672, 705
-S = 830 / (PY1 - PY0)
-OX = 200 - PX0 * S
-OY = 175 - PY0 * S
+# ---------------- GEOMETRI PELAN (dari fail rumah/) ----------------
+PX0, PY0, PX1, PY1 = C["HOUSE"]
+fx, fy, fw, fh = C["FIT"]
+S = min(fw / (PX1 - PX0), fh / C.get("FIT_H_UNITS", PY1 - PY0))
+OX = fx + (fw - (PX1 - PX0) * S) / 2 - PX0 * S
+OY = fy - PY0 * S
 def P(x, y): return (OX + x * S, OY + y * S)
-
-WALLS = [  # (x0,y0,x1,y1)
-    (12, 10, 672, 10), (12, 10, 12, 705), (12, 705, 485, 705),
-    (672, 10, 672, 215), (672, 275, 672, 293), (483, 293, 672, 293),
-    (483, 293, 483, 612), (195, 612, 238, 612), (325, 612, 483, 612),
-    (195, 383, 195, 705), (200, 612, 200, 705),
-    (12, 190, 135, 190), (185, 190, 205, 190), (245, 190, 305, 190), (355, 190, 483, 190),
-    (195, 10, 195, 190), (292, 10, 292, 190), (483, 10, 483, 190),
-    (97, 190, 97, 383), (12, 383, 50, 383), (92, 383, 130, 383), (185, 383, 195, 383),
-    (12, 480, 125, 480),
-]
-WINDOWS = [(12, 65, 12, 135), (12, 265, 12, 330), (228, 10, 262, 10), (350, 10, 425, 10),
-           (25, 705, 65, 705), (140, 705, 185, 705), (540, 293, 615, 293), (365, 612, 440, 612)]
-SLIDING = (483, 315, 483, 425)
-DOORS = [  # (cx, cy, r, a0, a1, leaf_end)
-    (185, 190, 50, 180, 270, (185, 140)),
-    (205, 190, 40, 270, 360, (205, 150)),
-    (305, 190, 50, 270, 360, (305, 140)),
-    (92, 383, 42, 180, 270, (92, 341)),
-    (185, 383, 55, 90, 180, (185, 438)),
-    (238, 612, 43, 270, 360, (238, 569)),
-    (325, 612, 43, 180, 270, (325, 569)),
-    (672, 275, 60, 270, 360, (732, 275)),
-]
-LABELS = {  # nama: (x, y)
-    "BILIK 2": (100, 100), "BILIK\nAIR 2": (243, 100), "BILIK 3": (388, 100),
-    "DAPUR": (577, 160), "BILIK\nAIR 1": (55, 290), "RUANG\nKELUARGA": (200, 290),
-    "RUANG MAKAN": (390, 290), "ALMARI": (103, 432), "BILIK UTAMA": (103, 600),
-    "RUANG TAMU": (340, 480), "FOYER": (340, 660),
-}
-BEDROOMS = [((12, 480, 195, 705), 1, "BILIK UTAMA"), ((12, 10, 195, 190), 2, "BILIK 2"),
-            ((292, 10, 483, 190), 3, "BILIK 3")]
-BATHS = [((12, 190, 97, 383), 1, "BILIK\nAIR 1"), ((195, 10, 292, 190), 2, "BILIK\nAIR 2")]
-FLOOR_POLY = [(12, 10), (672, 10), (672, 293), (483, 293), (483, 705), (12, 705)]
-FOYER = (200, 612, 485, 705)
+WALLS, WINDOWS, DOORS, LABELS = C["WALLS"], C["WINDOWS"], C["DOORS"], C["LABELS"]
+GROUP_COL = {"gold": ((199, 172, 84), (254, 195, 31), (12, 24, 66)),
+             "blue": ((52, 132, 190), (66, 160, 220), (255, 255, 255)),
+             "green": ((46, 150, 120), (60, 200, 150), (255, 255, 255))}
 
 # ---------------- LAPISAN STATIK ----------------
 def sP(x, y): x, y = P(x, y); return (x * SS, y * SS)
@@ -98,7 +66,8 @@ def background():
 
 def floor_mask():
     m = mk("L", 0); d = ImageDraw.Draw(m)
-    d.polygon([sP(*p) for p in FLOOR_POLY], fill=255)
+    for poly in C["FLOOR_POLY"]:
+        d.polygon([sP(*p) for p in poly], fill=255)
     return np.array(down(m)).astype(np.float32) / 255
 
 def rect_mask(box):
@@ -108,39 +77,45 @@ def rect_mask(box):
 
 def lines_layer():
     im = mk(); d = ImageDraw.Draw(im)
-    wt = int(13 * SS)
-    # foyer sedikit lebih cerah
-    d.rectangle([*sP(FOYER[0], FOYER[1]), *sP(FOYER[2], FOYER[3])], fill=(255, 255, 255, 14))
-    for (x0, y0, x1, y1) in WALLS:
+    wt = int(C.get("WALL_W", 13) * SS)
+    for bx in C.get("LIGHT", []):
+        d.rectangle([*sP(bx[0], bx[1]), *sP(bx[2], bx[3])], fill=(255, 255, 255, 14))
+    def bar(x0, y0, x1, y1, h, col):
         a, b = sP(x0, y0), sP(x1, y1)
-        h = wt / 2
-        d.rectangle([min(a[0], b[0]) - h, min(a[1], b[1]) - h, max(a[0], b[0]) + h, max(a[1], b[1]) + h], fill=WALL)
-    for (x0, y0, x1, y1) in WINDOWS:
-        a, b = sP(x0, y0), sP(x1, y1); h = wt / 2 - 2 * SS
-        d.rectangle([min(a[0], b[0]) - h, min(a[1], b[1]) - h, max(a[0], b[0]) + h, max(a[1], b[1]) + h], fill=WIN)
-    a, b = sP(*SLIDING[:2]), sP(*SLIDING[2:])
-    d.rectangle([a[0] - wt / 2, a[1], b[0] + wt / 2, b[1]], fill=FLOOR)
-    for off in (-3, 3):
-        d.line([(a[0] + off * SS, a[1]), (b[0] + off * SS, b[1])], fill=WIN, width=2 * SS)
+        d.rectangle([min(a[0], b[0]) - h, min(a[1], b[1]) - h, max(a[0], b[0]) + h, max(a[1], b[1]) + h], fill=col)
     thin = (170, 190, 240)
+    for pl in C.get("THIN", []):
+        d.line([sP(*p) for p in pl], fill=thin, width=2 * SS, joint="curve")
+    for w_ in WALLS: bar(*w_, wt / 2, WALL)
+    for w_ in WINDOWS: bar(*w_, wt / 2 - 2 * SS, WIN)
+    for (x0, y0, x1, y1) in C.get("VENTS", []):  # batu angin: blok kecil berselang
+        a, b = sP(x0, y0), sP(x1, y1)
+        bar(x0, y0, x1, y1, wt / 2, WALL)
+        n = int(abs(b[1] - a[1]) / (8 * SS)) if x0 == x1 else int(abs(b[0] - a[0]) / (8 * SS))
+        for k in range(n):
+            if x0 == x1:
+                yy = a[1] + (k + 0.5) * (b[1] - a[1]) / n
+                d.rectangle([a[0] - wt / 2 + 2 * SS, yy - 1.5 * SS, a[0] + wt / 2 - 2 * SS, yy + 1.5 * SS], fill=FLOOR)
+    for (x0, y0, x1, y1) in C.get("SLIDING", []):
+        a, b = sP(x0, y0), sP(x1, y1)
+        d.rectangle([a[0] - wt / 2, a[1], b[0] + wt / 2, b[1]], fill=FLOOR)
+        for off in (-3, 3):
+            d.line([(a[0] + off * SS, a[1]), (b[0] + off * SS, b[1])], fill=WIN, width=2 * SS)
     for (cx, cy, r, a0, a1, le) in DOORS:
         c = sP(cx, cy); rr = r * S * SS
         d.arc([c[0] - rr, c[1] - rr, c[0] + rr, c[1] + rr], a0, a1, fill=thin, width=2 * SS)
         d.line([c, sP(*le)], fill=WALL, width=3 * SS)
-    # kaunter dapur + sink
-    d.line([sP(552, 16), sP(552, 48), sP(628, 48), sP(628, 125), sP(666, 125)], fill=thin, width=2 * SS)
-    for sx in (560, 592):
-        d.rounded_rectangle([*sP(sx, 20), *sP(sx + 26, 42)], 4 * SS, outline=thin, width=2 * SS)
-    # tiang foyer + garisan tepi foyer
-    d.line([sP(485, 612), sP(485, 690)], fill=(170, 190, 240), width=2 * SS)
-    d.rectangle([*sP(470, 690), *sP(485, 705)], fill=(200, 210, 240))
+    for bx in C.get("SINKS", []):
+        d.rounded_rectangle([*sP(bx[0], bx[1]), *sP(bx[2], bx[3])], 4 * SS, outline=thin, width=2 * SS)
+    for bx in C.get("POSTS", []):
+        d.rectangle([*sP(bx[0], bx[1]), *sP(bx[2], bx[3])], fill=(200, 210, 240))
     return np.array(down(im)).astype(np.float32)
 
 def text_layer(names=None):
     im = mk(); d = ImageDraw.Draw(im)
     for name, (x, y) in LABELS.items():
         if names is not None and name not in names: continue
-        fs = 22 if "\n" in name else 25
+        fs = C.get("LABEL_SIZE", {}).get(name, 22 if "\n" in name else 25)
         d.multiline_text(sP(x, y), name, font=F(800, fs * SS), fill=(255, 255, 255), anchor="mm",
                          align="center", spacing=2 * SS)
     return np.array(down(im)).astype(np.float32)
@@ -157,8 +132,15 @@ BGA = background()
 FM = floor_mask()
 LINES = lines_layer()
 TEXT = text_layer()
-BED_M = [rect_mask(b) for b, _, _ in BEDROOMS]
-BATH_M = [rect_mask(b) for b, _, _ in BATHS]
+GROUPS = []   # (label, warna bilik, warna lencana, warna teks, [(mask, nombor, label, badge img, masa)])
+_t = 5.3
+for gl, gc, rooms in C["GROUPS"]:
+    rc, bc, tc = GROUP_COL[gc]
+    rs = []
+    for box, n, name in rooms:
+        rs.append((rect_mask(box), n, name, badge(n, bc, tc), _t)); _t += 0.3
+    GROUPS.append((gl, rc, bc, rs))
+    _t += 0.15
 X = np.arange(W, dtype=np.float32)[None, :]
 Y = np.arange(H, dtype=np.float32)[:, None]
 
@@ -236,9 +218,7 @@ BIG = F(900, 96)
 N_L, N_X, N_P = text_img(f"{LEBAR}'", BIG, GOLD), text_img("×", F(900, 84), (255, 255, 255)), text_img(f"{PANJANG}'", BIG, GOLD)
 SUBTXT = text_img("lebar × panjang (kaki)", F(600, 23), SUB)
 KPS = text_img("kaki", F(800, 38), (225, 232, 255)), text_img("persegi", F(800, 38), (225, 232, 255))
-LBL_BT, LBL_BA = text_img("BILIK TIDUR", F(800, 25), (225, 232, 255)), text_img("BILIK AIR", F(800, 25), (225, 232, 255))
-BADGE_BED = [badge(n, GOLD, NAVY_TXT) for _, n, _ in BEDROOMS]
-BADGE_BATH = [badge(n, (66, 160, 220), (255, 255, 255)) for _, n, _ in BATHS]
+GROUP_LBL = [text_img(g[0], F(800, 25 if len(GROUPS) < 3 else 21), (225, 232, 255)) for g in GROUPS]
 _num_cache = {}
 LUAS_FS = 118  # kecilkan sehingga nombor + 'persegi' muat dalam kad
 while LUAS_FS > 60 and text_img(f"{KELUASAN:,}", F(900, LUAS_FS), GOLD).width + 22 + KPS[1].width > PW - 60:
@@ -291,12 +271,10 @@ def frame(i):
             floor = floor * (1 - dim) + np.array(FLOOR_DIM, np.float32) * dim
         img[..., :3] = img[..., :3] * (1 - fm[..., None]) + floor * fm[..., None]
         # bilik tidur & bilik air menyala satu-satu
-        for k, m in enumerate(BED_M):
-            a = eo((t - (5.3 + 0.3 * k)) / 0.25)
-            if a > 0: tint(img, m * wipe, ROOM_GOLD, a)
-        for k, m in enumerate(BATH_M):
-            a = eo((t - (6.35 + 0.3 * k)) / 0.25)
-            if a > 0: tint(img, m * wipe, BATH_BLUE, a)
+        for gl, rc, bc, rs in GROUPS:
+            for m, n, name, bimg, t0 in rs:
+                a = eo((t - t0) / 0.25)
+                if a > 0: tint(img, m * wipe, rc, a)
         lw = LINES.copy(); lw[..., 3] *= wipe
         over(img, lw)
 
@@ -305,14 +283,13 @@ def frame(i):
     if la > 0: over(img, TEXT, la)
 
     # --- lencana nombor
-    for k, (box, n, name) in enumerate(BEDROOMS):
-        a = (t - (5.3 + 0.3 * k)) / 0.25
-        if a > 0:
-            x, y = P(*LABELS[name]); paste(img, BADGE_BED[k], (x - 26, y - 72), eo(a), back(a))
-    for k, (box, n, name) in enumerate(BATHS):
-        a = (t - (6.35 + 0.3 * k)) / 0.25
-        if a > 0:
-            x, y = P(*LABELS[name]); paste(img, BADGE_BATH[k], (x - 26, y - 82), eo(a), back(a))
+    for gl, rc, bc, rs in GROUPS:
+        for m, n, name, bimg, t0 in rs:
+            a = (t - t0) / 0.25
+            if a > 0:
+                x, y = P(*LABELS[name])
+                dx, dy = C.get("BADGE_OFFSET", {}).get(name, (0, -82 if "\n" in name else -72))
+                paste(img, bimg, (x - 26 + dx, y + dy), eo(a), back(a))
 
     # --- garis dimensi atas (lebar)
     dt = eo((t - 1.4) / 0.45)
@@ -373,19 +350,16 @@ def frame(i):
     if card("susun", 5.0) > 0:
         y = CARDS["susun"][0]
         dv = eo((t - 5.2) / 0.3)
-        if dv > 0: draw_line(img, (PX + PW / 2, y + 40), (PX + PW / 2, y + 40 + 165 * dv), 2, (60, 90, 190))
-        nb = sum(1 for k in range(3) if t >= 5.3 + 0.3 * k)
-        if nb:
-            ni = num_img(str(nb), 110, GOLD); cxl = PX + PW / 4
-            a0 = (t - 5.3) / 0.25
-            paste(img, ni, (cxl - ni.width / 2, y + 55), 1, back(a0) if a0 < 1 else 1)
-            paste(img, LBL_BT, (cxl - LBL_BT.width / 2, y + 172), eo(a0))
-        nw = sum(1 for k in range(2) if t >= 6.35 + 0.3 * k)
-        if nw:
-            ni = num_img(str(nw), 110, (66, 160, 220)); cxr = PX + PW * 3 / 4
-            a0 = (t - 6.35) / 0.25
-            paste(img, ni, (cxr - ni.width / 2, y + 55), 1, back(a0) if a0 < 1 else 1)
-            paste(img, LBL_BA, (cxr - LBL_BA.width / 2, y + 172), eo(a0))
+        ng = len(GROUPS); colw = PW / ng
+        for gi, (gl, rc, bc, rs) in enumerate(GROUPS):
+            if gi: draw_line(img, (PX + colw * gi, y + 40), (PX + colw * gi, y + 40 + 165 * dv), 2, (60, 90, 190))
+            cnt = sum(1 for r in rs if t >= r[4])
+            if cnt:
+                ni = num_img(str(cnt), 110, bc); cx = PX + colw * (gi + 0.5)
+                a0 = (t - rs[0][4]) / 0.25
+                paste(img, ni, (cx - ni.width / 2, y + 55), 1, back(a0) if a0 < 1 else 1)
+                li = GROUP_LBL[gi]
+                paste(img, li, (cx - li.width / 2, y + 172), eo(a0))
 
     # --- pudar ke gelap di hujung
     fo = eio((t - 9.25) / 0.5)
@@ -393,11 +367,11 @@ def frame(i):
     return Image.fromarray(np.clip(img[..., :3], 0, 255).astype(np.uint8))
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1:
-        for s in sys.argv[1:]:
+    if len(sys.argv) > 2:
+        for s in sys.argv[2:]:
             frame(int(float(s) * FPS)).save(os.path.join(HERE, f"still-{s}.png"))
         sys.exit()
-    out = os.path.join(HERE, "video-pelan-slim-river.mp4")
+    out = os.path.join(HERE, C["OUT"])
     N = int(round(DUR * FPS))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-"]
