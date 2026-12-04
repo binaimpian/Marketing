@@ -1,0 +1,32 @@
+// Rough thumbnail 24–31/12/2026 — sumber: tab "Monitor Video TikTok", baris 49–55
+// Teks dalam [kurungan] = perkataan yang ditonjolkan (kuning).
+window.T = [
+ {row:49,date:'24/12/2026',day:'Khamis',time:'12:00',title:'Rumah cantik hitam putih — Rantau Panjang 4',pillar:'Project',
+  hook:'Rumah hitam putih ni… [berapa harga?]',sub:'1,278 kps · 3 bilik · Klang',
+  alt:['Tuan rumah design sendiri, ni hasilnya','Hitam putih tak pernah gagal'],
+  frame:'Fasad penuh rumah hitam putih, sudut 3/4 depan, langit cerah',style:'photo'},
+ {row:50,date:'25/12/2026',day:'Jumaat',time:'11:00',title:'Info binaan rumah — KG Perepat 3',pillar:'Education',
+  hook:'[5 bilik] atas tanah sendiri. Ni info penuh dia',sub:'40×50 kaki · 1,608 kps · 3 bilik air',
+  alt:['Rumah 5 bilik: apa yang tuan rumah minta?','Keluarga besar? Tengok susun atur ni'],
+  frame:'Rumah coklat dari depan (kolaj 3 pandangan pun boleh)',style:'info'},
+ {row:51,date:'26/12/2026',day:'Sabtu',time:'12:00',title:'Hiburan team — Sempat main begininya',pillar:'Engagement',
+  hook:'Team kontraktor bila [klien tak tengok] 😂',sub:'',
+  alt:['Rehat 5 minit je bos…','Ni la kerja sebenar team kami 🙂‍↔️'],
+  frame:'Muka staf paling ekspresif / gelak, close-up',style:'fun'},
+ {row:52,date:'28/12/2026',day:'Isnin',time:'11:00',title:'Site inspection bersama tuan rumah — Part 1',pillar:'Trust',
+  hook:'[Jangan terima kunci] sebelum check benda ni',sub:'Inspection bersama tuan rumah · PART 1',
+  alt:['Ni cara kami inspect rumah dengan tuan rumah','Jarang kontraktor tunjuk video macam ni'],
+  frame:'Staf & tuan rumah tunjuk/periksa dinding atau sudut rumah',style:'series',part:1},
+ {row:53,date:'29/12/2026',day:'Selasa',time:'12:00',title:'Saiz bilik air untuk basuh cadar & langsir',pillar:'Education',
+  hook:'Saiz bilik air yang ramai [menyesal] tak besarkan',sub:'Cukup ke nak basuh cadar & langsir?',
+  alt:['Bilik air kecil = sakit pinggang basuh cadar','Keluarga besar, bilik air kena saiz ni'],
+  frame:'Bilik air luas, staf berdiri tunjuk keluasan (wide shot)',style:'info'},
+ {row:54,date:'30/12/2026',day:'Rabu',time:'11:00',title:'Inspection bersama tuan rumah — Part 2',pillar:'Trust',
+  hook:'Benda ni ramai tuan rumah [terlepas pandang]',sub:'Inspection bersama tuan rumah · PART 2',
+  alt:['Part 2: kali ni kami check bahagian ni','Check ni dulu sebelum pindah masuk'],
+  frame:'Close-up tangan periksa kemasan (jubin / pintu / tingkap)',style:'series',part:2},
+ {row:55,date:'31/12/2026',day:'Khamis',time:'12:00',title:'Rumah siap custom — Rantau Panjang 3',pillar:'Project',
+  hook:'Tanah lebar [20 kaki] je. Muat 3 bilik?',sub:'20×51.5 kaki · 1,030 kps · 2 bilik air',
+  alt:['Tanah sempit memanjang? Boleh bina macam ni','Tanah kecil bukan alasan'],
+  frame:'Rumah dari depan, nampak lebar sempit & panjang (drone kalau ada)',style:'photo'}
+];

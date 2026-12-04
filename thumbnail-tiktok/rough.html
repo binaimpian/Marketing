@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Rough Thumbnail</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Anton&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#ddd}
+.t{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff;margin-bottom:20px}
+/* placeholder for the video frame */
+.ph{position:absolute;inset:0;background:repeating-linear-gradient(45deg,#8b96a8 0 40px,#94a0b2 40px 80px)}
+.ph .f{position:absolute;top:470px;left:50%;transform:translateX(-50%);width:640px;font-size:28px !important;text-align:center;background:rgba(20,38,74,.75);border:4px dashed #fff;border-radius:30px;padding:28px;font-size:28px;font-weight:600;line-height:1.4}
+.ph .f b{display:block;font-size:26px;letter-spacing:4px;color:#FFD86B;margin-bottom:12px}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,40,.0) 30%,rgba(10,20,40,.85) 78%)}
+/* 3:4 grid-safe guide (IG profile grid crops reels to 1080x1440 centre) */
+.safe{position:absolute;left:0;right:0;top:240px;height:1440px;border-top:4px dashed #e1306c;border-bottom:4px dashed #e1306c;z-index:9;pointer-events:none}
+.safe span{position:absolute;right:16px;top:8px;background:#e1306c;color:#fff;font-size:22px;font-weight:700;padding:4px 12px;border-radius:8px}
+/* text block */
+.hook{position:absolute;left:70px;right:70px;bottom:520px;font-weight:900;font-size:112px;line-height:1.02;text-transform:uppercase;text-shadow:0 6px 24px rgba(0,0,0,.45);z-index:3}
+.hook em{font-style:normal;color:#203A68;background:#F5B82E;padding:0 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-shadow:none}
+.sub{position:absolute;left:70px;right:70px;bottom:410px;font-size:40px;font-weight:700;color:#FFD86B;z-index:3}
+.logo{position:absolute;top:290px;left:70px;width:170px;z-index:3}
+.pill{position:absolute;top:300px;right:70px;background:#fff;color:#203A68;font-weight:800;font-size:28px;letter-spacing:3px;padding:12px 26px;border-radius:40px;z-index:3}
+.meta{position:absolute;top:40px;left:40px;right:40px;display:flex;justify-content:space-between;font-size:26px;font-weight:700;z-index:10}
+.meta span{background:#111;color:#fff;padding:8px 16px;border-radius:10px}
+/* style variants */
+.s-info .hook{bottom:560px}
+.s-info .bar{position:absolute;left:70px;bottom:440px;width:180px;height:14px;background:#F5B82E;z-index:3}
+.s-info .sub{bottom:370px;color:#fff}
+.s-fun .ph .f{top:1150px}
+.s-fun .hook{top:420px;bottom:auto;font-size:118px;text-align:center}
+.s-fun .shade{background:linear-gradient(180deg,rgba(10,20,40,.8) 15%,rgba(10,20,40,0) 55%)}
+.s-fun .hook em{background:#fff}
+.s-series .part{position:absolute;right:70px;bottom:700px;width:220px;height:220px;border-radius:50%;background:#F5B82E;color:#203A68;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Anton;font-size:120px;line-height:.9;z-index:4;border:8px solid #fff}
+.s-series .part small{font-family:Poppins;font-weight:800;font-size:30px;letter-spacing:4px}
+.s-series .hook{right:310px;font-size:100px}
+</style></head><body>
+<script src="data.js"></script>
+<script>
+const em=s=>s.replace(/\[(.+?)\]/g,'<em>$1</em>');
+document.body.insertAdjacentHTML('beforeend',T.map((t,i)=>`
+<div class="t s-${t.style}" id="t${i}">
+ <div class="ph"><div class="f"><b>FRAME DARI VIDEO</b>${t.frame}</div></div>
+ <div class="shade"></div>
+ <div class="meta"><span>${t.day} ${t.date} · ${t.time}</span><span>Baris ${t.row} · ${t.pillar}</span></div>
+ <img class="logo" src="../ig-story-poll/logo.svg">
+ ${t.style!='fun'?`<div class="pill">${t.pillar.toUpperCase()}</div>`:''}
+ ${t.part?`<div class="part"><small>PART</small>${t.part}</div>`:''}
+ <div class="hook">${em(t.hook)}</div>${t.style=='info'?'<div class="bar"></div>':''}
+ ${t.sub?`<div class="sub">${t.sub}</div>`:''}
+ <div class="safe"><span>Kawasan nampak di grid IG (3:4)</span></div>
+</div>`).join(''));
+</script></body></html>
