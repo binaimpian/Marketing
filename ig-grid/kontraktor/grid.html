@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+/* Kanvas penuh grid 3x3. Setiap tile nampak = 1012.5 x 1350 (3:4), tepi 33.75 px kiri & kanan untuk saiz posting 1080 x 1350. */
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#203A68;--navy2:#162A4D;--gold:#C1925A;--gold2:#D9B07C;--yel:#F4C23D;--cream:#F5F1EA}
+body{width:3105px;height:4050px;position:relative;overflow:hidden;font-family:Poppins,sans-serif;background:var(--cream)}
+svg.bg{position:absolute;inset:0}
+.t{position:absolute;width:1012.5px;height:1350px}
+.in{position:absolute;left:90px;right:90px}
+h2{font:900 128px/1 'Playfair Display',serif;letter-spacing:-1px}
+h2 i{font-style:italic}
+.sub{font:600 40px/1.3 Poppins;margin-top:22px}
+.nv h2{color:#fff}.nv h2 i{color:var(--yel)}.nv .sub{color:var(--gold2)}
+.lt h2{color:var(--navy)}.lt h2 i{color:var(--gold)}.lt .sub{color:#4b5a73}
+.chip{position:absolute;background:var(--navy);color:#fff;font:700 30px Poppins;padding:12px 26px;border-radius:40px;white-space:nowrap;box-shadow:0 8px 18px #0003}
+.chip.g{background:var(--yel);color:var(--navy)}
+.tag{display:inline-block;font:700 28px Poppins;letter-spacing:1px;padding:10px 24px;border-radius:30px;background:var(--yel);color:var(--navy);margin-bottom:28px}
+.lt .tag{background:var(--navy);color:#fff}
+.steps{position:absolute;left:90px;right:90px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;text-align:center}
+.steps b{display:grid;place-items:center;width:120px;height:120px;margin:0 auto 14px;border-radius:50%;background:var(--navy);color:#fff;font:900 64px 'Playfair Display'}
+.steps span{font:700 28px/1.2 Poppins;color:var(--navy)}
+.pill{display:inline-block;background:var(--navy);color:#fff;font:800 64px Poppins;padding:22px 50px;border-radius:70px;box-shadow:0 14px 30px #0003}
+</style></head><body>
+<svg class="bg" width="3105" height="4050" viewBox="0 0 3105 4050">
+<defs>
+ <pattern id="grid" width="75" height="75" patternUnits="userSpaceOnUse"><path d="M75 0H0V75" fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="2"/></pattern>
+ <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="4" fill="#fff" fill-opacity=".55"/></pattern>
+ <pattern id="brick" width="96" height="48" patternUnits="userSpaceOnUse"><rect width="96" height="48" fill="#B4552F"/><path d="M0 0H96M0 24H96M0 48H96M48 0V24M0 24V48M96 24V48" stroke="#E3C7A8" stroke-width="4"/></pattern>
+ <pattern id="tiles" width="60" height="34" patternUnits="userSpaceOnUse"><path d="M0 33H60" stroke="#000" stroke-opacity=".22" stroke-width="4"/></pattern>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF8F2"/><stop offset="1" stop-color="#EDE4D4"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D9E8F2"/><stop offset=".55" stop-color="#9DBDD3"/><stop offset="1" stop-color="#6F93AE"/></linearGradient>
+ <clipPath id="cA"><rect x="0" y="0" width="1046.25" height="4050"/></clipPath>
+ <clipPath id="cB"><rect x="1046.25" y="0" width="1012.5" height="4050"/></clipPath>
+ <clipPath id="cC"><rect x="2058.75" y="0" width="1046.25" height="4050"/></clipPath>
+ <g id="roof"><polygon points="170,770 520,470 2560,470 2940,770"/><polygon points="2190,790 2580,400 2970,790"/></g>
+</defs>
+
+<!-- BARIS 1: navy + garis bumbung emas gergasi (motif logo) -->
+<rect width="3105" height="1350" fill="#203A68"/>
+<rect width="3105" height="1350" fill="url(#grid)"/>
+<polyline points="80,1350 80,1230 1552,640 3025,1230 3025,1350" fill="none" stroke="#C1925A" stroke-width="16" stroke-linejoin="miter"/>
+<polyline points="2380,971 2380,780 2470,780 2470,1007" fill="none" stroke="#C1925A" stroke-width="16"/>
+<g fill="#C1925A"><rect x="1462" y="900" width="84" height="84"/><rect x="1558" y="900" width="84" height="84"/><rect x="1462" y="996" width="84" height="84"/><rect x="1558" y="996" width="84" height="84"/></g>
+
+<!-- BARIS 2: rumah dari tapak ke siap -->
+<rect y="1350" width="3105" height="1350" fill="url(#sky)"/>
+<g transform="translate(0 1350)">
+ <!-- tanah -->
+ <rect x="0" y="1236" width="2058.75" height="120" fill="#C9A27A"/>
+ <rect x="2058.75" y="1236" width="1046.25" height="120" fill="#7FA25A"/>
+ <!-- C: rumah siap -->
+ <g clip-path="url(#cC)">
+  <rect x="260" y="760" width="2640" height="480" fill="#FBFAF7"/>
+  <rect x="260" y="1196" width="2640" height="44" fill="#203A68"/>
+  <use href="#roof" fill="#2B3A55"/><g fill="url(#tiles)"><use href="#roof"/></g>
+  <path d="M170 770H2240M2190 790L2580 400L2970 790" stroke="#C1925A" stroke-width="16" fill="none"/>
+  <rect x="2250" y="790" width="660" height="450" fill="#F3EEE4"/>
+  <rect x="2290" y="790" width="44" height="450" fill="#203A68"/><rect x="2826" y="790" width="44" height="450" fill="#203A68"/>
+  <rect x="2510" y="880" width="150" height="360" fill="#7A4B2A"/><rect x="2530" y="900" width="110" height="320" fill="none" stroke="#9C6A43" stroke-width="8"/><circle cx="2632" cy="1065" r="9" fill="#C1925A"/>
+  <g stroke="#C1925A" stroke-width="10" fill="url(#glass)"><rect x="2370" y="900" width="110" height="240"/><rect x="2690" y="900" width="110" height="240"/><rect x="2100" y="880" width="120" height="260"/></g>
+  <path d="M2425 900V1140M2745 900V1140M2160 880V1140" stroke="#C1925A" stroke-width="6"/>
+  <circle cx="2585" cy="840" r="14" fill="#FFD27A"/><circle cx="2585" cy="840" r="34" fill="#FFD27A" opacity=".35"/>
+  <rect x="2240" y="1240" width="680" height="24" fill="#D8D2C6"/>
+  <g fill="#4F7A3A"><circle cx="2120" cy="1215" r="50"/><circle cx="2190" cy="1225" r="40"/><circle cx="2960" cy="1210" r="55"/><circle cx="3030" cy="1222" r="42"/></g>
+  <g fill="#6C9A4C"><circle cx="2150" cy="1200" r="32"/><circle cx="2990" cy="1195" r="34"/></g>
+  <rect x="3040" y="900" width="16" height="320" fill="#7A4B2A"/><circle cx="3048" cy="860" r="110" fill="#5E8C45"/><circle cx="3010" cy="820" r="70" fill="#76A659"/>
+ </g>
+ <!-- B: plaster / bumbung naik -->
+ <g clip-path="url(#cB)">
+  <rect x="260" y="760" width="2640" height="480" fill="#C3BEB4"/>
+  <rect x="260" y="760" width="2640" height="480" fill="url(#tiles)" opacity=".15"/>
+  <use href="#roof" fill="#56627A"/><g fill="url(#tiles)"><use href="#roof"/></g>
+  <g fill="#5B5852"><rect x="1150" y="880" width="220" height="260"/><rect x="1500" y="880" width="220" height="260"/><rect x="1850" y="880" width="170" height="260"/></g>
+  <g stroke="#8C8578" stroke-width="10"><path d="M1180 1240H1700"/></g>
+  <!-- tangga & baldi -->
+  <path d="M1760 1240L1830 960M1860 1240L1930 960M1780 1170H1875M1797 1100H1892M1814 1030H1909" stroke="#9C6A43" stroke-width="12"/>
+  <rect x="1300" y="1185" width="70" height="55" rx="8" fill="#F4C23D"/>
+ </g>
+ <!-- A: struktur & bata -->
+ <g clip-path="url(#cA)">
+  <rect x="230" y="1222" width="900" height="30" fill="#8E8A82"/>
+  <rect x="300" y="990" width="300" height="232" fill="url(#brick)"/>
+  <rect x="640" y="800" width="300" height="422" fill="url(#brick)"/>
+  <rect x="980" y="900" width="100" height="322" fill="url(#brick)"/>
+  <rect x="720" y="890" width="150" height="190" fill="#EDE4D4"/>
+  <g fill="#A3A099"><rect x="260" y="760" width="44" height="470"/><rect x="600" y="760" width="44" height="470"/><rect x="940" y="760" width="44" height="470"/><rect x="250" y="740" width="850" height="44"/></g>
+  <g fill="none" stroke="#9C6A43" stroke-width="12"><polyline points="170,770 520,470 1100,470"/><path d="M380 740L520 470L520 740M700 470V740M700 470L880 740M880 470V740M880 470L1060 740M1060 470V740"/></g>
+  <g stroke="#6B7280" stroke-width="14"><path d="M150 1236V660M440 1236V660M150 700H440M150 960H440M150 1180H440M150 960L440 700"/></g>
+  <g fill="#C1925A"><rect x="130" y="944" width="330" height="20"/><rect x="130" y="684" width="330" height="20"/></g>
+  <rect x="470" y="1150" width="110" height="80" fill="#F4C23D"/><path d="M470 1150L525 1110L580 1150" fill="#E0A92A"/>
+ </g>
+</g>
+
+<!-- BARIS 3: tanah bersambung + jalur kuning + pelan lantai -->
+<rect x="0" y="2700" width="2058.75" height="70" fill="#C9A27A"/>
+<rect x="2058.75" y="2700" width="1046.25" height="70" fill="#7FA25A"/>
+<rect x="0" y="2770" width="3105" height="16" fill="#203A68" opacity=".12"/>
+<polygon points="0,3420 3105,3200 3105,3760 0,3980" fill="#F4C23D"/>
+<polygon points="0,3420 3105,3200 3105,3760 0,3980" fill="url(#dots)"/>
+<g fill="none" stroke="#203A68" stroke-opacity=".18" stroke-width="6">
+ <rect x="120" y="3880" width="2860" height="400"/><path d="M700 3880V4050M1350 3880V4050M1950 3880V4050M2500 3880V4050M120 3990H520M1350 3990H1700"/>
+ <path d="M700 3960A80 80 0 0 1 780 3880M1950 3960A80 80 0 0 0 1870 3880"/>
+</g>
+</svg>
+
+<!-- TEKS: tile kiri = x 33.75 + c*1012.5 -->
+<!-- 1 -->
+<div class="t nv" style="left:33.75px;top:0">
+ <img src="../../poster-open-day/brand/logo-on-dark.svg" style="position:absolute;left:90px;top:120px;width:560px">
+ <div class="in" style="top:600px"><div class="sub" style="color:#fff;font-size:44px">Kontraktor bina rumah</div><h2 style="font-size:96px;margin-top:12px"><i>Bina rumah impian anda</i></h2></div>
+</div>
+<!-- 2 -->
+<div class="t nv" style="left:1046.25px;top:0"><div class="in" style="top:130px;text-align:center"><span class="tag">PROJEK SIAP</span><h2 style="font-size:150px">Rumah <i>Siap</i></h2><div class="sub">Hasil kerja kami untuk pelanggan</div></div></div>
+<!-- 3 -->
+<div class="t nv" style="left:2058.75px;top:0"><div class="in" style="top:130px"><span class="tag">SIMPAN POSTING INI</span><h2>Tips Bina <i>Rumah</i></h2><div class="sub">Panduan sebelum anda mula membina</div></div></div>
+<!-- 4 -->
+<div class="t lt" style="left:33.75px;top:1350px"><div class="in" style="top:90px"><span class="tag">PERINGKAT 1</span><h2 style="font-size:116px">Struktur <i>Kukuh</i></h2></div>
+ <div class="chip g" style="left:410px;top:1105px">Tiang &amp; rasuk</div><div class="chip" style="left:560px;top:880px">Dinding bata</div><div class="chip" style="left:300px;top:1250px">Asas &amp; lantai</div></div>
+<!-- 5 -->
+<div class="t lt" style="left:1046.25px;top:1350px"><div class="in" style="top:90px"><span class="tag">PERINGKAT 2</span><h2 style="font-size:116px">Kemasan <i>Teliti</i></h2></div>
+ <div class="chip g" style="left:360px;top:610px">Bumbung</div><div class="chip" style="left:60px;top:960px">Plaster dinding</div><div class="chip" style="left:450px;top:1000px">Bukaan tingkap</div></div>
+<!-- 6 -->
+<div class="t lt" style="left:2058.75px;top:1350px"><div class="in" style="top:90px"><span class="tag">PERINGKAT 3</span><h2 style="font-size:116px">Siap <i>Kunci!</i></h2></div>
+ <div class="chip g" style="left:110px;top:800px">Cat &amp; kemasan</div><div class="chip" style="left:500px;top:1110px">Pintu utama</div><div class="chip" style="left:70px;top:1250px">Landskap</div></div>
+<!-- 7 -->
+<div class="t lt" style="left:33.75px;top:2700px"><div class="in" style="top:150px"><span class="tag">LANGKAH DEMI LANGKAH</span><h2>Proses Bina <i>Rumah</i></h2><div class="sub">Dari bincang hingga serah kunci</div></div>
+ <div class="steps" style="top:780px"><div><b>1</b><span>Konsultasi</span></div><div><b>2</b><span>Pelan</span></div><div><b>3</b><span>Pembinaan</span></div><div><b>4</b><span>Serah kunci</span></div></div></div>
+<!-- 8 -->
+<div class="t lt" style="left:1046.25px;top:2700px"><div class="in" style="top:150px"><span class="tag">ANDA TANYA, KAMI JAWAB</span><h2>Soalan <i>Lazim</i></h2><div class="sub">Kos, tempoh dan kelulusan</div></div>
+ <div style="position:absolute;right:110px;top:560px;font:900 560px/1 'Playfair Display';color:var(--navy)">?</div></div>
+<!-- 9 -->
+<div class="t lt" style="left:2058.75px;top:2700px"><div class="in" style="top:150px"><span class="tag">JOM BINCANG</span><h2>Rumah <i>Anda</i> Seterusnya</h2></div>
+ <div class="in" style="top:690px;text-align:center"><div class="sub" style="color:var(--navy);margin:0 0 24px">WhatsApp kami</div><span class="pill">014-799 2354</span></div></div>
+</body></html>
