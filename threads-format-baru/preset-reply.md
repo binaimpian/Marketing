@@ -18,7 +18,7 @@ Selit {nama} bila boleh, supaya rasa personal. Ubah 1-2 perkataan setiap kali su
 - Semoga dipermudahkan {nama} 🤍 Langkah pertama: semak tanah dulu. Nanti bila dah sedia, link di bio ada.
 
 ## 4. Tanya harga
-- Harga bergantung saiz & design. Untuk rumah ni, harga semasa binaan dah ada dalam post 😊 Nak anggaran untuk tanah korang, boleh isi kat link di bio, team akan kira.
+- Harga bergantung saiz & design. Untuk rumah ni, harga semasa binaan dah ada dalam post 😊 Nak anggaran harga pembinaan rumah, boleh isi kat link di bio.
 - Minimum projek kami RM80K ke atas. Nak tahu anggaran ikut pelan sendiri? Link di bio ya 🤍
 
 ## 5. Tanya kawasan
