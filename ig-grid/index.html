@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pemotong Grid IG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: practical studio tool, confident, Malay.
+   IDEA: an Instagram profile grid on a phone, cut like a poster into tiles.
+   PICTURE: the live grid preview itself, tiles numbered in posting order.
+   COLOUR and TYPE: white / ink #141414, one hot coral #ff4d2e; Archivo Black titles, Inter body.
+   LAYOUT: preview left (phone column), controls right; posting list band below. Stack under 860px. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101010);--ink:light-dark(#141414,#f2f2f2);--mut:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#e3e3e3,#2b2b2b);--card:light-dark(#f5f5f5,#1a1a1a);--acc:#ff4d2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+h1,h2{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0 0 10px}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:26px}
+p{margin:0 0 12px;max-width:68ch}.mut{color:var(--mut);font-size:14px}
+.wrap{max-width:1240px;margin:0 auto}
+.main{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;margin-top:20px}
+.phone{background:#000;border-radius:28px;padding:14px 8px 18px;box-shadow:0 20px 50px -20px rgba(0,0,0,.5)}
+.phead{color:#fff;font-weight:600;text-align:center;padding:4px 0 12px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.tile{position:relative;cursor:pointer;border:0;padding:0;background:#222;display:block;width:100%}
+.tile canvas{display:block;width:100%;height:auto}
+.tile .n{position:absolute;top:5px;left:5px;background:var(--acc);color:#fff;font:600 12px Inter;padding:2px 7px;border-radius:20px}
+.tile.sel{outline:3px solid var(--acc);outline-offset:-3px;z-index:1}
+.ctl{display:grid;gap:18px}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:16px;margin:0;display:grid;gap:12px}
+legend{font-weight:600;padding:0 6px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.row>*{flex:1 1 140px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px;width:100%}
+input[type=range]{padding:0;accent-color:var(--acc)}input[type=color]{padding:4px;height:44px}
+textarea{min-height:76px;resize:vertical}
+button.b{font:600 15px Inter;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button.b.p{background:var(--acc);border-color:var(--acc);color:#fff}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.drop{border:2px dashed var(--line);border-radius:14px;padding:16px;text-align:center;cursor:pointer}
+.drop.on{border-color:var(--acc)}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:16px}
+.item{background:var(--card);border-radius:14px;padding:10px;display:grid;gap:8px}
+.item img{width:100%;border-radius:8px;display:block}
+.item b{font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:12px}
+.steps div{border-top:3px solid var(--ink);padding-top:10px}
+#msg{min-height:1.5em;font-size:14px;color:var(--acc)}
+@media(max-width:860px){.main{grid-template-columns:minmax(0,1fr)}.phone{max-width:420px;margin:0 auto;width:100%}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Pemotong grid Instagram</h1>
+<p>Satu gambar besar dipotong jadi beberapa posting. Setiap posting ada tajuk sendiri, tapi bila orang buka profil, semuanya bersambung jadi satu gambar.</p>
+<div class="main">
+  <div>
+    <div class="phone"><div class="phead">akaun_anda</div><div class="grid" id="grid"></div></div>
+    <p class="mut" style="margin-top:10px">Nombor oren = urutan posting. Tekan satu tile untuk letak tajuk.</p>
+  </div>
+  <div class="ctl">
+    <fieldset><legend>1. Gambar</legend>
+      <label class="drop" id="drop" tabindex="0">Tekan atau seret gambar besar ke sini (JPG/PNG)<input type="file" id="file" accept="image/*" hidden></label>
+      <div class="row">
+        <label>Bilangan baris<select id="rows"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+        <label>Bentuk grid<select id="mode"><option value="34" selected>3:4 (profil IG sekarang)</option><option value="11">1:1 (segi empat, lama)</option></select></label>
+      </div>
+      <div class="row">
+        <label>Zum <input type="range" id="zoom" min="1" max="3" step="0.01" value="1"></label>
+        <label>Kiri–kanan <input type="range" id="px" min="0" max="1" step="0.01" value="0.5"></label>
+        <label>Atas–bawah <input type="range" id="py" min="0" max="1" step="0.01" value="0.5"></label>
+      </div>
+      <label>Warna latar (tepi kosong)<input type="color" id="bg" value="#c8321c"></label>
+    </fieldset>
+    <fieldset><legend id="tl">2. Tajuk untuk tile</legend>
+      <label>Tajuk (Enter = baris baru)<textarea id="txt" placeholder="Contoh: LA BESTIA"></textarea></label>
+      <div class="row">
+        <label>Kedudukan<select id="pos"><option value="top">Atas</option><option value="mid">Tengah</option><option value="bot" selected>Bawah</option></select></label>
+        <label>Penjajaran<select id="al"><option value="left">Kiri</option><option value="center" selected>Tengah</option><option value="right">Kanan</option></select></label>
+      </div>
+      <div class="row">
+        <label>Saiz huruf <input type="range" id="fs" min="40" max="220" value="110"></label>
+        <label>Warna huruf<input type="color" id="fc" value="#ffffff"></label>
+      </div>
+      <label>Caption posting ini<textarea id="cap" placeholder="Caption yang akan ditampal masa posting"></textarea></label>
+    </fieldset>
+    <div class="row"><button class="b p" id="build">Jana fail posting</button><button class="b" id="saveall" hidden>Simpan semua</button></div>
+    <div id="msg"></div>
+  </div>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--card)"><div class="wrap">
+<h2>Urutan posting</h2>
+<p>Instagram letak posting terbaru di kiri atas, jadi mula dengan tile <b>bawah kanan</b> dan habis dengan <b>atas kiri</b>. Pos semua sekali gus, tanpa posting lain di tengah, supaya grid tak teranjak.</p>
+<div class="list" id="list"><p class="mut">Tekan “Jana fail posting” untuk dapatkan gambar 1080 px setiap tile.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Tips supaya jadi macam Burger King</h2>
+<div class="steps">
+  <div><b>Saiz gambar asal</b><p class="mut">Untuk 2 baris 3:4, reka pada 3038 × 2700 px (3 lajur × 1013 px, 1350 px setiap baris). Alat ini akan potong dan tambah tepi untuk saiz posting 1080 × 1350.</p></div>
+  <div><b>Tepi 4:5 vs grid 3:4</b><p class="mut">Posting disimpan 4:5, tapi profil hanya tunjuk bahagian tengah 3:4. Tajuk diletak dalam kawasan yang nampak, jadi tak terpotong.</p></div>
+  <div><b>Guna carousel</b><p class="mut">Slaid pertama = tile grid. Slaid seterusnya boleh jadi gambar penuh produk, harga atau info, macam posting “Chicken Fries”.</p></div>
+  <div><b>Selang-seli</b><p class="mut">Grid hanya bersambung dalam kumpulan 3. Selepas set ini, pos dalam gandaan 3 supaya susunan tak rosak.</p></div>
+</div>
+</div></section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const S={img:null,rows:2,mode:'34',zoom:1,px:.5,py:.5,bg:'#c8321c',sel:0,t:[]};
+const blank=()=>({text:'',pos:'bot',al:'center',fs:110,fc:'#ffffff',cap:''});
+const dims=()=>S.mode==='34'?{cw:1012.5,ch:1350,b:33.75}:{cw:1080,ch:1080,b:0};
+function sample(){const c=document.createElement('canvas');c.width=3038;c.height=2700;const x=c.getContext('2d');
+  const g=x.createLinearGradient(0,0,0,2700);g.addColorStop(0,'#ff7a2e');g.addColorStop(1,'#b3200f');x.fillStyle=g;x.fillRect(0,0,3038,2700);
+  x.fillStyle='rgba(255,255,255,.12)';for(let i=0;i<14;i++){x.beginPath();x.arc(200+i*210,300+((i*577)%2100),90+(i%4)*60,0,7);x.fill()}
+  x.fillStyle='#5a1a0c';x.beginPath();x.ellipse(1519,1500,1100,520,0,0,7);x.fill();
+  x.fillStyle='#f4b52b';x.beginPath();x.ellipse(1519,1380,1150,300,0,0,7);x.fill();
+  x.fillStyle='#e48a2a';x.beginPath();x.ellipse(1519,1250,1050,420,0,Math.PI,0);x.fill();
+  x.fillStyle='#fff3';for(let i=0;i<30;i++){x.beginPath();x.ellipse(800+((i*137)%1500),1000+((i*53)%180),18,10,i,0,7);x.fill()}
+  return c}
+function ensure(){const n=S.rows*3;while(S.t.length<n)S.t.push(blank())}
+function drawTile(ctx,r,c,sc,bleed){
+  const {cw,ch,b}=dims(),VW=cw*3,VH=ch*S.rows,im=S.img,iw=im.width,ih=im.height;
+  const s=Math.max(VW/iw,VH/ih)*S.zoom,w=iw*s,h=ih*s,ix=(VW-w)*S.px,iy=(VH-h)*S.py;
+  const ox=bleed?c*cw-b:c*cw;
+  ctx.save();ctx.scale(sc,sc);ctx.fillStyle=S.bg;ctx.fillRect(0,0,bleed?cw+2*b:cw,ch);
+  ctx.translate(-ox,-r*ch);ctx.drawImage(im,ix,iy,w,h);ctx.restore();
+  const t=S.t[r*3+c];if(!t||!t.text.trim())return;
+  ctx.save();ctx.scale(sc,sc);const L=bleed?b:0,pad=60,fs=t.fs;
+  ctx.font=`${fs}px "Archivo Black", Impact, sans-serif`;ctx.fillStyle=t.fc;ctx.textAlign=t.al;ctx.textBaseline='top';
+  const max=cw-pad*2,lines=[];
+  for(const para of t.text.split('\n')){let cur='';for(const w of para.split(' ')){const tr=cur?cur+' '+w:w;if(ctx.measureText(tr).width>max&&cur){lines.push(cur);cur=w}else cur=tr}lines.push(cur)}
+  const lh=fs*1.02,th=lines.length*lh,y0=t.pos==='top'?pad:t.pos==='mid'?(ch-th)/2:ch-pad-th;
+  const x=t.al==='left'?L+pad:t.al==='right'?L+cw-pad:L+cw/2;
+  ctx.shadowColor='rgba(0,0,0,.35)';ctx.shadowBlur=18;ctx.shadowOffsetY=4;
+  lines.forEach((ln,i)=>ctx.fillText(ln,x,y0+i*lh));ctx.restore()}
+function render(){ensure();const g=$('grid'),{cw,ch}=dims(),N=S.rows*3,sc=260/cw;g.innerHTML='';
+  for(let k=0;k<N;k++){const r=Math.floor(k/3),c=k%3,bt=document.createElement('button');bt.className='tile'+(k===S.sel?' sel':'');
+    bt.setAttribute('aria-label',`Tile posting ${N-k}`);const cv=document.createElement('canvas');cv.width=Math.round(cw*sc);cv.height=Math.round(ch*sc);
+    drawTile(cv.getContext('2d'),r,c,sc,false);const n=document.createElement('span');n.className='n';n.textContent=N-k;
+    bt.append(cv,n);bt.onclick=()=>{S.sel=k;syncForm();render()};g.append(bt)}}
+function syncForm(){const t=S.t[S.sel],N=S.rows*3;$('tl').textContent=`2. Tajuk untuk tile posting #${N-S.sel} (baris ${Math.floor(S.sel/3)+1}, lajur ${S.sel%3+1})`;
+  $('txt').value=t.text;$('pos').value=t.pos;$('al').value=t.al;$('fs').value=t.fs;$('fc').value=t.fc;$('cap').value=t.cap}
+let raf=0;const later=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(render)};
+for(const id of ['zoom','px','py'])$(id).oninput=e=>{S[id]=+e.target.value;later()};
+$('bg').oninput=e=>{S.bg=e.target.value;later()};
+$('rows').onchange=e=>{S.rows=+e.target.value;ensure();if(S.sel>=S.rows*3)S.sel=0;syncForm();render()};
+$('mode').onchange=e=>{S.mode=e.target.value;render()};
+const tmap={txt:'text',pos:'pos',al:'al',fs:'fs',fc:'fc',cap:'cap'};
+for(const id in tmap)$(id).oninput=e=>{const v=e.target.value;S.t[S.sel][tmap[id]]=id==='fs'?+v:v;if(id!=='cap')later()};
+function load(f){if(!f||!f.type.startsWith('image/'))return;const im=new Image();im.onload=()=>{S.img=im;$('msg').textContent='';render()};
+  im.onerror=()=>$('msg').textContent='Gambar tak dapat dibaca. Cuba JPG atau PNG.';im.src=URL.createObjectURL(f)}
+$('file').onchange=e=>load(e.target.files[0]);
+const d=$('drop');d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('file').click()}};
+d.ondragover=e=>{e.preventDefault();d.classList.add('on')};d.ondragleave=()=>d.classList.remove('on');
+d.ondrop=e=>{e.preventDefault();d.classList.remove('on');load(e.dataTransfer.files[0])};
+let outs=[],dl=null;
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$('build').onclick=async()=>{$('msg').textContent='Menjana…';
+  try{await document.fonts.load('110px "Archivo Black"')}catch(e){}
+  const {cw,ch,b}=dims(),N=S.rows*3;outs=[];
+  for(let n=1;n<=N;n++){const k=N-n,r=Math.floor(k/3),c=k%3,cv=document.createElement('canvas');cv.width=Math.round(cw+2*b);cv.height=ch;
+    drawTile(cv.getContext('2d'),r,c,1,true);const blob=await new Promise(res=>cv.toBlob(res,'image/jpeg',.92));
+    outs.push({n,r,c,blob,url:URL.createObjectURL(blob),name:`post-${String(n).padStart(2,'0')}_baris${r+1}-lajur${c+1}.jpg`,t:S.t[k]})}
+  $('list').innerHTML=outs.map((o,i)=>`<div class="item"><b>Posting #${o.n}</b><span class="mut">Baris ${o.r+1}, lajur ${o.c+1}${o.t.text?' · '+esc(o.t.text.replace(/\n/g,' ')):''}</span>
+    <img src="${o.url}" alt="Tile posting ${o.n}"><div class="row">${dl?`<button class="b p" data-s="${i}">Simpan</button>`:''}${o.t.cap?`<button class="b" data-c="${i}">Salin caption</button>`:''}</div></div>`).join('');
+  $('msg').textContent=dl?'Siap. Simpan setiap gambar, kemudian pos ikut nombor.':'Siap. Tekan lama pada gambar di bawah untuk simpan ke telefon.';
+  $('saveall').hidden=!dl;$('list').scrollIntoView({behavior:'smooth',block:'start'})};
+async function save(o){try{await dl.save({filename:o.name,data:o.blob});return true}catch(e){$('msg').textContent='Simpanan dibatalkan atau ditolak.';return false}}
+$('list').onclick=async e=>{const s=e.target.dataset.s,c=e.target.dataset.c;
+  if(s!=null)save(outs[+s]);
+  if(c!=null){try{await navigator.clipboard.writeText(outs[+c].t.cap);e.target.textContent='Disalin'}catch(err){e.target.textContent='Tak dapat salin'}}};
+$('saveall').onclick=async()=>{for(const o of outs)if(!(await save(o)))break};
+S.img=sample();
+S.t=[{...blank(),text:'BURGER',pos:'top',al:'center'},blank(),{...blank(),text:'BARU!',pos:'top',al:'center'},
+     {...blank(),text:'Rangup',pos:'bot',fs:90},{...blank(),text:'Juicy',pos:'bot',fs:90},{...blank(),text:'Cuba hari ini',pos:'bot',fs:80}];
+syncForm();render();
+document.fonts&&document.fonts.ready.then(render);
+if(window.claude&&claude.use)claude.use('downloads').then(x=>{dl=x}).catch(()=>{});
+}
+</script>
+</body>
+</html>
