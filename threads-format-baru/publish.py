@@ -77,6 +77,18 @@ def create_container(text, media, reply_to=None, tag=None):
     return cid
 
 
+def publish(cid):
+    time.sleep(10)
+    try:
+        return call("POST", "me/threads_publish", {"creation_id": cid})["id"]
+    except RuntimeError as e:
+        if "4279009" not in str(e):
+            raise
+        print(f"media {cid} belum dijumpai, cuba sekali lagi dalam 30s")
+        time.sleep(30)
+        return call("POST", "me/threads_publish", {"creation_id": cid})["id"]
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     dry = "--dry-run" in sys.argv
@@ -113,7 +125,7 @@ def main():
         for i, text in enumerate(parts):
             cid = create_container(text, (p.get("media") or []) if i == 0 else [], prev,
                                    p.get("community") if i == 0 else None)
-            prev = call("POST", "me/threads_publish", {"creation_id": cid})["id"]
+            prev = publish(cid)
             ids.append(prev)
             time.sleep(5)
         info = call("GET", ids[0], {"fields": "permalink,topic_tag"})
