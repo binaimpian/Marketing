@@ -2,7 +2,7 @@
 
 ![Pratonton profil](pratonton-profil.jpg)
 
-Satu gambar besar (`grid-penuh.png`) dipotong jadi 9 posting 1080×1350 dalam `posting/`.
+Satu pemandangan bersambung (`grid-penuh.png`): langit & bumbung di atas, rumah di tengah, laman & pagar di bawah. Dari kiri ke kanan rumah bergerak dari peringkat binaan → plaster → siap. Dipotong jadi 9 posting 1080×1350 dalam `posting/`.
 Nombor fail = urutan posting. **Mula dengan post-01 (bawah kanan), habis dengan post-09 (atas kiri).**
 Pos semua 9 berturut-turut, tanpa posting lain di tengah.
 
