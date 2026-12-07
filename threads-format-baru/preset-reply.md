@@ -1,12 +1,12 @@
 # Preset Reply @contractorguyy
 
-Gaya: santai, guna "saya", tiada bold, emoji sikit. CTA: "link di bio" (bukan DM).
+Gaya: santai, guna "saya", tiada bold, emoji sikit. CTA: "contact kami melalui link di bio" (bukan DM, bukan "isi"). Panggil "encik/puan", bukan "korang". Emoji maksimum satu.
 Selit {nama} bila boleh, supaya rasa personal. Ubah 1-2 perkataan setiap kali supaya tak nampak copy-paste.
 
 ## 1. Pujian ("cantik", "lawa")
 - Terima kasih {nama} 🤍 Owner dia memang teliti masa pilih design.
 - Alhamdulillah, terima kasih 🤍 Esok tengah hari ada Rumah Siap yang baru, jangan terlepas 🔑
-- Terima kasih! Kalau ada tanah sendiri, rumah macam ni boleh jadi milik korang jugak 😉
+- Terima kasih! Kalau ada tanah sendiri, rumah macam ni boleh jadi milik encik/puan jugak 😉
 
 ## 2. Amin / doa
 - Amin ya Rabb 🤍 Semoga dipermudahkan urusan semua.
@@ -18,11 +18,11 @@ Selit {nama} bila boleh, supaya rasa personal. Ubah 1-2 perkataan setiap kali su
 - Semoga dipermudahkan {nama} 🤍 Langkah pertama: semak tanah dulu. Nanti bila dah sedia, link di bio ada.
 
 ## 4. Tanya harga
-- Harga bergantung saiz & design. Untuk rumah ni, harga semasa binaan dah ada dalam post 😊 Nak anggaran harga pembinaan rumah, boleh isi kat link di bio.
+- Harga bergantung saiz & design. Untuk rumah ni, harga semasa binaan dah ada dalam post 😊 Nak anggaran harga pembinaan rumah, boleh contact kami melalui link di bio.
 - Minimum projek kami RM80K ke atas. Nak tahu anggaran ikut pelan sendiri? Link di bio ya 🤍
 
 ## 5. Tanya kawasan
-- Kami cover Selangor, Negeri Sembilan, Melaka, Johor, Perak & sempadan Pahang 😊 Tanah korang kat mana?
+- Kami cover Selangor, Negeri Sembilan, Melaka, Johor, Perak & sempadan Pahang 😊 Tanah encik/puan kat mana?
 - Kawasan tu dalam coverage kami! Boleh hubungi team melalui link di bio untuk site visit.
 
 ## 6. Tanya reno / rumah taman
