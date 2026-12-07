@@ -18,6 +18,11 @@ Selit {nama} bila boleh, supaya rasa personal. Ubah 1-2 perkataan setiap kali su
 - Semoga dipermudahkan {nama} 🤍 Langkah pertama: semak tanah dulu. Nanti bila dah sedia, link di bio ada.
 
 ## 4. Tanya harga
+PENTING: kalau orang tanya "berapa" pada post Rumah Siap, terus bagi harga rumah tu.
+Rujuk sheet MEDIA TASK DATA, tab "SPEC SITE BIE" (id 11ZLU-0yUDWuewTONC9EGMSq9eCYzhMnSfNmSITFgg14),
+kolum B, cari nama site. Guna harga yang DAH TAMBAH 5% (dalam kurungan "+5%" / "dah tambah 5%").
+Kalau tiada harga +5% untuk site tu, tanya Meor dulu sebelum balas.
+- Rumah ni harga semasa binaan RM{harga} ({saiz}, {bilik}). Harga ikut pelan, spec dan lokasi tanah. Nak anggaran untuk rumah sendiri, boleh contact kami melalui link di bio.
 - Harga bergantung saiz & design. Untuk rumah ni, harga semasa binaan dah ada dalam post 😊 Nak anggaran harga pembinaan rumah, boleh contact kami melalui link di bio.
 - Minimum projek kami RM80K ke atas. Nak tahu anggaran ikut pelan sendiri? Link di bio ya 🤍
 
