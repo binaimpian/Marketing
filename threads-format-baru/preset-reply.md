@@ -40,7 +40,8 @@ Kalau tiada harga +5% untuk site tu, tanya Meor dulu sebelum balas.
 - Ikut agreement 6 bulan. Kalau rumah kecil, ada yang siap dalam 2-3 bulan je 😊
 
 ## 9. Cara bayaran / loan
-- Bayaran ikut progress pembinaan, bukan sekali gus. Personal loan pun boleh 😊 Detail lanjut, link di bio ya.
+- Bayaran boleh lump sum, atau ikut progress pembinaan. Personal loan pun boleh 😊 Detail lanjut, contact kami melalui link di bio.
+  (Disahkan Meor 9 Dis: lump sum pun boleh, jangan tulis "bukan sekali gus".)
 
 ## 10. Tanya soalan teknikal (tak pasti jawapan)
 - Soalan bagus! Saya semak dengan team dulu, nanti saya balas balik ya 🤍
