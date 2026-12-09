@@ -1,0 +1,247 @@
+[
+ {
+  "date": "2026-12-03",
+  "day": "Khamis",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM75"
+ },
+ {
+  "date": "2026-12-03",
+  "day": "Khamis",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM48"
+ },
+ {
+  "date": "2026-12-03",
+  "day": "Khamis",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM59"
+ },
+ {
+  "date": "2026-12-03",
+  "day": "Khamis",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM89"
+ },
+ {
+  "date": "2026-12-03",
+  "day": "Khamis",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM82"
+ },
+ {
+  "date": "2026-12-04",
+  "day": "Jumaat",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM76"
+ },
+ {
+  "date": "2026-12-04",
+  "day": "Jumaat",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM46"
+ },
+ {
+  "date": "2026-12-04",
+  "day": "Jumaat",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM58"
+ },
+ {
+  "date": "2026-12-04",
+  "day": "Jumaat",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM90"
+ },
+ {
+  "date": "2026-12-04",
+  "day": "Jumaat",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM83"
+ },
+ {
+  "date": "2026-12-05",
+  "day": "Sabtu",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM77"
+ },
+ {
+  "date": "2026-12-05",
+  "day": "Sabtu",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM54"
+ },
+ {
+  "date": "2026-12-05",
+  "day": "Sabtu",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM57"
+ },
+ {
+  "date": "2026-12-05",
+  "day": "Sabtu",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM68"
+ },
+ {
+  "date": "2026-12-05",
+  "day": "Sabtu",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM84"
+ },
+ {
+  "date": "2026-12-06",
+  "day": "Ahad",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM78"
+ },
+ {
+  "date": "2026-12-06",
+  "day": "Ahad",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM55"
+ },
+ {
+  "date": "2026-12-06",
+  "day": "Ahad",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM69"
+ },
+ {
+  "date": "2026-12-06",
+  "day": "Ahad",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM91"
+ },
+ {
+  "date": "2026-12-06",
+  "day": "Ahad",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM85"
+ },
+ {
+  "date": "2026-12-07",
+  "day": "Isnin",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM79"
+ },
+ {
+  "date": "2026-12-07",
+  "day": "Isnin",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM64"
+ },
+ {
+  "date": "2026-12-07",
+  "day": "Isnin",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM67"
+ },
+ {
+  "date": "2026-12-07",
+  "day": "Isnin",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM65"
+ },
+ {
+  "date": "2026-12-07",
+  "day": "Isnin",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM86"
+ },
+ {
+  "date": "2026-12-08",
+  "day": "Selasa",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM80"
+ },
+ {
+  "date": "2026-12-08",
+  "day": "Selasa",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM52"
+ },
+ {
+  "date": "2026-12-08",
+  "day": "Selasa",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM66"
+ },
+ {
+  "date": "2026-12-08",
+  "day": "Selasa",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM72"
+ },
+ {
+  "date": "2026-12-08",
+  "day": "Selasa",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM87"
+ },
+ {
+  "date": "2026-12-09",
+  "day": "Rabu",
+  "time": "07:30",
+  "slot": "Values",
+  "id": "CWM81"
+ },
+ {
+  "date": "2026-12-09",
+  "day": "Rabu",
+  "time": "09:00",
+  "slot": "General: Education",
+  "id": "CWM61"
+ },
+ {
+  "date": "2026-12-09",
+  "day": "Rabu",
+  "time": "12:00",
+  "slot": "General: Trust/Project (gambar)",
+  "id": "CWM53"
+ },
+ {
+  "date": "2026-12-09",
+  "day": "Rabu",
+  "time": "17:00",
+  "slot": "General: Personal",
+  "id": "CWM92"
+ },
+ {
+  "date": "2026-12-09",
+  "day": "Rabu",
+  "time": "21:00",
+  "slot": "Values + CTA",
+  "id": "CWM88"
+ }
+]
