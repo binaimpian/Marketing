@@ -1,6 +1,6 @@
 # Preset Reply @contractorguyy
 
-Gaya: santai, guna "saya", tiada bold, emoji sikit. CTA: "contact kami melalui link di bio" (bukan DM, bukan "isi"). Panggil "encik/puan", bukan "korang". Emoji maksimum satu.
+Gaya: santai, guna "saya", tiada bold, emoji sikit. CTA (dikemas kini 12 Dis): untuk orang yang berminat, tanya satu soalan tapis dulu (cth "Encik dah ada tanah sendiri?"), kemudian "DM saya" supaya Meor tapis client sebelum serah ke team sales. "Link di bio" hanya bila Meor minta (cth minta pelan). Panggil encik ATAU puan ikut nama/username (bukan "encik/puan" serentak), bukan "korang". Emoji maksimum satu.
 Selit {nama} bila boleh, supaya rasa personal. Ubah 1-2 perkataan setiap kali supaya tak nampak copy-paste.
 
 ## 1. Pujian ("cantik", "lawa")
@@ -49,3 +49,15 @@ Kalau tiada harga +5% untuk site tu, tanya Meor dulu sebelum balas.
 
 ## 11. Spam (langsir, jual barang, promote)
 - Jangan balas. Tekan ••• → Hide reply. Kalau berulang, Restrict/Block akaun tu.
+
+## 12. Tapis client dalam DM (Meor)
+Kriteria lulus sebelum serah ke team sales:
+- Lokasi tanah dalam coverage (Selangor, N9, Melaka, Johor, Perak, sempadan Pahang)
+- Bina rumah baru, bukan reno
+- Bajet melebihi RM80K
+- Ada design yang diminati (rujuk post Rumah Siap)
+Draf mesej pembuka (belum diluluskan Meor):
+"Terima kasih DM 😊 Boleh saya tahu sikit: 1) Tanah dekat mana? 2) Nak bina rumah baru atau ubah suai? 3) Anggaran bajet berapa? 4) Ada design rumah yang berkenan? Boleh share post Rumah Siap yang suka."
+
+## 13. Minta tengok dalam rumah
+Kalau ada video house tour, balas terus dengan video (jangan suruh DM). Video Sg Buaya 3: Drive folder CWM84, fail house-tour-sg-buaya-3.mp4.
