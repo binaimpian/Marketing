@@ -745,16 +745,30 @@
   {
     "cwm": "CWM99",
     "date": "2026-12-14",
-    "time": "12:10",
+    "time": "12:38",
     "series": "Rumah Siap #11",
     "pillar": "Trust",
     "community": "Architecture Threads",
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://drive.google.com/uc?export=download&id=1NsfMHUUhj2voyt_33x-bjf5RXJmtMajX"
+      },
+      {
+        "type": "video",
+        "url": "https://drive.google.com/uc?export=download&id=1Y7BTL9rhus2biVgIkxmhUWFgRV_glIYb"
+      },
+      {
+        "type": "video",
+        "url": "https://drive.google.com/uc?export=download&id=1m3KP5VQz4X4O95n6S0p7z8DPq5gzT-H6"
+      }
+    ],
     "parts": [
-      "Rumah Siap #11: surau dalam rumah 🔑\n\nRumah ni ada surau sendiri dalam rumah.",
-      "Ramai owner nak ruang solat yang tetap. Bukan solat kat bilik tidur atau tepi ruang tamu.\n\nOwner ni masukkan surau dalam pelan dari awal. Senang nak solat berjemaah dengan family.\n\n45' x 50' (1,624 kps) · 4 bilik · 3 bilik air · 1 surau\nHarga semasa binaan: RM320K",
+      "Rumah Siap #11: surau dalam rumah 🔑\n\nOwner rumah ni custom pelan rumah dia untuk sediakan 1 ruang solat yang sesuai untuk solat berjemaah dengan keluarganya.",
+      "Ramai owner nak ruang solat yang tetap. Bukan solat kat bilik tidur atau tepi ruang tamu.\n\nOwner ni masukkan surau dalam pelan dari awal. Senang nak solat berjemaah dengan family.\n\nLORONG ORKID, TELUK PANGLIMA GARANG \n45' x 50' (1,624 kps) · 4 bilik · 3 bilik air · 1 surau\nHarga semasa binaan: RM320K",
       "Rumah yang tenang, ada ruang untuk Allah dalam pelannya 🤍\n\nKalau bina rumah sendiri, korang nak surau dalam rumah? Komen 👇\n\nRumah Siap #12 esok, 12 tengah hari. Follow supaya tak terlepas 🔑"
-    ]
+    ],
+    "media_folder": "1lPjX7-b9PpN1TtJ4sju1ft8732BI7S5T"
   },
   {
     "cwm": "CWM100",
