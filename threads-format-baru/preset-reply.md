@@ -61,3 +61,6 @@ Draf mesej pembuka (belum diluluskan Meor):
 
 ## 13. Minta tengok dalam rumah
 Kalau ada video house tour, balas terus dengan video (jangan suruh DM). Video Sg Buaya 3: Drive folder CWM84, fail house-tour-sg-buaya-3.mp4.
+Video Rantau Panjang 3: Drive folder CWM89, fail house-tour-rantau-panjang-3.mp4 (id 10f1YF7f9z2Jl4cFhkaRmSJD-cvhu0zkL). TikTok: https://www.tiktok.com/@binaimpianempire/video/7701987086332661044
+Cari video site lain dalam tiktok-rujukan.json (senarai video TikTok BIE melalui Zernio).
+Muat naik ke Drive mesti bawah ~7 MB (encode semula 540x960 H.264 kalau besar).
