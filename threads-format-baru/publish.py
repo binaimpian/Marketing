@@ -30,12 +30,21 @@ def call(method, path, params=None):
             url += "?" + enc
         else:
             data = enc.encode()
-    req = urllib.request.Request(url, data=data, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"{method} {path}: {e.code} {e.read().decode()[:400]}")
+    # Cipta container (POST me/threads) tak terbit apa-apa, jadi selamat diulang
+    # bila Threads pulangkan ralat sementara (is_transient). threads_publish tak diulang di sini.
+    tries = 4 if (method == "POST" and path == "me/threads") else 1
+    for attempt in range(tries):
+        req = urllib.request.Request(url, data=data, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            body = e.read().decode()
+            if attempt < tries - 1 and '"is_transient":true' in body.replace(" ", ""):
+                print(f"ralat sementara pada {path}, cuba lagi dalam {20 * (attempt + 1)}s")
+                time.sleep(20 * (attempt + 1))
+                continue
+            raise RuntimeError(f"{method} {path}: {e.code} {body[:400]}")
 
 
 def wait_ready(cid, tries=60):
