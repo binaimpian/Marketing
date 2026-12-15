@@ -11,10 +11,10 @@ Pemisah bahagian dalam post: `---`
 |---|---|---|---|---|---|
 | Rab 16 | #13 Mengadu pada Allah | #13 Personal loan | #13 Kapar, studio | #2 Tanah cerun (Alor Gajah) | #3 Rumah kotak vs khemah selimut |
 | Kha 17 | #14 Rabbi zidni ilma | #14 Bajet RM150K | #14 Jelebu, dapur basah | #3 Tanah lembut, RC pile (Klang) | #4 Roti canai vs Maggi goreng |
-| Jum 18 | #15 Al-Kahfi hari Jumaat | #15 kps bukan saiz tanah | #15 Sg Besar, 2 bilik je | #4 Tambak tak sama tinggi (Klang) | #5 Kartun pagi Sabtu vs kemas rumah |
+| Jum 18 | #15 Al-Kahfi hari Jumaat | #15 kps bukan saiz tanah | #15 Sg Besar, 2 bilik je | #4 Tambak berapa tinggi (Shah Alam) | #5 Kartun pagi Sabtu vs kemas rumah |
 | Sab 19 | #16 Doa keluar rumah | #16 Bajet RM200K | #16 Kuala Selangor, atap genting | #5 Tanah semak, clearing (Banting) | #6 Hujan petang: tidur vs Maggi |
 | Aha 20 | #17 Call mak pagi ni | #17 Kawasan & site visit | #17 Klang, rumah 2 pintu | #6 Ada rumah lama (Rembau) | #7 Bekal mak vs kantin |
-| Isn 21 | #18 Sujud syukur | #18 Bajet RM130K | #18 Klang, courtyard 6 bilik | #7 Tanah kecil (Kapar) | #8 Dapat RM300K: rumah vs umrah mak ayah |
+| Isn 21 | #18 Sujud syukur | #18 Bajet RM130K | #18 Teluk Panglima Garang, courtyard 6 bilik | #7 Tanah kecil (Kapar) | #8 Dapat RM300K: rumah vs umrah mak ayah |
 
 Gambar perlu Meo upload: Rumah Siap ×6, Masalah Tanah ×6, Bajet ×3 (15 folder). Amalan Pagi, RTT biasa dan Pilih Mana = teks sahaja.
 
@@ -130,7 +130,7 @@ Bajet RM150K, dapat rumah macam mana?
 
 Ni contoh rumah yang kami dah siapkan 👇
 ---
-📍 Bukit Kuching, Selangor **[SEMAK daerah]**
+📍 Bukit Kuching, Kuala Selangor
 30' x 40' (930 kps) · 3 bilik · 2 bilik air
 Harga semasa binaan: RM149K
 
@@ -168,7 +168,7 @@ Untuk rumah besar di Klang ni, kami guna RC pile: 3 batang setiap lubang, 6 mete
 66' x 53' (2,526 kps) · 4 bilik · 4 bilik air
 Harga semasa binaan: RM413K (termasuk RC pile)
 ---
-Jenis dan bilangan cerucuk ikut keadaan tanah dan saiz rumah. Sebab tu kena tengok tapak dulu. **[SEMAK ayat teknikal]**
+Jenis dan bilangan cerucuk ikut keadaan tanah dan saiz rumah. Sebab tu kena tengok tapak dulu.
 
 Tanah kawasan korang lembut atau keras? Komen 👇
 
@@ -241,20 +241,22 @@ Ada tanah sendiri? DM saya lokasi tanah dan berapa bilik yang awak nak. Saya cad
 
 Rumah Siap #16 esok, 12 tengah hari 🔑
 
-### 20:00 Masalah Tanah #4: Tambak tak sama tinggi
+### 20:00 Masalah Tanah #4: Tambak berapa tinggi?
 Masalah Tanah #4
 
-Kenapa porch tambak 6 inci je, tapi kawasan rumah tambak 18 inci?
----
-Rumah ni di Klang. Kawasan rumah ditambak lebih tinggi supaya lantai selamat dari air bertakung. Porch cukup 6 inci sebab tak perlu setinggi lantai rumah. **[SEMAK sebab teknikal]**
+"Tanah saya kena tambak berapa kaki?"
 
-📍 Klang, Selangor
-48' x 36' (1,475 kps) · 3 bilik · 2 bilik air
-Harga semasa binaan: RM275K (termasuk tambak)
+Soalan ni selalu masuk. Jawapannya: lain tanah, lain tinggi.
 ---
-Tambak ikut keperluan setiap ruang. Jimat kos, tak membazir tanah.
+Rumah di Puchong hari tu, kami galakkan tambak 2 kaki. Rumah di Shah Alam ni pula, cukup tambak 18 inci.
 
-Tanah korang pernah dinaiki air? Komen 👇
+📍 Shah Alam, Selangor
+42' x 55' (1,631 kps) · 4 bilik · 3 bilik air
+Harga semasa binaan: RM305K (termasuk tambak 18 inci)
+---
+Tinggi tambak ikut keadaan tanah dan kawasan sekeliling. Sebab tu kami tengok tapak dulu sebelum sebut harga.
+
+Tanah korang lebih tinggi atau lebih rendah dari jalan? Komen 👇
 
 Nak tahu tanah awak perlu tambak berapa tinggi? DM saya lokasi tanah. Kami buat site visit percuma.
 
@@ -309,11 +311,11 @@ Bajet korang dalam lingkungan berapa? Komen 👇
 Ada tanah sendiri? DM saya lokasi tanah dan berapa bilik yang awak nak. Saya tunjuk contoh rumah dalam bajet awak.
 
 ### 12:00 Rumah Siap #16: atap genting tanah liat
-Rumah Siap #16: Kuala Selangor 🔑 **[SEMAK daerah Bukit Kuching]**
+Rumah Siap #16: Kuala Selangor 🔑
 
 Rumah ni guna atap genting tanah liat (kilat).
 ---
-Genting tanah liat kekal warna lebih lama dan tak cepat panas berbanding sesetengah jenis atap. **[SEMAK kelebihan dengan team]** Kalau owner nak rupa rumah klasik, ni pilihan yang ramai suka.
+Genting tanah liat kekal warna lebih lama dan tak cepat panas berbanding sesetengah jenis atap. Kalau owner nak rupa rumah klasik, ni pilihan yang ramai suka.
 
 📍 Kuala Selangor, Selangor
 28' x 42' (1,110 kps) · 3 bilik · 2 bilik air
@@ -334,7 +336,7 @@ Tak perlu. Untuk rumah di Banting ni, kerja clearing dan tambak tanah merah 1 ka
 
 📍 Banting, Selangor
 36' x 43' (1,375 kps) · 4 bilik · 2 bilik air · 1 stor
-Harga semasa binaan: RM243K (termasuk clearing dan tambak) **[SEMAK: sheet tulis "harga akhir" RM231K]**
+Harga semasa binaan: RM232K (termasuk clearing dan tambak)
 ---
 Lepas clearing baru nampak keadaan tanah sebenar. Sebab tu site visit penting.
 
@@ -416,7 +418,7 @@ Boleh. Rumah di Rembau ni, kami roboh rumah lama dulu, tambak 11 inci, baru mula
 
 📍 Rembau, Negeri Sembilan
 37' x 37' (1,493 kps) · 4 bilik · 3 bilik air
-Harga semasa binaan: RM283K **[SEMAK: rumah dah siap? harga termasuk kerja roboh?]**
+Harga semasa binaan: RM283K (termasuk kerja roboh dan tambak)
 ---
 Rumah lama banyak kenangan. Tapi rumah baru boleh sambung kenangan tu untuk generasi seterusnya 🤍
 
@@ -473,13 +475,13 @@ Bajet korang dalam lingkungan berapa? Komen 👇
 Ada tanah sendiri? DM saya lokasi tanah dan berapa bilik yang awak nak. Saya tunjuk contoh rumah dalam bajet awak.
 
 ### 12:00 Rumah Siap #18: Courtyard, 6 bilik
-Rumah Siap #18: Klang, Selangor 🔑 **[SEMAK lokasi Jalan Pipit]**
+Rumah Siap #18: Teluk Panglima Garang 🔑
 
 6 bilik, 4 bilik air. Dan ada courtyard di tengah rumah.
 ---
 Courtyard 8' x 18' ni diturunkan 6 inci dari lantai. Cahaya dan angin masuk ke tengah rumah, jadi rumah besar pun tak gelap.
 
-📍 Klang, Selangor
+📍 Teluk Panglima Garang, Selangor
 57' x 43' (2,113 kps) · 6 bilik · 4 bilik air · courtyard
 Harga semasa binaan: RM353K
 ---
@@ -498,7 +500,7 @@ Boleh. Rumah di Kapar ni 504 kps je. Tapi muat 2 bilik dan 2 bilik air, sebab se
 
 📍 Kapar, Klang, Selangor
 20' x 26' (504 kps) · 2 bilik · 2 bilik air
-Harga semasa binaan: RM96K **[SEMAK: TikTok tulis RM92K]**
+Harga semasa binaan: RM96K
 ---
 Tanah kecil bukan halangan. Yang penting susun atur.
 
@@ -529,5 +531,5 @@ Pilih Mana #9 esok, 9 malam. Follow supaya tak terlepas 🔔
 1. **Pilih Mana**: semua teks, tiada gambar. Topik zaman kecik, makanan, musim hujan, random. Saya tak guna trend/viral spesifik sebab saya tak boleh sahkan apa yang tengah viral minggu ni. Kalau Meo nampak trend, bagi tahu, saya tukar satu slot.
 2. **Before → After**: belum masuk. Bila ada site yang ada gambar tanah lapang, saya ganti satu Pilih Mana.
 3. **Pilih Mana #1** (Team Nanas vs Team Batu) masih tunggu gambar. Boleh selit bila siap.
-4. **[SEMAK]** perlu disahkan: daerah Bukit Kuching, lokasi Jalan Pipit, ayat teknikal RC pile & tambak, kelebihan genting tanah liat, Rembau 3 dah siap & harga, harga Sg Lang 5 dan Sementa 7.
-5. **Site yang dipilih** (ikut SPEC SITE BIE, semua ada video TikTok kecuali Rembau 3): Tok Muda 7, Jelebu 3, Sungai Besar 7, Bukit Kuching 6, Jalan Kebun 18, Jalan Pipit 3 (Rumah Siap); Alor Gajah 3, Jalan Kebun 16, Sungai Kandis, Sg Lang 5, Rembau 3, Sementa 7 (Masalah Tanah); Bukit Kuching 7, Mantin, Ipoh (Bajet).
+4. **[SEMAK]** semua dah dijawab Meo (15 Dis). Masalah Tanah #4 ditukar ke Bukit Naga 7 (tambak 18 inci).
+5. **Site yang dipilih** (ikut SPEC SITE BIE, semua ada video TikTok kecuali Rembau 3): Tok Muda 7, Jelebu 3, Sungai Besar 7, Bukit Kuching 6, Jalan Kebun 18, Jalan Pipit 3 (Rumah Siap); Alor Gajah 3, Jalan Kebun 16, Bukit Naga 7, Sg Lang 5, Rembau 3, Sementa 7 (Masalah Tanah); Bukit Kuching 7, Mantin, Ipoh (Bajet).
