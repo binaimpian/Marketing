@@ -1,0 +1,80 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,600;0,800;0,900;1,800;1,900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:3240px;height:1350px;overflow:hidden;font-family:Poppins}
+.wrap{position:relative;width:3240px;height:1350px;overflow:hidden}
+svg.bg{position:absolute;inset:0}
+.t{position:absolute;top:0;width:1080px;height:1350px;text-align:center;color:#fff}
+.logo{position:absolute;top:46px;left:50%;transform:translateX(-50%);height:92px}
+.k{position:absolute;top:168px;left:0;right:0;font-weight:800;font-style:italic;font-size:40px;color:#f4c70f;letter-spacing:1px}
+h1{position:absolute;top:226px;left:60px;right:60px;font-family:Anton;font-weight:400;font-size:112px;line-height:1.02;text-transform:uppercase;text-shadow:0 8px 0 rgba(0,20,80,.35)}
+h1 .hl{display:inline-block;background:#f4c70f;color:#0b1b3f;padding:6px 26px 2px;border-radius:16px;transform:rotate(-2deg);text-shadow:none;margin:8px 0;box-shadow:0 10px 0 #b8930a}
+.sub{position:absolute;left:0;right:0;font-weight:800;font-size:34px;color:#0b1b3f}
+</style></head><body><div class="wrap">
+<svg class="bg" viewBox="0 0 3240 1350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00329a"/><stop offset=".5" stop-color="#0045c7"/><stop offset="1" stop-color="#0a5ae0"/></linearGradient>
+ <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#5b9bff" stop-opacity=".55"/><stop offset="1" stop-color="#5b9bff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M90 0H0V90" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="2"/></pattern>
+ <filter id="sh"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#001a55" flood-opacity=".4"/></filter>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd83a"/><stop offset="1" stop-color="#f0b800"/></linearGradient>
+</defs>
+<rect width="3240" height="1350" fill="url(#sky)"/>
+<rect width="3240" height="1350" fill="url(#grid)"/>
+<ellipse cx="540" cy="420" rx="700" ry="420" fill="url(#glow)"/><ellipse cx="1620" cy="420" rx="700" ry="420" fill="url(#glow)"/><ellipse cx="2700" cy="420" rx="700" ry="420" fill="url(#glow)"/>
+<!-- tanah kuning bersambung (gelombang) -->
+<path d="M0 1170 C540 1120 1080 1210 1620 1170 S2700 1130 3240 1175 V1350 H0Z" fill="url(#gold)"/>
+<path d="M0 1170 C540 1120 1080 1210 1620 1170 S2700 1130 3240 1175" fill="none" stroke="#fff3b0" stroke-width="8"/>
+
+<!-- KIRI: pelan rumah (Master Bedroom depan / belakang) -->
+<g filter="url(#sh)"><rect x="150" y="640" width="780" height="470" rx="14" fill="#ffffff"/></g>
+<g fill="none" stroke="#0045c7" stroke-width="10"><rect x="150" y="640" width="780" height="470" rx="14"/><path d="M460 640 V1110 M150 875 H460 M460 875 H930 M700 640 V875"/></g>
+<rect x="160" y="650" width="290" height="215" fill="#dfe9ff"/>
+<rect x="160" y="885" width="290" height="215" fill="#fff3c2"/>
+<text x="305" y="790" font-family="Anton" font-size="130" fill="#0045c7" text-anchor="middle">B</text>
+<text x="305" y="1030" font-family="Anton" font-size="130" fill="#d9a400" text-anchor="middle">A</text>
+<g fill="#0b1b3f"><rect x="560" y="930" width="250" height="120" rx="16" fill="none" stroke="#0b1b3f" stroke-width="6"/><rect x="580" y="945" width="80" height="90" rx="12" fill="#c9d8f5"/></g>
+<text x="815" y="780" font-family="Poppins" font-weight="800" font-size="30" fill="#0045c7" text-anchor="middle">DAPUR</text>
+<text x="695" y="1006" font-family="Poppins" font-weight="800" font-size="26" fill="#0b1b3f" text-anchor="middle">R. TAMU</text>
+<!-- label depan/belakang -->
+<g font-family="Poppins" font-weight="900" font-size="30" text-anchor="middle"><rect x="410" y="596" width="260" height="52" rx="26" fill="#0b1b3f"/><text x="540" y="632" fill="#fff">BELAKANG</text>
+<rect x="430" y="1104" width="220" height="52" rx="26" fill="#0b1b3f"/><text x="540" y="1140" fill="#f4c70f">DEPAN</text></g>
+
+<!-- BENANG bersambung dari bucu pelan ke unit aircond -->
+<g stroke="#f4c70f" stroke-width="7" fill="none" stroke-linecap="round">
+ <path d="M930 650 L1230 760 H2010 L2330 900"/>
+ <path d="M930 1100 L1230 980 H2010 L2330 1090"/>
+</g>
+<g stroke="#fff" stroke-width="4" stroke-dasharray="14 12" fill="none" opacity=".7"><path d="M1230 760 V1160 M2010 760 V1160"/></g>
+<!-- profile board & pancang (tengah) -->
+<g filter="url(#sh)">
+ 
+ <rect x="1170" y="720" width="24" height="470" fill="#b97a3d"/><rect x="1266" y="720" width="24" height="470" fill="#b97a3d"/><rect x="1150" y="745" width="160" height="34" fill="#d99a55"/><rect x="1150" y="965" width="160" height="34" fill="#d99a55"/>
+ <rect x="1950" y="720" width="24" height="470" fill="#b97a3d"/><rect x="2046" y="720" width="24" height="470" fill="#b97a3d"/><rect x="1930" y="745" width="160" height="34" fill="#d99a55"/><rect x="1930" y="965" width="160" height="34" fill="#d99a55"/>
+</g>
+<!-- unting-unting -->
+<path d="M1620 760 V900" stroke="#fff" stroke-width="4"/><path d="M1596 900 h48 l-24 60z" fill="#f4c70f" stroke="#0b1b3f" stroke-width="4"/>
+<g fill="#b97a3d"><path d="M1450 1150 l10 -40 10 40z"/><path d="M1780 1150 l10 -40 10 40z"/></g>
+
+<!-- KANAN: dinding rumah + unit aircond -->
+<g filter="url(#sh)"><path d="M2700 1175 V830 L2990 650 L3240 650 V1175Z" fill="#ffffff"/></g>
+<path d="M2660 850 L3000 630 H3240 V690 H3025 L2700 900Z" fill="#0b1b3f"/>
+<rect x="2880" y="880" width="200" height="180" rx="10" fill="#bcd2ff" stroke="#0b1b3f" stroke-width="8"/><path d="M2980 880 V1060 M2880 970 H3080" stroke="#0b1b3f" stroke-width="6"/>
+<path d="M2620 960 H2700" stroke="#c77b3a" stroke-width="14" stroke-linecap="round"/><path d="M2620 990 H2700" stroke="#c77b3a" stroke-width="10" stroke-linecap="round"/>
+<image href="../unit.svg" x="2250" y="830" width="420" height="294" filter="url(#sh)"/>
+<g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" opacity=".8"><path d="M2180 900 q-25 -25 -50 0 t-50 0"/><path d="M2180 970 q-25 -25 -50 0 t-50 0 t-50 0"/></g>
+</svg>
+
+<div class="t" style="left:0"><img class="logo" src="../logo-on-dark.svg"><div class="k">#BIE · PILIH MANA?</div>
+<h1 style="font-size:104px">Master Bedroom<br><span class="hl">Depan</span> atau<br><span class="hl">Belakang?</span></h1>
+<div class="sub" style="top:1222px">Komen A atau B ↓</div></div>
+
+<div class="t" style="left:1080px"><img class="logo" src="../logo-on-dark.svg"><div class="k">#BIE · KERJA DI TAPAK</div>
+<h1>Benang Tegang<br><span class="hl">Atas Tanah</span><br>Ni Untuk Apa?</h1>
+<div class="sub" style="top:1222px">Tonton sampai habis →</div></div>
+
+<div class="t" style="left:2160px"><img class="logo" src="../logo-on-dark.svg"><div class="k">#BIE · TIPS RUMAH</div>
+<h1 style="font-size:100px">Outdoor Unit<br><span class="hl">Aircond</span><br>Nak Letak Mana?</h1>
+<div class="sub" style="top:1222px">Supaya senang servis ➜</div></div>
+</div></body></html>
