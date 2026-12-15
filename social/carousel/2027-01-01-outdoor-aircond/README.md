@@ -1,7 +1,7 @@
 # Carousel IG – 01/01/2027, 10:00 AM (Jumaat)
 
 **Tajuk:** Outdoor Unit Aircond Nak Letak Mana Supaya Senang Servis?
-**Pillar:** Education · **Format:** Carousel 3 slide (1080×1350)
+**Pillar:** Education · **Format:** Carousel bersambung 3 slide (1080×1350 setiap satu)
 **Sumber:** BIE Design Content Planner, tab *January 2027* (copywriting 6 slide diringkaskan jadi 3).
 
 | Fail | Isi |
@@ -10,7 +10,7 @@
 | `slide-2.jpg` | 4 perkara wajib fikir (ruang udara, laluan servis, jarak paip, bunyi & jiran) |
 | `slide-3.jpg` | Rancang masa design + CTA |
 
-Edit teks dalam `slide-N.html` / warna dalam `style.css`, kemudian render semula dengan Playwright (viewport 1080×1350).
+Ketiga-tiga slide dibina sebagai satu kanvas lebar `carousel.html` (3240×1350). Paip tembaga aircond bersambung dari unit luar (slide 1) melalui slide 2 hingga ke unit dalam (slide 3), dengan klip paip tepat di sempadan slide. Edit teks dalam `carousel.html` / warna dalam `style.css`, render pada viewport 3240×1350, kemudian potong setiap 1080px menjadi `slide-1.jpg` hingga `slide-3.jpg`. Upload ikut turutan supaya visual bersambung.
 
 ## Caption
 
