@@ -2,6 +2,7 @@
 Info dari SPEC SITE BIE (baca sahaja) + link TikTok BIE. Upload gambar ke folder CW masing-masing (nama fail 1, 2, ...).
 
 ## CWM109 · 16 Dis 12:00 · Rumah Siap #13 Kapar
+**Folder Drive:** https://drive.google.com/drive/folders/1mWOBlt6JNsP8XX7HM0J8oPe-odU2dxJL
 **Site:** TOK MUDA 7
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7682966365707275541 (2026-09-08, 465,452 views)
@@ -35,6 +36,7 @@ PLUG SOCKET 6 / LAMPU 7 / WIRING KIPAS 4
 ```
 
 ## CWM110 · 16 Dis 20:00 · Masalah Tanah #2 Alor Gajah
+**Folder Drive:** https://drive.google.com/drive/folders/1gOHJrAvJzQ8sBY9vezmoH_rjwztnhykH
 **Site:** ALOR GAJAH 3
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7675971525203266836 (2026-08-20, 22,419 views)
@@ -52,6 +54,7 @@ GRILL TINGKAP DAN PINTU POWDER COATED (HITAM @ PUTIH)
 ```
 
 ## CWM113 · 17 Dis 09:00 · Bajet RM150K
+**Folder Drive:** https://drive.google.com/drive/folders/1oujO6Vd9frD7QZ_bLlqBxKxaqhAdT4BG
 **Site:** BUKIT KUCHING 7
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7595455955194760468 (2026-01-15, 338,557 views)
@@ -76,6 +79,7 @@ RM499
 ```
 
 ## CWM114 · 17 Dis 12:00 · Rumah Siap #14 Jelebu
+**Folder Drive:** https://drive.google.com/drive/folders/1chkE6WpE7ZnjcAfBD9argghal24SRhmR
 **Site:** JELEBU 3
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7618827202095828244 (2026-03-19, 27,489 views)
@@ -104,6 +108,7 @@ TABLE TOP 6' (DAPUR BASAH)
 ```
 
 ## CWM115 · 17 Dis 20:00 · Masalah Tanah #3 Klang (RC pile)
+**Folder Drive:** https://drive.google.com/drive/folders/1DHg5HvRWFJTyGqzc9qb8xm2jHUpJamyP
 **Site:** JALAN KEBUN 16
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7640835974271880469 (2026-05-17, 4,963 views)
@@ -135,6 +140,7 @@ CASHBACK RM2,899+VOUCHER RM2,399 TOTAL RM5,298
 ```
 
 ## CWM119 · 18 Dis 12:00 · Rumah Siap #15 Sungai Besar
+**Folder Drive:** https://drive.google.com/drive/folders/1kypZr4r3tCplmRNc7UF3F08fU0f_n65G
 **Site:** SUNGAI BESAR 7
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7682977252006497556 (2026-09-16, 26,744 views)
@@ -168,6 +174,7 @@ PLUG 6 / WIRING LAMPU 6 / WIRING KIPAS 4
 ```
 
 ## CWM120 · 18 Dis 20:00 · Masalah Tanah #4 Shah Alam
+**Folder Drive:** https://drive.google.com/drive/folders/19Y5AyyYQ5mP5E5WAX5XxelgkxO5avRNV
 **Site:** BUKIT NAGA 7
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7624816074600516885 (2026-04-04, 20,881 views)
@@ -202,6 +209,7 @@ CASHBACK RM3,299
 ```
 
 ## CWM123 · 19 Dis 09:00 · Bajet RM200K
+**Folder Drive:** https://drive.google.com/drive/folders/11nKXLkQDsLzaZAFhxLGQ1rh0eeAo9sD2
 **Site:** MANTIN
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7662885991400639764 (2026-07-15, 25,860 views)
@@ -230,6 +238,7 @@ WIRING PLUG 8 / WIRING LAMPU 8 / WIRING KIPAS 5
 ```
 
 ## CWM124 · 19 Dis 12:00 · Rumah Siap #16 Kuala Selangor
+**Folder Drive:** https://drive.google.com/drive/folders/1aUmZHdwiFzsPpS249tEtf6oAQVcov-b2
 **Site:** BUKIT KUCHING 6
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7649298937781783829 (2026-06-09, 9,851 views)
@@ -257,6 +266,7 @@ TABLE TOP 18'
 ```
 
 ## CWM125 · 19 Dis 20:00 · Masalah Tanah #5 Banting
+**Folder Drive:** https://drive.google.com/drive/folders/1TmweLpKsxNwIec5RZn-6auXmIzWR9SBx
 **Site:** SG LANG 5
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7670068710182276373 (2026-08-14, 7,661 views)
@@ -284,6 +294,7 @@ KEMPEN PELUANG AKHIR TAHUN
 ```
 
 ## CWM129 · 20 Dis 12:00 · Rumah Siap #17 Klang 2 pintu
+**Folder Drive:** https://drive.google.com/drive/folders/1GvytENsImjOOCF8eOmy4Vi5WIaPKv9QV
 **Site:** JALAN KEBUN 18
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7598734633177451796 (2026-01-24, 8,515 views)
@@ -308,6 +319,7 @@ CASHBACK RM3,299
 ```
 
 ## CWM130 · 20 Dis 20:00 · Masalah Tanah #6 Rembau
+**Folder Drive:** https://drive.google.com/drive/folders/1FYam9iSsdpXjBELw4JjQetl_LWnehX1w
 **Site:** REMBAU 3
 **TikTok:**
 - Tiada video TikTok
@@ -336,6 +348,7 @@ PELUANG AKHIR TAHUN
 ```
 
 ## CWM133 · 21 Dis 09:00 · Bajet RM130K
+**Folder Drive:** https://drive.google.com/drive/folders/1nW8rsQwME40dt46UPqvPhTNwEnFSFEEi
 **Site:** IPOH
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7676025347971861780 (2026-08-21, 17,730 views)
@@ -354,6 +367,7 @@ PELUANG AKHIR TAHUN
 ```
 
 ## CWM134 · 21 Dis 12:00 · Rumah Siap #18 TPG courtyard
+**Folder Drive:** https://drive.google.com/drive/folders/1FMYz46QV_Qq8G8ayc7T5WVlCzfEaVGcb
 **Site:** JALAN PIPIT 3
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7670736215246834965 (2026-08-06, 236,441 views)
@@ -395,6 +409,7 @@ PLUG 13 / WIRING LAMPU 17 / WIRING KIPAS 10
 ```
 
 ## CWM135 · 21 Dis 20:00 · Masalah Tanah #7 Kapar
+**Folder Drive:** https://drive.google.com/drive/folders/1Izjpz5pFLAha9lVOcSoPnkzkVacTQL4K
 **Site:** SEMENTA 7
 **TikTok:**
 - https://www.tiktok.com/@binaimpianempire/video/7596203255508536596 (2026-01-17, 48,312 views)
