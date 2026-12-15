@@ -53,13 +53,13 @@ Tengah kira bajet nak bina? DM saya lokasi tanah dan anggaran bajet awak. Saya t
 Esok, Ramai Tak Tahu #14: bajet RM150K dapat rumah macam mana 🏠
 
 ### 12:00 Rumah Siap #13: Kapar, ada studio sendiri
-Rumah Siap #13: Kapar, Klang 🔑
+Rumah Siap #13: Tok Muda, Kapar 🔑
 
 2 bilik, 2 bilik air. Tambah 1 studio yang ada bilik air sendiri.
 ---
 Studio ni boleh jadi bilik anak yang dah besar, bilik mak ayah, atau ruang kerja dari rumah. Pintu dan bilik air asing, jadi semua ada privasi sendiri.
 
-📍 Kapar, Klang, Selangor
+📍 Tok Muda, Kapar
 21' x 47' (987 kps) · 2 bilik · 2 bilik air · 1 studio + 1 bilik air
 Harga semasa binaan: RM171K
 ---
@@ -162,9 +162,9 @@ Masalah Tanah #3
 
 Tanah lembut. Risau rumah mendap lepas beberapa tahun.
 ---
-Untuk rumah besar di Klang ni, kami guna RC pile: 3 batang setiap lubang, 6 meter sebatang. Cerucuk ni bawa beban rumah ke tanah yang lebih keras di bawah.
+Untuk rumah besar di Jalan Kebun ni, kami guna RC pile: 3 batang setiap lubang, 6 meter sebatang. Cerucuk ni bawa beban rumah ke tanah yang lebih keras di bawah.
 
-📍 Klang, Selangor
+📍 Jalan Kebun, Shah Alam
 66' x 53' (2,526 kps) · 4 bilik · 4 bilik air
 Harga semasa binaan: RM413K (termasuk RC pile)
 ---
@@ -225,13 +225,13 @@ Ada tanah sendiri? DM saya keluasan tanah dan lokasi. Saya tunjuk saiz rumah yan
 Esok, Ramai Tak Tahu #16: bajet RM200K dapat rumah macam mana 🏠
 
 ### 12:00 Rumah Siap #15: Sungai Besar, 2 bilik je
-Rumah Siap #15: Sungai Besar, Selangor 🔑
+Rumah Siap #15: Sungai Besar, Sabak Bernam 🔑
 
 980 kps. Tapi 2 bilik je.
 ---
 Tak semua orang perlukan banyak bilik. Kalau anak dah besar dan duduk jauh, 2 bilik pun cukup. Ruang lebih dibesarkan untuk ruang tamu dan dapur. Lebih selesa, lebih senang jaga.
 
-📍 Sungai Besar, Selangor
+📍 Sungai Besar, Sabak Bernam
 43' x 30' (980 kps) · 2 bilik · 2 bilik air
 Harga semasa binaan: RM187K
 ---
@@ -248,9 +248,9 @@ Masalah Tanah #4
 
 Soalan ni selalu masuk. Jawapannya: lain tanah, lain tinggi.
 ---
-Rumah di Puchong hari tu, kami galakkan tambak 2 kaki. Rumah di Shah Alam ni pula, cukup tambak 18 inci.
+Rumah di Puchong hari tu, kami galakkan tambak 2 kaki. Rumah di Bukit Naga ni pula, cukup tambak 18 inci.
 
-📍 Shah Alam, Selangor
+📍 Bukit Naga, Shah Alam
 42' x 55' (1,631 kps) · 4 bilik · 3 bilik air
 Harga semasa binaan: RM305K (termasuk tambak 18 inci)
 ---
@@ -311,13 +311,13 @@ Bajet korang dalam lingkungan berapa? Komen 👇
 Ada tanah sendiri? DM saya lokasi tanah dan berapa bilik yang awak nak. Saya tunjuk contoh rumah dalam bajet awak.
 
 ### 12:00 Rumah Siap #16: atap genting tanah liat
-Rumah Siap #16: Kuala Selangor 🔑
+Rumah Siap #16: Bukit Kuching, Kuala Selangor 🔑
 
 Rumah ni guna atap genting tanah liat (kilat).
 ---
 Genting tanah liat kekal warna lebih lama dan tak cepat panas berbanding sesetengah jenis atap. Kalau owner nak rupa rumah klasik, ni pilihan yang ramai suka.
 
-📍 Kuala Selangor, Selangor
+📍 Bukit Kuching, Kuala Selangor
 28' x 42' (1,110 kps) · 3 bilik · 2 bilik air
 Harga semasa binaan: RM205K
 ---
@@ -332,9 +332,9 @@ Masalah Tanah #5
 
 Tanah lama tak dijaga, semak samun penuh. Kena bersihkan sendiri dulu ke?
 ---
-Tak perlu. Untuk rumah di Banting ni, kerja clearing dan tambak tanah merah 1 kaki (46' x 35') kami buat sekali dalam kerja binaan.
+Tak perlu. Untuk rumah di Sungai Lang ni, kerja clearing dan tambak tanah merah 1 kaki (46' x 35') kami buat sekali dalam kerja binaan.
 
-📍 Banting, Selangor
+📍 Sungai Lang, Banting
 36' x 43' (1,375 kps) · 4 bilik · 2 bilik air · 1 stor
 Harga semasa binaan: RM232K (termasuk clearing dan tambak)
 ---
@@ -393,13 +393,13 @@ Ada tanah dalam kawasan ni? DM saya lokasi tanah dan berapa bilik yang awak nak.
 Esok, Ramai Tak Tahu #18: bajet RM130K dapat rumah macam mana 🏠
 
 ### 12:00 Rumah Siap #17: Rumah 2 pintu
-Rumah Siap #17: Klang, Selangor 🔑
+Rumah Siap #17: Jalan Kebun, Shah Alam 🔑
 
 Satu tanah, dua pintu. Setiap pintu ada 3 bilik, 2 bilik air dan laundry sendiri.
 ---
 Sesuai untuk duduk dekat dengan mak ayah tapi masing-masing ada ruang sendiri. Atau satu pintu duduk, satu pintu sewa.
 
-📍 Klang, Selangor
+📍 Jalan Kebun, Shah Alam
 50' x 50' (1,900 kps) · 2 pintu (setiap pintu: 3 bilik · 2 bilik air · 1 laundry)
 Harga semasa binaan: RM299K (termasuk retaining wall)
 ---
@@ -475,13 +475,13 @@ Bajet korang dalam lingkungan berapa? Komen 👇
 Ada tanah sendiri? DM saya lokasi tanah dan berapa bilik yang awak nak. Saya tunjuk contoh rumah dalam bajet awak.
 
 ### 12:00 Rumah Siap #18: Courtyard, 6 bilik
-Rumah Siap #18: Teluk Panglima Garang 🔑
+Rumah Siap #18: Jalan Pipit, Teluk Panglima Garang 🔑
 
 6 bilik, 4 bilik air. Dan ada courtyard di tengah rumah.
 ---
 Courtyard 8' x 18' ni diturunkan 6 inci dari lantai. Cahaya dan angin masuk ke tengah rumah, jadi rumah besar pun tak gelap.
 
-📍 Teluk Panglima Garang, Selangor
+📍 Jalan Pipit, Teluk Panglima Garang
 57' x 43' (2,113 kps) · 6 bilik · 4 bilik air · courtyard
 Harga semasa binaan: RM353K
 ---
@@ -496,9 +496,9 @@ Masalah Tanah #7
 
 Tanah kecil je. Boleh ke bina rumah?
 ---
-Boleh. Rumah di Kapar ni 504 kps je. Tapi muat 2 bilik dan 2 bilik air, sebab setiap ruang dirancang dari awal.
+Boleh. Rumah di Sementa ni 504 kps je. Tapi muat 2 bilik dan 2 bilik air, sebab setiap ruang dirancang dari awal.
 
-📍 Kapar, Klang, Selangor
+📍 Sementa, Kapar
 20' x 26' (504 kps) · 2 bilik · 2 bilik air
 Harga semasa binaan: RM96K
 ---
