@@ -89,9 +89,9 @@ def connector_svg(item):
         p.append(f'<path d="M{S*1.45},{S*0.30} C{S*2.4},{S*0.25} {S*2.5},{S*0.62} {S*3.4},{S*0.56} S{S*4.3},{S*0.62} {S*4.55},{S*0.70}" '
                  f'fill="none" stroke="{GOLD}" stroke-width="14" stroke-linecap="round" marker-end="url(#arrow)"/>')
     elif "Panggilan" in item["topic"]:
-        p.append(f'<path d="M{S*1.35},{S*0.70} C{S*2.0},{S*0.55} {S*2.6},{S*0.72} {S*3.2},{S*0.62} S{S*4.3},{S*0.55} {S*4.7},{S*0.66}" '
+        p.append(f'<path d="M{S*1.35},{S*0.70} C{S*2.0},{S*0.55} {S*2.6},{S*0.72} {S*3.2},{S*0.62} S{S*4.3},{S*0.55} {S*4.55},{S*0.66}" '
                  f'fill="none" stroke="{GOLD}" stroke-width="5" stroke-dasharray="14 10"/>')
-        p.append(f'<text x="{S*4.78}" y="{S*0.71}" font-size="40" text-anchor="middle">⛑️</text>')
+        p.append(f'<text x="{S*4.62}" y="{S*0.71}" font-size="40" text-anchor="middle">⛑️</text>')
 
     defs = (
         '<defs>'
@@ -119,27 +119,29 @@ def text_layer(item):
     c = sl[0]
     out.append(f'<div class="cover" style="left:{S*0.07}px">'
                f'<div class="tagline">BINA IMPIAN EMPIRE · TIPS BINA</div>'
-               f'<div class="big">{e(c["title"])}</div>'
+               f'<div class="big" style="font-size:{33 if len(c["title"]) <= 16 else 28}px">{e(c["title"])}</div>'
                f'<div class="label">{e(c["text"])}</div>'
                f'<div class="kicker">{e(c["punch"])}</div></div>')
     for i in range(1, 5):
         s = sl[i]
-        top = 0.17 if i % 2 else 0.34
-        left = i * S + (S * 0.40 if i == 1 else S * 0.12)
-        width = S * (0.55 if i == 1 else 0.72)
+        top = 0.13 if i % 2 else 0.27
+        left = i * S + (S * 0.22 if i == 1 else S * 0.10)
+        width = S * (0.56 if i == 1 else 0.66)
         out.append(f'<div class="pt" style="left:{left}px;top:{S*top}px;width:{width}px">'
                    f'<div class="no">LANGKAH 0{i}</div>'
                    f'<div class="h">{e(s["title"])}</div>'
+                   f'<div class="t">{e(s["text"])}</div>'
                    f'<div class="p">{e(s["punch"])}</div></div>')
     s = sl[5]
     out.append(f'<div class="end" style="left:{5*S + S*0.12}px;width:{S*0.70}px">'
                f'<img class="logo" src="{LOGO}" alt="Bina Impian Empire">'
                f'<div class="h2">{e(s["title"])}</div>'
+               f'<div class="t">{e(s["text"])}</div>'
                f'<div class="cta">{e(s["punch"])}</div></div>')
     out.append(f'<div class="tblock" style="left:{5*S + S*0.40}px">'
                f'<span>BINA IMPIAN EMPIRE</span><span>DWG {item["num"]:02d} · {e(item["pillar"].upper())} · REV A</span></div>')
     for i in range(5):
-        out.append(f'<div class="swipe" style="left:{i*S + S*0.72}px">SWIPE ➜</div>')
+        out.append(f'<div class="swipe" style="left:{i*S + S*0.79}px">SWIPE ➜</div>')
     return "".join(out)
 
 
@@ -171,22 +173,24 @@ header h2{{font-size:17px;font-weight:700}} .date{{color:#999;font-size:13px;mar
 .idx{{position:absolute;right:8px;top:6px;font-size:10px;color:#9aa;font-weight:600}}
 .person{{position:absolute;bottom:0;filter:drop-shadow(0 8px 14px rgba(20,38,74,.35))}}
 .person.flip{{transform:scaleX(-1)}}
-.cover{{position:absolute;top:{S*0.27}px;width:{S*0.60}px;color:{NAVY}}}
+.cover{{position:absolute;top:{S*0.20}px;width:{S*0.60}px;color:{NAVY}}}
 .cover .tagline{{font-size:8.5px;font-weight:800;letter-spacing:1.4px;color:{GOLD};margin-bottom:6px}}
 .cover .big{{font-size:33px;line-height:1;font-weight:900;letter-spacing:-1px;text-transform:uppercase}}
 .cover .label{{display:inline-block;margin-top:10px;background:{NAVY};color:#fff;font-size:11.5px;font-weight:600;padding:6px 9px;border-left:5px solid {YEL}}}
 .cover .kicker{{margin-top:8px;font-size:10.5px;font-weight:800;color:{GOLD};text-transform:uppercase}}
 .pt{{position:absolute;color:{NAVY}}}
 .pt .no{{display:inline-block;font:700 10px 'JetBrains Mono',monospace;color:#fff;background:{NAVY};padding:3px 7px;letter-spacing:1px}}
-.pt .h{{margin-top:8px;font-size:25px;font-weight:900;line-height:1.04;letter-spacing:-.5px;border-left:5px solid {GOLD};padding-left:9px}}
-.pt .p{{margin-top:10px;font-size:10.5px;font-weight:800;letter-spacing:.5px;color:{GOLD}}}
-.end{{position:absolute;top:{S*0.10}px;color:{NAVY}}}
-.end .logo{{width:120px;display:block;margin-bottom:14px}}
-.end .h2{{font-size:25px;font-weight:900;line-height:1.04;letter-spacing:-.5px;text-transform:uppercase}}
+.pt .h{{margin-top:8px;font-size:23px;font-weight:900;line-height:1.04;letter-spacing:-.5px;border-left:5px solid {GOLD};padding-left:9px}}
+.pt .t{{margin-top:9px;font-size:12.5px;line-height:1.38;font-weight:500;color:#2b3550}}
+.pt .p{{margin-top:9px;font-size:10.5px;font-weight:800;letter-spacing:.5px;color:{GOLD}}}
+.end{{position:absolute;top:{S*0.07}px;color:{NAVY}}}
+.end .logo{{width:96px;display:block;margin-bottom:10px}}
+.end .h2{{font-size:22px;font-weight:900;line-height:1.04;letter-spacing:-.5px;text-transform:uppercase}}
+.end .t{{margin-top:8px;font-size:11.5px;line-height:1.35;font-weight:500;color:#2b3550}}
 .end .cta{{display:inline-block;margin-top:12px;background:{YEL};color:{NAVY2};font-size:11.5px;font-weight:800;padding:6px 12px}}
-.tblock{{position:absolute;top:{S*0.66}px;border:1.5px solid {NAVY};background:{PAPER};display:flex;flex-direction:column;
+.tblock{{position:absolute;top:{S*0.70}px;border:1.5px solid {NAVY};background:{PAPER};display:flex;flex-direction:column;
   font:700 8px 'JetBrains Mono',monospace;color:{NAVY}}} .tblock span{{padding:3px 6px}} .tblock span+span{{border-top:1.5px solid {NAVY}}}
-.swipe{{position:absolute;top:{S*0.66}px;background:{NAVY};color:{YEL};font-size:9px;font-weight:800;padding:4px 9px;letter-spacing:.8px}}
+.swipe{{position:absolute;top:{S*0.70}px;background:{NAVY};color:{YEL};font-size:9px;font-weight:800;padding:4px 9px;letter-spacing:.8px}}
 nav{{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:26px}} nav a{{color:#ddd;font-size:12px;background:#222;padding:4px 9px;border-radius:6px;text-decoration:none}}
 """
 
@@ -200,7 +204,7 @@ def main():
 <title>Mockup Carousel Bersambung — Januari 2027</title><style>{CSS}</style></head><body>
 <h1>Mockup Carousel Bersambung · Januari 2027 · Tema Binaan</h1>
 <p class="sub">Setiap baris = satu posting (6 slide). Grid blueprint, garis ukuran, tiang konkrit, pita hazard dan gambar team sengaja melintasi
-sempadan slide supaya nampak bersambung bila di-swipe. Warna ikut brand BIE (navy, emas, kuning). Tajuk sahaja dulu, isi teks kemudian.</p>
+sempadan slide supaya nampak bersambung bila di-swipe. Warna ikut brand BIE (navy, emas, kuning). Setiap slide: tajuk, teks isi dan ayat tegas.</p>
 <nav>{nav}</nav>{body}</body></html>""", encoding="utf-8")
     print(f"{OUT} ({len(items)} carousel)")
 
