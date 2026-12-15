@@ -46,7 +46,7 @@ Boleh. Ramai owner kami buat macam tu. Korang pernah terfikir cara ni? Komen ğŸ‘
 ---
 Personal loan tu urusan owner dengan bank sendiri. Bahagian kami: bantu sediakan dokumen yang bank minta, macam sebut harga dan pelan.
 
-Bayaran pula ikut progress binaan. Kerja siap satu peringkat, baru bayar peringkat tu.
+Kebanyakan client buat pembayaran ikut progress pembinaan. Kerja siap satu peringkat, baru bayar peringkat tu.
 ---
 Tengah kira bajet nak bina? DM saya lokasi tanah dan anggaran bajet awak. Saya tunjuk contoh rumah yang dah kami siapkan dalam bajet tu.
 
