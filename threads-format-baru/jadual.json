@@ -853,7 +853,16 @@
     "series": "Masalah Tanah #1",
     "pillar": "Education",
     "community": "Architecture Threads",
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://drive.google.com/uc?export=download&id=1_qwUo7RN24JxTmD_yrTKWq3pgAwWB7C3"
+      },
+      {
+        "type": "image",
+        "url": "https://drive.google.com/uc?export=download&id=1u4yV0srxBvCD_vKCUbdW1iqLFaqhXecy"
+      }
+    ],
     "media_folder": "1huLEl8Dk9c3MdOAkqH6lpSyBE90q6UGi",
     "parts": [
       "Masalah Tanah #1\n\nTanah rendah, hujan sikit dah bertakung. Boleh ke bina rumah?",
