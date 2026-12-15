@@ -833,7 +833,12 @@
     "series": "Rumah Siap #12",
     "pillar": "Trust",
     "community": "Business Threads",
-    "media": [],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://drive.google.com/uc?export=download&id=1itC9FoKwntRK13LUoYv1YPT9RGbwUTxJ"
+      }
+    ],
     "media_folder": "1GKP9wcw-y0RHBfgmkDtQVJ9qKFOJPqOn",
     "parts": [
       "Rumah Siap #12: Kajang, Selangor 🔑\n\n4 bilik, 2 bilik air, siap dengan stor dan laundry sendiri.",
