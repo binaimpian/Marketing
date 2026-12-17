@@ -1,0 +1,65 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;0,800;0,900;1,500;1,700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:linear-gradient(180deg,#5aa2ff 0%,#9cc8ff 35%,#dcecff 62%,#ffffff 100%)}
+svg.bg{position:absolute;inset:0;z-index:2;pointer-events:none}
+.photo{position:absolute;left:-150px;top:380px;width:1380px;height:1035px;z-index:1;background:url(rumah-siap.jpg) center/cover;-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 26%)}
+.tint{position:absolute;left:0;right:0;top:380px;height:400px;z-index:1;background:linear-gradient(180deg,rgba(156,200,255,0),rgba(156,200,255,.25))}
+.logo{position:absolute;left:48px;top:40px;height:90px;z-index:3}
+.tag{position:absolute;right:48px;top:58px;z-index:3;background:#f4c70f;color:#0045c7;font-weight:900;font-size:22px;letter-spacing:1px;padding:12px 22px;border-radius:30px;box-shadow:0 6px 0 #c79f00}
+h1{position:absolute;left:0;right:0;top:168px;z-index:3;text-align:center;font-weight:900;color:#fff;line-height:1.02;letter-spacing:-1px;
+ text-shadow:0 -4px 0 #0045c7,0 4px 0 #0045c7,-4px 0 0 #0045c7,4px 0 0 #0045c7,-3px -3px 0 #0045c7,3px -3px 0 #0045c7,-3px 3px 0 #0045c7,3px 3px 0 #0045c7,0 12px 0 #00329a,0 20px 30px rgba(0,30,100,.35)}
+h1 .l1{display:block;font-size:118px}
+h1 .l2{display:block;font-size:70px;margin-top:6px}
+h1 .y{color:#f4c70f}
+.card{position:absolute;left:110px;top:520px;width:700px;z-index:3;background:linear-gradient(135deg,rgba(0,69,199,.88),rgba(0,50,154,.78));border-radius:26px;padding:56px 36px 26px;box-shadow:0 20px 40px rgba(0,30,100,.35);border:2px solid rgba(255,255,255,.35)}
+.card .tab{position:absolute;left:-2px;top:-22px;background:#f4c70f;color:#0045c7;font-weight:900;font-style:italic;font-size:24px;padding:10px 28px;border-radius:18px 18px 18px 0;letter-spacing:.5px}
+.it{display:flex;gap:18px;align-items:flex-start;margin-bottom:16px;color:#fff}
+.it svg{flex:none;width:44px;height:44px;margin-top:2px}
+.it b{display:block;font-size:30px;font-weight:800;line-height:1.1}
+.it i{display:block;font-size:20px;font-weight:500;opacity:.9;margin-top:2px}
+.ppl{position:absolute;z-index:4;filter:drop-shadow(0 14px 22px rgba(0,30,100,.35))}
+.fade{position:absolute;left:0;right:0;bottom:0;height:190px;z-index:5;background:linear-gradient(180deg,rgba(0,69,199,0),rgba(0,57,176,.92) 70%)}
+.foot{position:absolute;left:36px;right:36px;bottom:30px;z-index:6;display:flex;justify-content:space-between;align-items:center}
+.wa{display:flex;align-items:center;gap:12px;background:#f4c70f;color:#0045c7;font-weight:900;font-size:30px;padding:10px 26px 10px 12px;border-radius:40px;box-shadow:0 6px 0 #c79f00}
+.wa svg{width:48px;height:48px}
+.wa small{display:block;font-size:15px;font-weight:700;letter-spacing:1px;line-height:1}
+.rt{text-align:right;color:#fff;font-weight:700;font-size:20px;line-height:1.5}
+.rt .ig{display:inline-block;border:2px solid #fff;border-radius:22px;padding:4px 16px;font-weight:800}
+</style></head><body><div class="p">
+<svg class="bg" viewBox="0 0 1080 1350" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#fff6c8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6be8"/><stop offset="1" stop-color="#0039b0"/></linearGradient>
+ <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ecfb"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8f3ff"/><stop offset="1" stop-color="#7fb0ff"/></linearGradient>
+ <filter id="bl"><feGaussianBlur stdDeviation="2"/></filter>
+ <filter id="bl8"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<circle cx="860" cy="250" r="300" fill="url(#sun)"/>
+ <!-- bokeh & bintang -->
+<g fill="#f4c70f"><path d="M110 330 l9 24 24 9 -24 9 -9 24 -9 -24 -24 -9 24 -9z"/><path d="M965 370 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z"/></g>
+<g fill="#fff"><path d="M900 560 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6z"/></g>
+</svg>
+
+<div class="photo"></div>
+<img class="logo" src="logo-primary.svg">
+<div class="tag">BINA RUMAH 2027</div>
+<h1><span class="l1">Dah Ada Tanah?</span><span class="l2">Jom Bina Rumah</span><span class="l2"><span class="y">Atas Tanah Sendiri</span></span></h1>
+
+<div class="card"><div class="tab">KENAPA PILIH BIE?</div>
+ <div class="it"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M13 22 l6 6 12 -13" fill="none" stroke="#f4c70f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Custom Design</b><i>Ikut citarasa &amp; bajet tunai anda</i></div></div>
+ <div class="it"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M13 22 l6 6 12 -13" fill="none" stroke="#f4c70f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Bayar Berperingkat</b><i>Sehingga 10 kali bayaran</i></div></div>
+ <div class="it"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M13 22 l6 6 12 -13" fill="none" stroke="#f4c70f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Anggaran Siap 6 Bulan</b><i>Lebih 560 rumah telah disiapkan</i></div></div>
+</div>
+
+<img class="ppl" src="firman.png" style="left:250px;top:805px;height:760px">
+<img class="ppl" src="eya.png" style="left:-30px;top:850px;height:1000px">
+<img class="ppl" src="farah.png" style="right:-40px;top:840px;height:1000px">
+<div class="fade"></div>
+<div class="foot">
+ <div class="wa"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3z" fill="#0045c7"/><path d="M11.6 9.4c-.3-.7-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5s-1.4 1.3-1.4 3.2 1.4 3.7 1.6 4 2.7 4.3 6.7 5.9c3.3 1.3 4 1 4.7 1s2.3-.9 2.6-1.9.3-1.7.2-1.9-.4-.3-.8-.5-2.3-1.1-2.6-1.3-.6-.2-.9.2-1 1.3-1.2 1.5-.5.3-.9.1a10.4 10.4 0 0 1-5.2-4.5c-.4-.7.4-.6 1.1-2 .1-.3.1-.5 0-.7s-.8-2.1-1.2-2.9z" fill="#fff"/></svg><div><small>WHATSAPP TEAM SALES</small>014-799 2354</div></div>
+ <div class="rt"><span class="ig">@binarumahimpian</span><br>Selangor · N. Sembilan · Melaka · Perak</div>
+</div>
+</div></body></html>
