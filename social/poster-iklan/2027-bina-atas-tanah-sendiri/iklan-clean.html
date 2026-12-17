@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;font-family:Poppins}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:linear-gradient(180deg,#fffdf4 0%,#fff 45%,#eef4ff 100%);text-align:center}
+.logo{position:absolute;left:50%;top:56px;transform:translateX(-50%);height:96px}
+h1{position:absolute;left:0;right:0;top:205px;font-family:Anton;font-weight:400;text-transform:uppercase;line-height:1.02;color:#0b1b3f}
+h1 .a{display:block;font-size:124px}
+h1 .b{display:inline-block;font-size:112px;background:#f4c70f;padding:6px 30px 0;margin-top:30px;border-radius:20px;transform:rotate(-2deg)}
+.sub{position:absolute;left:0;right:0;top:536px;font-size:32px;font-weight:500;color:#3a4866}
+.sub b{color:#0045c7;font-weight:800}
+svg.art{position:absolute;left:0;top:590px;width:1080px;height:560px}
+.facts{position:absolute;left:0;right:0;top:1150px;display:flex;justify-content:center;gap:22px;font-weight:700;font-size:25px;color:#0b1b3f}
+.facts span{display:flex;align-items:center;gap:22px}
+.facts span+span:before{content:"";width:10px;height:10px;border-radius:50%;background:#f4c70f}
+.cta{position:absolute;left:50%;top:1205px;transform:translateX(-50%);background:#0045c7;color:#fff;font-weight:800;font-size:30px;padding:22px 54px;border-radius:50px;box-shadow:0 8px 0 #002f8a;letter-spacing:.5px;white-space:nowrap}
+.cta em{font-style:normal;color:#f4c70f}
+.loc{position:absolute;left:0;right:0;top:1305px;font-size:19px;font-weight:600;color:#6b7896;letter-spacing:1px}
+</style></head><body><div class="p">
+<img class="logo" src="logo-primary.svg">
+<h1><span class="a">Dah ada tanah,</span><span class="b">masih bayar sewa?</span></h1>
+<div class="sub">Jom bina rumah <b>atas tanah sendiri</b> tahun 2027.</div>
+<svg class="art" viewBox="0 0 1080 560" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="disk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a78ff"/><stop offset="1" stop-color="#0045c7"/></linearGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4658"/><stop offset="1" stop-color="#232b38"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3f0ff"/><stop offset="1" stop-color="#8fbaff"/></linearGradient>
+ <clipPath id="c"><circle cx="540" cy="300" r="250"/></clipPath>
+ <filter id="sh"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#001a55" flood-opacity=".25"/></filter>
+</defs>
+<circle cx="540" cy="300" r="250" fill="url(#disk)"/>
+<g clip-path="url(#c)">
+ <circle cx="700" cy="160" r="46" fill="#f4c70f"/>
+ <path d="M330 250 a26 26 0 0 1 46 -18 a34 34 0 0 1 62 12 a22 22 0 0 1 4 42 h-100 a20 20 0 0 1 -12 -36z" fill="#fff" opacity=".85"/>
+ <path d="M260 430 C400 380 680 380 820 430 V600 H260Z" fill="#6cc94f"/>
+</g>
+<!-- rumah -->
+<g filter="url(#sh)">
+ <path d="M330 330 L540 210 L750 330Z" fill="url(#roof)"/>
+ <path d="M310 334 H770 L748 320 H332Z" fill="#1a212c"/>
+ <rect x="350" y="334" width="380" height="140" fill="#fff"/>
+ <path d="M460 334 L540 274 L620 334Z" fill="#2b3442"/>
+ <rect x="468" y="334" width="144" height="140" fill="#f8f8f4"/>
+ <rect x="512" y="378" width="56" height="96" rx="4" fill="#a06d3d"/><circle cx="558" cy="428" r="5" fill="#f4c70f"/>
+ <rect x="474" y="338" width="10" height="136" fill="#e7e7e0"/><rect x="596" y="338" width="10" height="136" fill="#e7e7e0"/>
+ <rect x="374" y="366" width="70" height="62" rx="4" fill="url(#glass)" stroke="#fff" stroke-width="5"/><path d="M409 366 V428" stroke="#fff" stroke-width="5"/>
+ <rect x="636" y="366" width="70" height="62" rx="4" fill="url(#glass)" stroke="#fff" stroke-width="5"/><path d="M671 366 V428" stroke="#fff" stroke-width="5"/>
+ <rect x="330" y="472" width="420" height="14" rx="4" fill="#d5dbe5"/>
+</g>
+<!-- tag kunci -->
+<g filter="url(#sh)" transform="rotate(-8 830 250)"><path d="M770 225 h140 a22 22 0 0 1 22 22 v16 a22 22 0 0 1 -22 22 h-140 l-26 -30z" fill="#f4c70f"/><circle cx="772" cy="255" r="9" fill="#fff"/><text x="850" y="266" font-family="Anton" font-size="30" fill="#0b1b3f" text-anchor="middle">MILIK ANDA</text></g>
+</svg>
+<div class="facts"><span>Custom design</span><span>Bayar 10 peringkat</span><span>560+ rumah siap</span></div>
+<div class="cta">JOM RANCANG SEKARANG <em>→</em></div>
+<div class="loc">SELANGOR · NEGERI SEMBILAN · MELAKA · PERAK</div>
+</div></body></html>
