@@ -380,7 +380,7 @@ def frame_at(t):
         k = eo(prog(t, TL['rm0'], TL['rm1'] - TL['rm0']))
         y = C4[0] + 92
         spr = big_num(f'RM{int(round(223 * k))}K', YEL, BIG2); full = big_num('RM223K', YEL, BIG2)
-        paste_scaled(im, spr, (CX0 + 34, y), 1 + 0.06 * math.sin(math.pi * prog(t, TL['rm1'], 0.3)), anchor='lm')
+        paste_scaled(im, spr, (CX0 + 34, y), 1 + 0.06 * math.sin(math.pi * prog(t, TL['rm1'], 0.3)), prog(t, TL['rm0'] - 0.15, 0.2), anchor='lm')
         sp = pill('SAHAJA', font(800, 22), NAVYTXT, YEL, pad=(14, 5))
         paste_scaled(im, sp, (CX0 + CW - 26 - sp.width / 2, y + 4), back(prog(t, TL['sahaja'], 0.35)))
         paste_scaled(im, text_sprite('Bayaran tunai ikut progres binaan', font(500, 19), TXT), (CX0 + 36, C4[0] + 140), 1, prog(t, TL['tunai'], 0.4), anchor='lm')
