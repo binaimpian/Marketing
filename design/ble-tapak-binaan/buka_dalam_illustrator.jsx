@@ -1,12 +1,11 @@
 // BLE Tapak Binaan -> fail .ai berlapis
 // Cara guna: Illustrator > File > Scripts > Other Script... > pilih fail ini.
-// Skrip buka ble-tapak-binaan-layers.svg, tukar setiap kumpulan utama jadi LAYER
+// Skrip minta pilih fail .svg berlapis, tukar setiap kumpulan utama jadi LAYER
 // bernama, sembunyi & kunci layer rujukan, kemudian simpan sebagai .ai.
 #target illustrator
 (function () {
     var here = File($.fileName).parent;
-    var svg = File(here + "/ble-tapak-binaan-layers.svg");
-    if (!svg.exists) svg = File.openDialog("Pilih ble-tapak-binaan-layers.svg", "*.svg");
+    var svg = File.openDialog("Pilih fail SVG berlapis (asal-layers.svg atau layers.svg)", "*.svg");
     if (!svg) return;
 
     var doc = app.open(svg);
@@ -35,7 +34,7 @@
     // Buang layer asal jika sudah kosong
     try { if (src.pageItems.length === 0) src.remove(); } catch (e) {}
 
-    var out = File(svg.parent + "/ble-tapak-binaan-layers.ai");
+    var out = File(svg.fsName.replace(/\.svg$/i, ".ai"));
     var opt = new IllustratorSaveOptions();
     opt.pdfCompatible = true;
     doc.saveAs(out, opt);

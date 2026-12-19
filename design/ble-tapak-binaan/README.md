@@ -1,5 +1,16 @@
 # BLE – Ilustrasi Tapak Binaan (berlapis)
 
+## Versi A – gambar asal dipotong ikut layer (rupa sama 100%)
+- `ble-tapak-binaan-asal-layers.svg` – 26 layer, setiap objek PNG lutsinar (resolusi 2x, 2886×2180)
+- `layers_png/` – PNG lutsinar setiap layer + `SEMUA_lutsinar.png` (untuk Photoshop/Canva)
+- `build_cutout.py` – penjana (ubah kawasan potongan dalam `REGIONS`)
+
+Nota: ini imej (raster), bukan garisan vektor. Objek boleh dialih/diubah saiz/dipadam/ditukar warna,
+tapi bahagian yang dulu terlindung di belakang objek lain akan kosong bila objek dialih.
+Nak jadi vektor: pilih layer › **Object › Image Trace**.
+
+## Versi B – lukisan semula vektor penuh (ringkas)
+
 | Fail | Guna |
 |---|---|
 | `ble-tapak-binaan-layers.svg` | Fail vektor berlapis – buka terus dalam Illustrator |
@@ -10,7 +21,7 @@
 ## Cara dapat fail .ai
 1. Letak `.svg` dan `.jsx` dalam folder yang sama.
 2. Illustrator → **File › Scripts › Other Script…** → pilih `buka_dalam_illustrator.jsx`.
-3. Siap – `ble-tapak-binaan-layers.ai` disimpan dalam folder yang sama, 19 layer bernama.
+3. Pilih SVG (versi A atau B) – fail `.ai` dengan nama sama disimpan dalam folder yang sama.
 
 ## Senarai layer (bawah → atas)
 00 Rujukan gambar asal (tersembunyi, berkunci – untuk surih) · 01 Latar putih · 02 Gunung · 03 Pokok ·
