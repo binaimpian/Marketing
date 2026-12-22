@@ -126,6 +126,9 @@ def main():
         return
     for p in due:
         parts = p["parts"]
+        if p.get("perlu_gambar") and not p.get("media"):
+            print(f"TUNGGU GAMBAR {p['cwm']} ({p['date']} {p['time']}): perlu gambar, media kosong. Tak diterbit.")
+            continue
         if dry:
             print(f"[dry-run] {p['cwm']} {p['time']} | {len(parts)} bahagian | "
                   f"media {len(p.get('media') or [])} | community {p.get('community') or '-'} | {parts[0][:50]!r}")

@@ -1,55 +1,6 @@
 # Draf CW 23 Dis 2026 – 4 Jan 2027 (untuk review Meo)
 
-Status: DRAF. Belum masuk sheet, belum dijadualkan. 65 CW (CWM146–CWM210). Pemisah bahagian: `---`.
-
-## 1. Data DM (dari screenshot inbox Meo, 22 Dis)
-
-| Tempoh | Perbualan | Nama |
-|---|---|---|
-| 7 hari terakhir | 4 | shafeeqsapid, hafiqzahazwani, hana_rembo, nshkos |
-| 1 minggu lepas | 11 | ndhazrul, usert4sy4, yamariam, nanaly_95, suria_najri, ninadiyana_, zulakhzar, shazrynraafaie, ft.izmael, syxhirxhhh_, arif_rsln |
-| 2 minggu lepas | 1+ | mohdhazrifarhan |
-
-Nota: masa dalam inbox ialah masa mesej terakhir, bukan masa DM pertama masuk. Jadi angka ni anggaran.
-
-**Masalah:** views naik (87.7K) tapi DM turun dari ~11 ke ~4. Kadar views ke DM: 0.005%.
-
-**Punca yang data tunjuk:**
-1. CTA DM ada di bahagian 3 sahaja. Bahagian 3 Rumah Siap dapat 12.7% views bahagian 1 (8,605 daripada 68,010). Masalah Tanah 7%. Maknanya 87–93% orang tak nampak ajakan DM.
-2. 2 daripada 4 DM minggu ni dibalas lewat (sampai kena minta maaf). Lead panas jadi sejuk.
-3. Komen niat beli tak ditukar jadi DM. Minggu ni ada sekurang-kurangnya 7 komen berniat (tangtintun, ndnuruldiana, atiect, liyanaanayil0, sitihusin75, noraidimahpal, izham.hadi) tapi kita cuma balas di komen.
-
-**Penambahbaikan:**
-1. Ajakan DM pendek di bahagian 1 (Rumah Siap & Masalah Tanah). Dah dimasukkan dalam semua draf.
-2. Meo DM terus orang yang komen niat beli, contoh: "Hai, saya nampak komen awak pasal tanah di Banting. Boleh saya kongsi contoh rumah 3 bilik yang muat?" Sasaran: 5 DM keluar sehari.
-3. Balas DM dalam masa 1 jam (on notification Threads untuk DM).
-4. Siri baru 21:00 "Teka Bilik": orang komen saiz tanah, jadi kita dapat data keluasan tanah dan sebab untuk DM mereka.
-5. Soalan DM seragam: lokasi tanah + berapa bilik (2 soalan sahaja).
-6. Kira DM setiap Ahad (screenshot inbox) supaya boleh banding minggu ke minggu.
-
-## 2. Perubahan dalam draf ni
-
-| Slot | Siri | Perubahan |
-|---|---|---|
-| 07:30 | Amalan Pagi #20–32 | Doa berkait rumah & keluarga. 25 Dis selawat (Jumaat), 31 Dis istighfar, 1 Jan azam |
-| 09:00 | Ramai Tak Tahu #20–32 | Topik dari soalan sebenar DM & komen minggu ni (ansuran, site visit, sewa, lakaran plan, beli tanah) + 2 siri bajet |
-| 12:00 | Rumah Siap #20–32 | Hook baris 1 = konsep/manfaat hidup, bukan spec. Ajakan DM di bahagian 1. Semua site ada video TikTok |
-| 20:00 | Masalah Tanah #9–21 | Masalah baru (air, parit, cerucuk, anai-anai, retaining wall, pagar, tekanan air). Ajakan DM di bahagian 1. 1 Jan: recap + poll |
-| 21:00 | Teka Bilik #1–13 (ganti Pilih Mana) | Idea 3 tanpa gambar pelan. Lihat bawah |
-
-## 3. Idea 3 tanpa pelan: "Teka Bilik"
-- Bahagian 1: saiz rumah sahaja (contoh 20' x 36', 680 kps). Orang teka berapa bilik dalam komen.
-- Bahagian 2: jawapan (bilik, bilik air, negeri, harga) + "komen saiz tanah awak, saya balas contoh rumah yang muat" + DM.
-- Tiada gambar pelan, tiada susun atur. Data dari SPEC SITE BIE, jadi sebut negeri sahaja (ikut peraturan data).
-- Kenapa: rumah kecil tapi banyak bilik ialah hook paling kuat (Rumah Siap #4 700 kps 3 bilik, Masalah Tanah #7 tanah kecil 4.2K). Teka-teki naikkan komen, dan komen saiz tanah = lead yang dah ditapis.
-
-## 4. Perlu Meo sahkan (⚠️ dalam setiap CW)
-- Harga: semua ikut SPEC + 5%. 5 rumah, caption TikTok tulis harga lain (Jeram 17, Bangi 4, Tangkak, Kesang Tua 2, Tanjung Karang 10). Pilih mana nak guna.
-- Fakta teknikal: cerucuk bakau (Bangi 5), aluminium foil (Tanjung Karang 7), point AC (RTT #30), air empangan (Hulu Langat 3), pam air (Pandamaran 2).
-- Jenderam Hilir 2: "dinding pemisah rumah A & B" maksudnya 2 unit? Berapa bilik setiap unit?
-- Jalan Merak: lokasi sebenar (bandar).
-- RTT #24 (lakaran sendiri) dan Masalah Tanah #17 (pagar): BIE memang terima?
-- Gambar: Rumah Siap & Masalah Tanah perlu folder Drive macam biasa (link TikTok ada untuk rujukan).
+Status: DRAF. Belum masuk sheet, belum dijadualkan. Pemisah bahagian: `---`.
 
 ## Rabu 23 Dis
 
@@ -95,7 +46,7 @@ Esok, Ramai Tak Tahu #21 🏠
 
 ### 12:00 · CWM148 · Rumah Siap #20
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7620653796666051860)_  
-⚠️ HSB RM208,376.80 + 5% = RM219K. Caption TikTok tulis RM209K.
+⚠️ HSB RM208,376.80 + 5% = RM219K.
 
 Rumah Siap #20: Jeram, Kuala Selangor 🔑
 
@@ -219,7 +170,7 @@ Esok, Ramai Tak Tahu #22 🏠
 
 ### 12:00 · CWM153 · Rumah Siap #21
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7626321605613899028)_  
-⚠️ HSB RM141,383.60 + 5% = RM148K. Caption TikTok tulis RM142K.
+⚠️ HSB RM141,383.60 + 5% = RM148K.
 
 Rumah Siap #21: Bangi, Selangor 🔑
 
@@ -562,8 +513,7 @@ Kebaikan dunia apa yang awak tengah usahakan? 👇
 Esok Amalan Pagi #25, insyaAllah 🤍
 
 ### 09:00 · CWM167 · Ramai Tak Tahu #24
-_Tag: Malaysia Threads · Media: Teks_  
-⚠️ Sahkan dengan team: owner boleh bawa lakaran sendiri dan team akan semak/cadangkan.
+_Tag: Malaysia Threads · Media: Teks_
 
 Ramai Tak Tahu #24 🏠
 
@@ -575,7 +525,7 @@ Minggu ni ada yang DM lakaran rumah 4 bilik, siap dengan ukuran. Awak pun pernah
 
 Boleh bawa lakaran awak. Lakaran tu sangat membantu, sebab kami terus nampak apa yang awak nak.
 
-Masa site visit, team kami semak lakaran dengan keadaan tanah sebenar: arah tanah, pintu masuk dan pengudaraan. Kalau ada yang boleh diperbaiki, kami cadangkan.
+Pelan rumah kami memang custom ikut permintaan owner. Masa site visit, team semak lakaran dengan keadaan tanah sebenar: arah tanah, pintu masuk dan pengudaraan, dan cadangkan mana yang boleh diperbaiki.
 
 ---
 
@@ -585,7 +535,7 @@ Esok, Ramai Tak Tahu #25 🏠
 
 ### 12:00 · CWM168 · Rumah Siap #24
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7642603364429450516)_  
-⚠️ HSB RM175,732 + 5% = RM185K. Caption TikTok tulis RM183K.
+⚠️ HSB RM175,732 + 5% = RM185K.
 
 Rumah Siap #24: Tangkak, Johor 🔑
 
@@ -707,7 +657,7 @@ Esok, Ramai Tak Tahu #26 🏠
 
 ### 12:00 · CWM173 · Rumah Siap #25
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7641447621583801620)_  
-⚠️ Harga ikut sheet (RM197K +5%); kira semula = RM197.7K, jadi RM198K. TikTok tulis RM197K. Pilih satu.
+⚠️ Harga ikut sheet (RM197K +5%); kira semula = RM197.7K, jadi RM198K.
 
 Rumah Siap #25: Beranang, Selangor 🔑
 
@@ -830,7 +780,7 @@ Esok, Ramai Tak Tahu #27 🏠
 
 ### 12:00 · CWM178 · Rumah Siap #26
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7684549327393508629)_  
-⚠️ HSB RM205,806 + 5% = RM216K. TikTok tulis RM215K.
+⚠️ HSB RM205,806 + 5% = RM216K.
 
 Rumah Siap #26: Kesang Tua, Melaka 🔑
 
@@ -1065,13 +1015,13 @@ Hari terakhir 2026. Ni antara soalan yang paling banyak masuk DM dan komen kami 
 
 Soalan awak tak ada dalam senarai? Komen 👇 Saya jawab satu-satu.
 
-Atau dM saya lokasi tanah dan berapa bilik awak nak.
+Atau DM saya lokasi tanah dan berapa bilik awak nak.
 
 Esok, Ramai Tak Tahu #29 🏠
 
 ### 12:00 · CWM188 · Rumah Siap #28
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7631014737110715668)_  
-⚠️ HSB RM196,486 + 5% = RM206K. TikTok tulis RM196K.
+⚠️ HSB RM196,486 + 5% = RM206K.
 
 Rumah Siap #28: Tanjung Karang, Kuala Selangor 🔑
 
@@ -1097,7 +1047,7 @@ Rumah Siap #29 esok, 12 tengah hari 🔑
 
 ### 20:00 · CWM189 · Masalah Tanah #17
 _Tag: Architecture Threads · Media: 1 gambar (gambar rumah siap dari team)_  
-⚠️ Sahkan: BIE terima kerja pagar (spec cuma ada tiang pagar + wiring). Data SPEC SITE BIE, jadi sebut negeri sahaja.
+⚠️ Data SPEC SITE BIE, jadi sebut negeri sahaja.
 
 Masalah Tanah #17
 
@@ -1186,15 +1136,15 @@ Langkah pertama je yang paling susah.
 
 ---
 
-Langkah pertama paling senang: dM saya lokasi tanah dan berapa bilik awak nak.
+Langkah pertama paling senang: DM saya lokasi tanah dan berapa bilik awak nak.
 
 Esok, Ramai Tak Tahu #30 🏠
 
 ### 12:00 · CWM193 · Rumah Siap #29
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7676023818787278100)_  
-⚠️ Sahkan lokasi Jalan Merak (bandar/kawasan). HSB RM98,726.60 + 5% = RM104K.
+⚠️ HSB RM98,726.60 + 5% = RM104K.
 
-Rumah Siap #29: Jalan Merak, Selangor 🔑
+Rumah Siap #29: Jalan Merak, Teluk Panglima Garang 🔑
 
 Azam 2027 nak rumah sendiri? Rumah ni RM104K. 2 bilik, 1 bilik air. Untuk mula, ini dah cukup.
 
@@ -1204,7 +1154,7 @@ DM saya kalau nak tahu kos untuk tanah awak.
 
 Atap genting, tingkap tetulang dan 2 safety door.
 
-📍 Jalan Merak, Selangor
+📍 Jalan Merak, Teluk Panglima Garang
 20' x 31' (560 kps) · 2 bilik · 1 bilik air
 Harga semasa binaan: RM104K
 
@@ -1343,17 +1293,17 @@ Rumah Siap #31 esok, 12 tengah hari 🔑
 
 ### 20:00 · CWM199 · Masalah Tanah #19
 _Tag: Architecture Threads · Media: 1 gambar (TikTok https://www.tiktok.com/@binaimpianempire/video/7596993389594152213)_  
-⚠️ WAJIB sahkan: 'dinding pemisah rumah A & B' maksudnya 2 unit? Berapa bilik setiap unit? HSB RM155K + 5% = RM163K.
+⚠️ HSB RM155K + 5% = RM163K. Gambar: pilih yang nampak dinding pemisah di tengah.
 
 Masalah Tanah #19
 
-Satu tanah. Dua keluarga nak duduk. Kena bina dua rumah ke?
+Satu tanah. Nak duduk satu, sewakan satu. Boleh ke?
 
-DM saya lokasi tanah.
+Ada plan macam ni? DM saya lokasi tanah.
 
 ---
 
-Rumah di Jenderam Hilir ni guna dinding pemisah, jadi ada Rumah A dan Rumah B dalam satu binaan.
+Boleh. Rumah di Jenderam Hilir ni dua pintu dalam satu binaan, dipisahkan dinding di tengah. Rumah A dan Rumah B masing-masing ada pintu sendiri.
 
 📍 Jenderam Hilir, Sepang
 36' x 28' (1,008 kps) · 2 bilik · 1 bilik air
@@ -1361,9 +1311,9 @@ Harga semasa binaan: RM163K
 
 ---
 
-Konsep macam ni sesuai untuk duduk dekat mak ayah, tapi masing-masing ada privasi.
+Satu pintu untuk duduk, satu untuk sewa. Atau dua-dua untuk keluarga, masing-masing ada privasi.
 
-Tanah keluarga awak luas mana? Komen 👇
+Tanah awak cukup untuk dua pintu? Komen 👇
 
 DM saya lokasi tanah. Kami buat site visit percuma.
 
@@ -1430,7 +1380,7 @@ Jadi awak tak perlu tunggu lama untuk dapat gambaran kos.
 
 ---
 
-Cuba sekarang. DM saya lokasi tanah dan berapa bilik awak nak. 😊
+Cuba sekarang 😊 DM saya lokasi tanah dan berapa bilik awak nak.
 
 Esok, Ramai Tak Tahu #32 🏠
 
@@ -1558,7 +1508,7 @@ Esok, Ramai Tak Tahu #33 🏠
 
 ### 12:00 · CWM208 · Rumah Siap #32
 _Tag: Business Threads · Media: 1 gambar hero (TikTok https://www.tiktok.com/@binaimpianempire/video/7670059718420778260)_  
-⚠️ Sahkan fakta: aluminium foil bawah atap kurangkan bahang. HSB RM208,566 + 5% = RM219K.
+⚠️ HSB RM208,566 + 5% = RM219K.
 
 Rumah Siap #32: Tanjung Karang, Kuala Selangor 🔑
 
