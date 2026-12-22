@@ -1117,26 +1117,29 @@ Esok Amalan Pagi #30, insyaAllah 🤍
 
 ### 09:00 · CWM192 · Ramai Tak Tahu #29
 _Tag: Malaysia Threads · Media: Teks_  
-⚠️ Sahkan: langkah 1 'geran ada' sesuai disebut.
+⚠️ Kalendar: Tahun Baru 2027 (Azam 2027, checklist 3 langkah pertama).
 
 Ramai Tak Tahu #29 🏠
 
 Azam 2027: nak bina rumah atas tanah sendiri. Tapi tak tahu nak mula dari mana?
 
-Ni 4 langkah, dari tanah sampai kunci 👇
+Mula dengan checklist ni 👇
 
 ---
 
-1. Pastikan tanah sedia: geran ada, jalan masuk ada.
-2. Site visit percuma. Team ukur tanah dan bincang keperluan.
-3. Pilih design dan dapat sebut harga.
-4. Mula bina. Bayaran ikut progress pembinaan.
+Checklist 3 langkah pertama:
 
-Langkah pertama je yang paling susah.
+☐ 1. Semak tanah: geran ada, jalan masuk ada.
+☐ 2. Tetapkan berapa bilik dan bajet.
+☐ 3. Minta site visit percuma.
+
+Lepas tu baru pilih design, dapat sebut harga dan mula bina. Bayaran ikut progress pembinaan.
 
 ---
 
-Langkah pertama paling senang: DM saya lokasi tanah dan berapa bilik awak nak.
+Dah tick berapa? Komen 👇
+
+DM saya lokasi tanah dan berapa bilik awak nak.
 
 Esok, Ramai Tak Tahu #30 🏠
 
