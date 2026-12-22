@@ -2,27 +2,21 @@
 
 Status: DRAF. Belum masuk sheet, belum dijadualkan.
 
-## Point MARKETING CALENDAR 2027 sampai 11 Jan
+## Point kalendar & PELAN CONTENT 2027 sampai 11 Jan
 
-| Tarikh | Point kalendar | Dalam CW |
+| Tarikh | Point | Dalam CW |
 |---|---|---|
-| 1 Jan | 1.1 double date: teaser kempen awal tahun | **Belum dibuat.** Perlu info kempen dari Meo (nama, tawaran, tarikh). |
-| 1 Jan | Tahun Baru 2027: Azam 2027, checklist 3 langkah pertama | Ramai Tak Tahu #29 (CWM192) ditukar jadi checklist 3 langkah (sheet belum diubah). Rumah Siap #29 & Amalan Pagi #29 dah bertema azam 2027. |
-| 6 Jan | Israk & Mikraj: ucapan ringkas | Amalan Pagi #34 (CWM216): ucapan Israk & Mikraj + doa Al-Isra': 80. |
+| 1 Jan | Kempen Azam 2027 (1.1 + Tahun Baru) | Ramai Tak Tahu #29 (CWM192): checklist 3 langkah ikut pelan. Langkah 2 sebut bayaran ikut progress, bukan pinjaman. CTA "DM saya AZAM2027". Teaser Dato tidak di Threads. Sheet belum diubah. |
+| 6 Jan | Israk & Mikraj (ucapan sahaja) | Amalan Pagi #34 (CWM216): ucapan + doa Al-Isra': 80. Tiada post tambahan. |
 
-Selain 3 point ni, kalendar tiada point lain sampai 11 Jan. Jadi CW 5–11 Jan sambung 5 siri harian biasa.
+## Keputusan Meo (22 Dis)
+- Jalan Kebun 19: 2 tingkat, 4 bilik, 3 bilik air.
+- Barang (sinki, lampu dll.): kami beli / owner beli / owner beli, kami pasang.
+- Masalah Tanah ditukar: #23 Jalan Kebun 17 (rumah lama + alih meter TNB), #24 Belimbing 4 (retaining wall), #28 Sg Penchala 3 (lantai bilik air drop, KL). #22 dan #26 ditulis semula ikut fakta spec sahaja.
+- Ramai Tak Tahu #38 (2 tingkat) guna Hulu Langat 5.
+- ⚠️ Tinggal 1: negeri Belimbing 4.
 
-## Siri harian 5–11 Jan
-
-| Masa | Siri | Nombor |
-|---|---|---|
-| 07:30 | Amalan Pagi | #33–39 |
-| 09:00 | Ramai Tak Tahu | #33–39 |
-| 12:00 | Rumah Siap | #33–39 (site TikTok, belum pernah diguna) |
-| 20:00 | Masalah Tanah | #22–28 |
-| 21:00 | Teka Bilik | #14–20 (negeri sahaja) |
-
-Harga: SPEC SITE BIE + 5% (atau angka +5% yang dah tertulis dalam sheet SPEC). Item ⚠️ perlu disahkan dengan team.
+Harga: SPEC SITE BIE + 5% (atau angka +5% yang tertulis dalam SPEC).
 
 
 ## Selasa, 5 Jan 2027
@@ -76,7 +70,7 @@ Esok, Ramai Tak Tahu #34 🏠
 ```
 
 ### CWM213 · 12:00 · Rumah Siap #33
-Media: 1 gambar hero · Rujukan: SPEC SITE BIE: JALAN KEBUN 19; TikTok https://www.tiktok.com/@binaimpianempire/video/7683088557329714453 · Nota: ⚠️ Spec tak tulis bilangan bilik/tingkat: sahkan dan tambah dalam baris spec. Sheet RM223K (+5%).
+Media: 1 gambar hero · Rujukan: SPEC SITE BIE: JALAN KEBUN 19; TikTok https://www.tiktok.com/@binaimpianempire/video/7683088557329714453 · Nota: Bilik & tingkat disahkan Meo. Sheet RM223K (+5%).
 
 ```
 Rumah Siap #33: Jalan Kebun, Shah Alam 🔑
@@ -90,7 +84,7 @@ Nak konsep macam ni? DM saya.
 Asas guna RC pile, dinaikkan dari 2 ke 3 batang setiap point. Bawah atap ada aluminium foil. Ruang tamu ada beam gantung dan L-box curve, dengan folding door dan sliding door 6' x 7'.
 
 📍 Jalan Kebun, Shah Alam
-20' x 33' (1,200 kps)
+20' x 33' (1,200 kps, 2 tingkat) · 4 bilik · 3 bilik air
 Harga semasa binaan: RM223K
 
 -----------------------------------------------------------------------------------
@@ -103,18 +97,18 @@ Rumah Siap #34 esok, 12 tengah hari 🔑
 ```
 
 ### CWM214 · 20:00 · Masalah Tanah #22
-Media: 1 gambar · Rujukan: SPEC SITE BIE: JALAN KEBUN 20 · Nota: Tiada TikTok, negeri sahaja. Sheet RM422K.
+Media: 1 gambar · Rujukan: SPEC SITE BIE: JALAN KEBUN 20 · Nota: Fakta spec sahaja (tiada dakwaan tanah lembut). Tiada TikTok, negeri sahaja. Sheet RM422K.
 
 ```
 Masalah Tanah #22
 
-Tanah lembut dan rendah. Asas biasa cukup ke?
+Tanah lebih rendah. Kena tambak berapa tinggi?
 
-Tanah awak macam ni? DM saya lokasi.
+Tanah awak rendah? DM saya lokasi.
 
 -----------------------------------------------------------------------------------
 
-Untuk rumah ni, asas guna RC pile. Tanah ditambak 18 inci dan beam lantai dinaikkan 2 kaki.
+Untuk rumah ni, tanah ditambak 18 inci dan beam lantai dinaikkan 2 kaki. Asas guna RC pile.
 
 📍 Selangor
 31' x 78' (2,038 kps) · 5 bilik · 5 bilik air
@@ -178,7 +172,7 @@ Esok Amalan Pagi #35, insyaAllah 🤍
 ```
 
 ### CWM217 · 09:00 · Ramai Tak Tahu #34
-Media: Teks · Nota: Sahkan polisi: owner boleh bekal barang sendiri (spec Kajang 2, Rantau Panjang 4, Jalan Kebun 17 tulis 'tuan rumah sediakan').
+Media: Teks · Nota: Polisi disahkan Meo: kami beli / owner beli / owner beli kami pasang.
 
 ```
 Ramai Tak Tahu #34 🏠
@@ -189,9 +183,11 @@ Ramai tak tahu, ada owner kami yang buat macam ni 👇
 
 -----------------------------------------------------------------------------------
 
-Dalam beberapa projek kami, owner sediakan sendiri set sinki, kepala paip atau lampu. Team kami pasang.
+Boleh. Bergantung pada owner:
 
-Ada juga owner yang serahkan semua pada kami, siap bekal dan pasang lampu serta kipas.
+· Kami belikan dan pasang
+· Owner beli sendiri
+· Owner beli, kami pasang
 
 Yang penting, tulis dalam spec sebelum mula bina, supaya jelas siapa sediakan apa.
 
@@ -232,28 +228,28 @@ Rumah Siap #35 esok, 12 tengah hari 🔑
 ```
 
 ### CWM219 · 20:00 · Masalah Tanah #23
-Media: 1 gambar · Rujukan: SPEC SITE BIE: TG KARANG 12 · Nota: ⚠️ Sahkan: site ni memang tiada kumbahan awam. Sheet RM206K.
+Media: 1 gambar · Rujukan: SPEC SITE BIE: JALAN KEBUN 17 · Nota: Spec: meroboh binaan lama inc 2 tong roro, alih meter TNB. HSB RM218,719 + 5% = RM230K. TikTok https://www.tiktok.com/@binaimpianempire/video/7693000061470477620
 
 ```
 Masalah Tanah #23
 
-Kawasan tanah tak ada sistem kumbahan awam. Sisa rumah nak salur ke mana?
+Atas tanah masih ada binaan lama. Meter TNB pun ada di situ.
 
-Ada masalah sama? DM saya lokasi.
-
------------------------------------------------------------------------------------
-
-Untuk rumah ni, kami pasang septic tank 5PE 1,500 liter. Air hujan pula disalur melalui longkang gutter.
-
-📍 Selangor
-28.5' x 45' (1,282 kps) · 3 bilik · 3 bilik air
-Harga semasa binaan: RM206K
+Tanah awak macam ni? DM saya lokasi.
 
 -----------------------------------------------------------------------------------
 
-Benda bawah tanah ni senang dilupa, tapi kena rancang dari awal.
+Untuk rumah ni, binaan lama dirobohkan dan sisa dibuang guna 2 tong roro. Meter TNB dialihkan, kemudian kami bina rumah 2 tingkat.
 
-Rumah korang guna septic tank atau sambung kumbahan awam? Komen 👇
+📍 Jalan Kebun, Shah Alam
+30' x 20' (1,200 kps) · 3 bilik · 1 bilik air
+Harga semasa binaan: RM230K
+
+-----------------------------------------------------------------------------------
+
+Roboh, buang sisa dan alih meter: tanya dari awal sama ada termasuk dalam harga.
+
+Atas tanah korang ada binaan lama? Komen 👇
 
 DM saya lokasi tanah. Kami buat site visit percuma.
 
@@ -363,28 +359,28 @@ Rumah Siap #36 esok, 12 tengah hari 🔑
 ```
 
 ### CWM224 · 20:00 · Masalah Tanah #24
-Media: 1 gambar · Rujukan: SPEC SITE BIE: PADANG JAWA 6 · Nota: ⚠️ Sahkan: 'backhoe mata gerudi' sebab tanah keras/berbatu. Sheet RM152K.
+Media: 1 gambar · Rujukan: SPEC SITE BIE: BELIMBING 4 · Nota: ⚠️ Sahkan negeri Belimbing 4 (ganti ⚠️NEGERI). HSB RM237,142.20 + 5% = RM249K.
 
 ```
 Masalah Tanah #24
 
-Gali tanah, jumpa batu. Jentera biasa tak lepas.
+Tanah tak sama paras. Risau tanah tepi runtuh lepas rumah siap.
 
-Tanah awak berbatu? DM saya lokasi.
-
------------------------------------------------------------------------------------
-
-Untuk rumah ni, team guna backhoe dengan mata gerudi untuk pecahkan tanah keras. Beam lantai dinaikkan 2 kaki.
-
-📍 Selangor
-23' x 36' (750 kps) · 3 bilik · 1 bilik air
-Harga semasa binaan: RM152K
+Ada masalah sama? DM saya lokasi.
 
 -----------------------------------------------------------------------------------
 
-Tanah keras bukan halangan. Cuma kaedah kerjanya berbeza.
+Untuk rumah ni, kami bina retaining wall 3 kaki tinggi, 71 kaki panjang.
 
-Tanah korang lembut atau keras? Komen 👇
+📍 ⚠️NEGERI
+47.5' x 32.5' (1,369 kps) · 3 bilik · 2 bilik air
+Harga semasa binaan: RM249K
+
+-----------------------------------------------------------------------------------
+
+Retaining wall lebih senang dirancang sekali dengan rumah. Tanya dari awal termasuk atau asing.
+
+Tanah korang rata atau ada beza paras? Komen 👇
 
 DM saya lokasi tanah. Kami buat site visit percuma.
 
@@ -626,13 +622,13 @@ Media: 1 gambar · Rujukan: SPEC SITE BIE: JOHAN SETIA 8 · Nota: Sheet RM106K.
 ```
 Masalah Tanah #26
 
-Rumah jiran rapat. Nak privasi, tapi tak nak rasa terkurung.
+Nak pagar batu. Buat sekali dengan rumah, atau lepas rumah siap?
 
-Ada masalah sama? DM saya lokasi.
+Tengah fikir benda sama? DM saya lokasi.
 
 -----------------------------------------------------------------------------------
 
-Untuk rumah ni, kami bina pagar batu 40 kaki panjang, 7 kaki tinggi. Tanah ditambak 1 kaki.
+Untuk rumah ni, pagar batu 40 kaki panjang, 7 kaki tinggi dibina sekali dengan rumah. Tanah ditambak 1 kaki.
 
 📍 Selangor
 25' x 26' (570 kps) · 3 bilik · 2 bilik air
@@ -696,7 +692,7 @@ Esok Amalan Pagi #39, insyaAllah 🤍
 ```
 
 ### CWM237 · 09:00 · Ramai Tak Tahu #38
-Media: 1 gambar · Rujukan: SPEC SITE BIE: JALAN KEBUN 17; TikTok https://www.tiktok.com/@binaimpianempire/video/7693000061470477620 · Nota: HSB RM218,719 + 5% = RM230K.
+Media: 1 gambar · Rujukan: SPEC SITE BIE: HULU LANGAT 5 · Nota: Hulu Langat 5, tiada TikTok, negeri sahaja. Sheet RM501K.
 
 ```
 Ramai Tak Tahu #38 🏠
@@ -707,11 +703,11 @@ Boleh. Ni contoh yang kami dah siapkan 👇
 
 -----------------------------------------------------------------------------------
 
-Rumah lama atas tanah ni dirobohkan dulu, kemudian kami bina rumah 2 tingkat. Ada tangga, railing balkoni dan stor bawah tangga.
+Rumah ni 2 tingkat, dengan tingkap double volume di ruang tamu dan DB berasingan untuk tingkat atas dan bawah.
 
-📍 Jalan Kebun, Shah Alam
-30' x 20' (1,200 kps) · 3 bilik · 1 bilik air
-Harga semasa binaan: RM230K
+📍 Selangor
+33' x 41.5' (2,650 kps) · 4 bilik · 3 bilik air · laundry · stor
+Harga semasa binaan: RM501K
 
 -----------------------------------------------------------------------------------
 
@@ -880,28 +876,28 @@ Rumah Siap #40 esok, 12 tengah hari 🔑
 ```
 
 ### CWM244 · 20:00 · Masalah Tanah #28
-Media: 1 gambar · Rujukan: SPEC SITE BIE: SIJANGKANG 8 · Nota: ⚠️ Sahkan fungsi SPD. HSB RM145,741.60 + 5% = RM153K.
+Media: 1 gambar · Rujukan: SPEC SITE BIE: SG PENCHALA 3 · Nota: Lokasi KL (luar senarai kawasan biasa), dipilih Meo. Sheet RM170K.
 
 ```
 Masalah Tanah #28
 
-Kawasan selalu kilat. Risau barang elektrik rosak.
+Mandi je, air mengalir keluar dari bilik air.
 
-Kawasan awak macam ni? DM saya lokasi.
-
------------------------------------------------------------------------------------
-
-Untuk rumah ni, kami pasang SPD (surge protection device) untuk bantu lindungi pendawaian dari lonjakan arus. Pam air 0.5HP dan tangki stainless steel 500 liter juga dipasang.
-
-📍 Selangor
-24' x 40' (820 kps) · 3 bilik · 2 bilik air · 1 laundry
-Harga semasa binaan: RM153K
+Pernah alami? DM saya lokasi.
 
 -----------------------------------------------------------------------------------
 
-Perlindungan elektrik lebih senang dirancang masa pendawaian.
+Untuk rumah ni, lantai bilik air diturunkan 6 inci dari lantai rumah. Di depan rumah pula ada ramp 10' x 3'.
 
-Kawasan rumah korang selalu kilat? Komen 👇
+📍 Kuala Lumpur
+29' x 41' (1,018 kps) · 4 bilik · 2 bilik air
+Harga semasa binaan: RM170K
+
+-----------------------------------------------------------------------------------
+
+Aras lantai bilik air ditentukan masa bina. Lepas siap, susah nak ubah.
+
+Lantai bilik air rumah korang rata dengan ruang lain? Komen 👇
 
 DM saya lokasi tanah. Kami buat site visit percuma.
 

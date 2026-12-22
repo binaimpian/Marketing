@@ -1117,7 +1117,7 @@ Esok Amalan Pagi #30, insyaAllah 🤍
 
 ### 09:00 · CWM192 · Ramai Tak Tahu #29
 _Tag: Malaysia Threads · Media: Teks_  
-⚠️ Kalendar: Tahun Baru 2027 (Azam 2027, checklist 3 langkah pertama).
+⚠️ Kempen Azam 2027 (PELAN CONTENT 2027). CTA DM AZAM2027; tiada sebut pinjaman; tiada teaser Dato (TikTok/Reels sahaja).
 
 Ramai Tak Tahu #29 🏠
 
@@ -1129,17 +1129,15 @@ Mula dengan checklist ni 👇
 
 Checklist 3 langkah pertama:
 
-☐ 1. Semak tanah: geran ada, jalan masuk ada.
-☐ 2. Tetapkan berapa bilik dan bajet.
-☐ 3. Minta site visit percuma.
-
-Lepas tu baru pilih design, dapat sebut harga dan mula bina. Bayaran ikut progress pembinaan.
+☐ 1. Semak geran dan status tanah. Nama siapa? Ada sekatan?
+☐ 2. Kira bajet. Bayaran ikut progress pembinaan, tak perlu sekali gus.
+☐ 3. Pilih kontraktor berdaftar CIDB yang ada rekod projek siap.
 
 ---
 
 Dah tick berapa? Komen 👇
 
-DM saya lokasi tanah dan berapa bilik awak nak.
+Nak bantuan rancang dari langkah pertama? DM saya AZAM2027.
 
 Esok, Ramai Tak Tahu #30 🏠
 
