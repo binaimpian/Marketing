@@ -1,6 +1,6 @@
-# Batch 5–11 Jan (CWM211–245) — untuk review Meo
+# Batch 5–11 Jan (CWM211–245) — v2 untuk review Meo
 
-Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan.
+Semua ⚠️ dah dijawab.
 
 
 ## 2027-01-05
@@ -20,7 +20,7 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Esok Amalan Pagi #34, insyaAllah 🤍
 
 ### 09:00 · CWM212 · Ramai Tak Tahu #33 · Teks
-*Nota: Sahkan: harga bahan semasa ada kesan pada sebut harga.*
+*Nota: Disahkan Meo: harga bahan semasa ada kesan.*
 
 > Ramai Tak Tahu #33 🏠
 >
@@ -49,7 +49,7 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Esok, Ramai Tak Tahu #34 🏠
 
 ### 12:00 · CWM213 · Rumah Siap #33 · 1 gambar hero
-*Nota: Bilik & tingkat disahkan Meo. Sheet RM223K (+5%). ⚠️ Sahkan angka 233 ribu tontonan TikTok (saya tak boleh buka TikTok).*
+*Nota: Bilik & tingkat disahkan Meo. Sheet RM223K (+5%). 233K tontonan disahkan Meo.*
 
 > Rumah Siap #33: Jalan Kebun, Shah Alam 🔑
 >
@@ -299,7 +299,7 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Rumah Siap #36 esok, 12 tengah hari 🔑
 
 ### 20:00 · CWM224 · Masalah Tanah #24 · 1 gambar
-*Nota: ⚠️ Sahkan negeri Belimbing 4 (ganti ⚠️NEGERI). HSB RM237,142.20 + 5% = RM249K.*
+*Nota: Negeri disahkan Meo: Selangor. HSB RM237,142.20 + 5% = RM249K.*
 
 > Masalah Tanah #24
 >
@@ -311,7 +311,7 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 >
 > Untuk rumah ni, kami bina retaining wall 3 kaki tinggi, 71 kaki panjang.
 >
-> 📍 ⚠️NEGERI
+> 📍 Selangor
 > 47.5' x 32.5' (1,369 kps) · 3 bilik · 2 bilik air
 > Harga semasa binaan: RM249K
 >
@@ -546,19 +546,21 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Masalah Tanah #27 esok, 8 malam 🔔
 
 ### 21:00 · CWM235 · Siri 9 malam (B) · Teks
-*Nota: ⚠️ Ganti cerita UPU (tiada data). Guna data Meo 'buat business kecilan'. Tiada butiran bisnes — sahkan OK.*
+*Nota: Ikut data Meo: peringkat nak mula bisnes (kumpul modal, tambah ilmu).*
 
-> Ramai nak ada duit sampingan. Tapi ramai juga tunggu modal besar dulu baru nak mula.
+> Ramai nak ada bisnes sendiri. Tapi ramai juga tunggu semuanya sempurna dulu baru nak mula.
 >
 > ---
 >
-> Saya pun tengah cuba buat bisnes kecil-kecilan. Masih banyak silap, masih belajar. Tapi setiap silap tu ajar benda yang buku tak ajar.
+> Saya pun tengah di peringkat permulaan. Kumpul modal sikit-sikit, tambah ilmu, belajar dari orang yang dah buat.
+>
+> Belum ada apa nak tunjuk. Masih belajar.
 >
 > ---
 >
-> Mula kecil pun tak apa. Yang penting mula, dan belajar sambil jalan.
+> Persediaan pun satu langkah. Yang penting jangan berhenti bergerak.
 >
-> Korang ada buat side income apa? Share 👇
+> Korang ada plan nak buka bisnes apa? Share 👇
 
 
 ## 2027-01-10
@@ -628,17 +630,17 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Rumah Siap #39 esok, 12 tengah hari 🔑
 
 ### 20:00 · CWM239 · Masalah Tanah #27 · 1 gambar
-*Nota: ⚠️ Sahkan sebab menara tangki. Sheet RM189K.*
+*Nota: Ditulis semula: sebab asal (air tak cukup kuat) tak betul, jadi tiada dakwaan sebab. Fakta spec sahaja. Sheet RM189K.*
 
 > Masalah Tanah #27
 >
-> Air paip ada. Tapi tak cukup kuat naik ke tangki atas.
+> Tangki air mesti letak atas siling ke?
 >
-> Pernah alami? DM saya lokasi.
+> Tengah fikir susun atur rumah? DM saya lokasi.
 >
 > ---
 >
-> Untuk rumah ni, kami bina menara tangki air 5' x 5', tinggi 10 kaki.
+> Tak semestinya. Untuk rumah ni, kami bina menara tangki air 5' x 5', tinggi 10 kaki.
 >
 > 📍 Selangor
 > 43' x 33' (1,129 kps) · 4 bilik · 2 bilik air
@@ -646,9 +648,9 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 >
 > ---
 >
-> Penyelesaian air lain ikut kawasan. Ada yang guna pam, ada yang tinggikan tangki.
+> Kedudukan tangki dirancang ikut rumah dan tanah. Itu yang team bincang masa site visit.
 >
-> Air rumah korang dari tangki atau terus dari paip? Komen 👇
+> Tangki air rumah korang letak mana? Komen 👇
 >
 > DM saya lokasi tanah. Kami buat site visit percuma.
 >
@@ -687,7 +689,7 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Esok Amalan Pagi #40, insyaAllah 🤍
 
 ### 09:00 · CWM242 · Ramai Tak Tahu #39 · Teks
-*Nota: Sahkan sebab teknikal beam lantai tinggi dengan team.*
+*Nota: Sebab disahkan Meo.*
 
 > Ramai Tak Tahu #39 🏠
 >
@@ -697,10 +699,9 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 >
 > ---
 >
-> Beam lantai dinaikkan, biasanya 1.5 hingga 2 kaki. Antara sebab owner pilih:
+> Beam lantai dinaikkan, biasanya 1.5 hingga 2 kaki.
 >
-> · Tanah lebih rendah dari jalan
-> · Kawasan yang air hujan bertakung
+> Sebab utama: elak masalah banjir, bila tanah lebih rendah dari jalan.
 >
 > Berapa tinggi, ikut keadaan tanah yang team tengok masa site visit.
 >
@@ -765,7 +766,7 @@ Teka Bilik 21:00 diganti Siri 9 malam (A/B berselang). ⚠️ = perlu Meo sahkan
 > Masalah Tanah #29 esok, 8 malam 🔔
 
 ### 21:00 · CWM245 · Siri 9 malam (A) · Teks
-*Nota: ⚠️ Sepatutnya B (cerita Meo). Tiada data cerita lagi, jadi guna A sementara. Kalau Meo bagi cerita UPU, saya tukar.*
+*Nota: Post A (Meo: ikut awak).*
 
 > Lelaki 20-an. Satu benda yang korang buat sekarang, yang diri korang 5 tahun lagi akan berterima kasih?
 >
