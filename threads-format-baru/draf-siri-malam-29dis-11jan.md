@@ -58,3 +58,19 @@ Struktur:
 1. Kerja pertama korang, apa pengajaran paling mahal?
 2. Kerja pertama selalunya bukan kerja impian. / Tapi kat situ kita belajar disiplin, tahan dimarah, dan hargai duit sendiri.
 3. Kongsi dalam komen 👇 / Jawapan korang mungkin bantu yang baru nak mula.
+
+## Draf B (cerita Meo, dari grill 28 Dis), belum masuk sheet
+**CWM185 · 30 Dis · utamakan keluarga**
+1. Umur 20-an, saya sibuk kejar dua benda: cinta dan duit. / Satu benda saya lupa. Mak ayah makin berumur.
+2. Cinta remaja tu akhirnya tinggal rasa sakit dan menyesal. Baru faham kenapa Allah suruh jaga batas. / Pulun cari duit pun sama, sampai lupa luang masa dengan keluarga. Ada peluang yang terlepas, tak boleh patah balik.
+3. Sekarang saya susun balik. Fokus kerja, belajar skill baru, buat bisnes kecil-kecilan, jaga badan. Duit keluar untuk keluarga dulu. / Nampak simple, tapi ramai yang terlepas: utamakan yang patut diutamakan. / Korang pernah tersilap susun keutamaan? 👇
+
+**CWM195 · 1 Jan · silap 2026**
+1. Silap saya tahun 2026: senang mula, susah konsisten.
+2. Makan, jam tidur, workout. Semua saya pernah mula dengan semangat. / Yang susah bukan mula. Yang susah nak teruskan bila semangat dah hilang.
+3. Azam saya untuk 2027 cuma satu: jangan tangguh. / Nak buat, terus buat. Rancang, tahan nafsu, just do. / Azam 2027 korang apa? Komen 👇
+
+**CWM205 · 3 Jan · duit**
+1. Gaji pertama saya, banyak habis untuk family. Selebihnya reward diri sendiri. Dah lama tahan 😂 / Gaji kedua baru saya mula atur.
+2. Sebab saya pernah terkena. Ada kecemasan, perlu duit banyak sekali gus. / Dari situ saya belajar: duit yang tak dirancang, cepat hilang.
+3. Sekarang setiap bulan saya bahagi macam ni: 20% kecemasan, 10% mak ayah, 20% belanja, 10% simpanan, 20% belajar skill & cari pengalaman, 20% reward diri. / Korang bahagi gaji macam mana? Komen 👇
