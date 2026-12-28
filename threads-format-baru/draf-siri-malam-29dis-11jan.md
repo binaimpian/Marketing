@@ -32,3 +32,29 @@ Status: **DRAF. Belum masuk sheet, belum dijadualkan.**
 | 7 Jan (Kha) | Keluarga |
 | 9 Jan (Sab) | Rayuan UPU gagal 2 kali (fakta dah diizinkan) |
 | 11 Jan (Isn) | Kahwin & hubungan / pelbagai |
+
+## Kemas kini 28 Dis: Meo nak 2–3 sambungan (reply)
+Struktur:
+- Jenis A (soalan): Post utama (soalan) → Reply 1 (kenapa tanya / konteks) → Reply 2 (ajak komen).
+- Jenis B (cerita): Post utama (silap, hook) → Reply 1 (apa jadi) → Reply 2 (pengajaran + soalan).
+
+### Draf A dengan sambungan (belum masuk sheet)
+**CWM180 · 29 Dis**
+1. Lelaki 20-an. / Satu silap duit yang korang harap korang tahu lebih awal?
+2. Saya umur 21. Banyak benda saya belajar cara susah. / Tapi belajar dari silap orang lain lagi murah 😅
+3. Tulis satu je dalam komen 👇 / Yang muda boleh belajar. Yang dah lalu, share sikit.
+
+**CWM190 · 31 Dis**
+1. Hari terakhir 2026. / Lelaki, satu benda yang korang belajar tahun ni, dan takkan ulang tahun depan?
+2. Setahun ni, ada benda jadi ikut plan, ada yang tak. / Yang tak jadi tu biasanya yang paling banyak ajar.
+3. Kongsi satu dalam komen 👇 / Esok buka buku baru.
+
+**CWM200 · 2 Jan**
+1. Man to man. / Gaji pertama korang dulu habis kat mana?
+2. Ada yang beli telefon. Ada yang bagi mak. Ada yang habis tak tahu ke mana. / Tak ada jawapan salah.
+3. Kalau boleh ulang, korang akan guna gaji pertama tu untuk apa? Komen 👇
+
+**CWM210 · 4 Jan**
+1. Kerja pertama korang, apa pengajaran paling mahal?
+2. Kerja pertama selalunya bukan kerja impian. / Tapi kat situ kita belajar disiplin, tahan dimarah, dan hargai duit sendiri.
+3. Kongsi dalam komen 👇 / Jawapan korang mungkin bantu yang baru nak mula.
