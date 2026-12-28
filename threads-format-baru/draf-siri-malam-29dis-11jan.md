@@ -100,3 +100,29 @@ Struktur:
 1. Satu benda yang bantu confidence saya: workout dan cardio.
 2. Bila badan rasa kuat, confidence pun naik sikit. / Tapi jujur, nak konsisten tu yang susah. Saya masih belajar.
 3. Korang workout macam mana? Gym, lari, atau main bola? Share tips, saya nak belajar 👇
+
+## Draf B v3 (28 Dis): point general → cerita Meo → pengajaran general + soalan
+**CWM185 · 30 Dis**
+1. Umur 20-an ni, ramai lelaki sibuk kejar dua benda: cinta dan duit. / Tak salah. Tapi ada satu benda yang selalu kita terlepas pandang. Mak ayah makin berumur.
+2. Saya pun macam tu. Cinta remaja akhirnya tinggal rasa sakit dan menyesal. Baru faham kenapa Allah suruh jaga batas. / Cari duit pun sama, sampai jarang luang masa dengan keluarga.
+3. Duit boleh cari balik. Masa dengan mak ayah tak boleh. / Saya pun masih belajar susun keutamaan. Korang pernah tersilap? 👇
+
+**CWM195 · 1 Jan**
+1. Mula sesuatu tu senang. Yang susah, konsisten. / Tahun baru, semua orang semangat. Tunggu dua minggu, tengok siapa yang masih teruskan.
+2. Saya antara yang kalah tahun 2026. Makan, jam tidur, workout. Semua pernah mula dengan semangat, tapi susah nak kekal.
+3. Mungkin kuncinya bukan semangat besar, tapi jangan tangguh. Nak buat, terus buat, walaupun sikit. / Saya nak cuba tahun ni. Azam 2027 korang apa? 👇
+
+**CWM205 · 3 Jan**
+1. Ramai cakap gaji tak cukup. / Kadang-kadang bukan gaji yang kecil. Duit tu yang tak ada arah.
+2. Saya belajar benda ni cara susah. Gaji pertama habis untuk family dan reward diri. Saya juga pernah terkena kecemasan, perlu duit banyak sekali gus.
+3. Sekarang saya cuba bahagi setiap gaji. Bukan cara terbaik, tapi cara yang saya tengah belajar: / 20% kecemasan · 10% mak ayah · 20% belanja · 10% simpanan · 20% skill & pengalaman · 20% reward diri / Korang bahagi macam mana? 👇
+
+**5 Jan (slot CWM215)**
+1. Kerja pertama jarang jadi kerja impian. Tapi itu bukan tempat berhenti.
+2. Sebelum ni saya rider Grab Food je. Sekarang pun masih belajar. Setiap bulan saya cuba asingkan sikit duit untuk belajar skill baru.
+3. Yang tentukan ke mana kita pergi bukan kerja pertama, tapi apa yang kita belajar lepas tu. / Korang tengah belajar skill apa sekarang? 👇
+
+**7 Jan (slot CWM220)**
+1. Confidence jarang datang dari kata-kata semangat. Selalunya datang dari benda kecil yang kita buat setiap hari.
+2. Bagi saya, benda tu workout dan cardio. Bila badan rasa kuat, confidence pun naik sikit. Tapi nak konsisten, saya masih belajar.
+3. Jaga badan bukan untuk tunjuk. Tapi supaya kita kuat untuk jaga orang lain juga. / Korang workout macam mana? Share tips 👇
