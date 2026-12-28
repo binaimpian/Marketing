@@ -1,0 +1,502 @@
+[
+ {
+  "cwm": "CWM158",
+  "date": "2026-12-29",
+  "hari": "Selasa",
+  "time": "12:00",
+  "series": "Rumah Siap #22",
+  "asal": "2026-12-25 12:00",
+  "site": "",
+  "folder": "1kmwXGSoK8C8uqxc5AKTRN6h1pkEIcKY-"
+ },
+ {
+  "cwm": "CWM159",
+  "date": "2026-12-29",
+  "hari": "Selasa",
+  "time": "20:00",
+  "series": "Masalah Tanah #11",
+  "asal": "2026-12-25 20:00",
+  "site": "",
+  "folder": "1AJVNsEv6LHsZfYn0JkwJ-Fon_rMIcaEs"
+ },
+ {
+  "cwm": "CWM180",
+  "date": "2026-12-29",
+  "hari": "Selasa",
+  "time": "21:00",
+  "series": "Teka Bilik #7",
+  "asal": "2026-12-29 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM163",
+  "date": "2026-12-30",
+  "hari": "Rabu",
+  "time": "12:00",
+  "series": "Rumah Siap #23",
+  "asal": "2026-12-26 12:00",
+  "site": "",
+  "folder": "1D-ViyLYl__qldKd_O2eSDPVM3UehYLV9"
+ },
+ {
+  "cwm": "CWM164",
+  "date": "2026-12-30",
+  "hari": "Rabu",
+  "time": "20:00",
+  "series": "Masalah Tanah #12",
+  "asal": "2026-12-26 20:00",
+  "site": "",
+  "folder": "1yTrcq6Mgz9xVN55-M-aagbv2Qmg04elt"
+ },
+ {
+  "cwm": "CWM185",
+  "date": "2026-12-30",
+  "hari": "Rabu",
+  "time": "21:00",
+  "series": "Teka Bilik #8",
+  "asal": "2026-12-30 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM168",
+  "date": "2026-12-31",
+  "hari": "Khamis",
+  "time": "12:00",
+  "series": "Rumah Siap #24",
+  "asal": "2026-12-27 12:00",
+  "site": "",
+  "folder": "1rymeXMmcJaSxPW0RMjUxD7SeZW3dWWev"
+ },
+ {
+  "cwm": "CWM169",
+  "date": "2026-12-31",
+  "hari": "Khamis",
+  "time": "20:00",
+  "series": "Masalah Tanah #13",
+  "asal": "2026-12-27 20:00",
+  "site": "",
+  "folder": "1m5fp8tkXrY4LU38ZqvXCv2M7ediSpkjK"
+ },
+ {
+  "cwm": "CWM190",
+  "date": "2026-12-31",
+  "hari": "Khamis",
+  "time": "21:00",
+  "series": "Teka Bilik #9",
+  "asal": "2026-12-31 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM173",
+  "date": "2027-01-01",
+  "hari": "Jumaat",
+  "time": "12:00",
+  "series": "Rumah Siap #25",
+  "asal": "2026-12-28 12:00",
+  "site": "",
+  "folder": "1mgqccAwZyqJI0avtDOigk1UeEmyTb-F2"
+ },
+ {
+  "cwm": "CWM174",
+  "date": "2027-01-01",
+  "hari": "Jumaat",
+  "time": "20:00",
+  "series": "Masalah Tanah #14",
+  "asal": "2026-12-28 20:00",
+  "site": "",
+  "folder": "1H6qLxbnqirsR2s84tEHV67aPU0MnA_kA"
+ },
+ {
+  "cwm": "CWM195",
+  "date": "2027-01-01",
+  "hari": "Jumaat",
+  "time": "21:00",
+  "series": "Teka Bilik #10",
+  "asal": "2027-01-01 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM178",
+  "date": "2027-01-02",
+  "hari": "Sabtu",
+  "time": "12:00",
+  "series": "Rumah Siap #26",
+  "asal": "2026-12-29 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM179",
+  "date": "2027-01-02",
+  "hari": "Sabtu",
+  "time": "20:00",
+  "series": "Masalah Tanah #15",
+  "asal": "2026-12-29 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM200",
+  "date": "2027-01-02",
+  "hari": "Sabtu",
+  "time": "21:00",
+  "series": "Teka Bilik #11",
+  "asal": "2027-01-02 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM183",
+  "date": "2027-01-03",
+  "hari": "Ahad",
+  "time": "12:00",
+  "series": "Rumah Siap #27",
+  "asal": "2026-12-30 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM184",
+  "date": "2027-01-03",
+  "hari": "Ahad",
+  "time": "20:00",
+  "series": "Masalah Tanah #16",
+  "asal": "2026-12-30 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM205",
+  "date": "2027-01-03",
+  "hari": "Ahad",
+  "time": "21:00",
+  "series": "Teka Bilik #12",
+  "asal": "2027-01-03 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM188",
+  "date": "2027-01-04",
+  "hari": "Isnin",
+  "time": "12:00",
+  "series": "Rumah Siap #28",
+  "asal": "2026-12-31 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM189",
+  "date": "2027-01-04",
+  "hari": "Isnin",
+  "time": "20:00",
+  "series": "Masalah Tanah #17",
+  "asal": "2026-12-31 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM210",
+  "date": "2027-01-04",
+  "hari": "Isnin",
+  "time": "21:00",
+  "series": "Teka Bilik #13",
+  "asal": "2027-01-04 21:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM193",
+  "date": "2027-01-05",
+  "hari": "Selasa",
+  "time": "12:00",
+  "series": "Rumah Siap #29",
+  "asal": "2027-01-01 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM194",
+  "date": "2027-01-05",
+  "hari": "Selasa",
+  "time": "20:00",
+  "series": "Masalah Tanah #18",
+  "asal": "2027-01-01 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM215",
+  "date": "2027-01-05",
+  "hari": "Selasa",
+  "time": "21:00",
+  "series": "Teka Bilik #14",
+  "asal": "2027-01-05 21:00",
+  "site": "Pulau Indah 14",
+  "folder": null
+ },
+ {
+  "cwm": "CWM198",
+  "date": "2027-01-06",
+  "hari": "Rabu",
+  "time": "12:00",
+  "series": "Rumah Siap #30",
+  "asal": "2027-01-02 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM199",
+  "date": "2027-01-06",
+  "hari": "Rabu",
+  "time": "20:00",
+  "series": "Masalah Tanah #19",
+  "asal": "2027-01-02 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM220",
+  "date": "2027-01-06",
+  "hari": "Rabu",
+  "time": "21:00",
+  "series": "Teka Bilik #15",
+  "asal": "2027-01-06 21:00",
+  "site": "Kubu Gajah 10",
+  "folder": null
+ },
+ {
+  "cwm": "CWM203",
+  "date": "2027-01-07",
+  "hari": "Khamis",
+  "time": "12:00",
+  "series": "Rumah Siap #31",
+  "asal": "2027-01-03 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM204",
+  "date": "2027-01-07",
+  "hari": "Khamis",
+  "time": "20:00",
+  "series": "Masalah Tanah #20",
+  "asal": "2027-01-03 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM225",
+  "date": "2027-01-07",
+  "hari": "Khamis",
+  "time": "21:00",
+  "series": "Teka Bilik #16",
+  "asal": "2027-01-07 21:00",
+  "site": "Jenjarom 12",
+  "folder": null
+ },
+ {
+  "cwm": "CWM208",
+  "date": "2027-01-08",
+  "hari": "Jumaat",
+  "time": "12:00",
+  "series": "Rumah Siap #32",
+  "asal": "2027-01-04 12:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM209",
+  "date": "2027-01-08",
+  "hari": "Jumaat",
+  "time": "20:00",
+  "series": "Masalah Tanah #21",
+  "asal": "2027-01-04 20:00",
+  "site": "",
+  "folder": null
+ },
+ {
+  "cwm": "CWM230",
+  "date": "2027-01-08",
+  "hari": "Jumaat",
+  "time": "21:00",
+  "series": "Teka Bilik #17",
+  "asal": "2027-01-08 21:00",
+  "site": "Beranang 7",
+  "folder": null
+ },
+ {
+  "cwm": "CWM213",
+  "date": "2027-01-09",
+  "hari": "Sabtu",
+  "time": "12:00",
+  "series": "Rumah Siap #33",
+  "asal": "2027-01-05 12:00",
+  "site": "Jalan Kebun 19",
+  "folder": null
+ },
+ {
+  "cwm": "CWM214",
+  "date": "2027-01-09",
+  "hari": "Sabtu",
+  "time": "20:00",
+  "series": "Masalah Tanah #22",
+  "asal": "2027-01-05 20:00",
+  "site": "Jalan Kebun 20",
+  "folder": null
+ },
+ {
+  "cwm": "CWM235",
+  "date": "2027-01-09",
+  "hari": "Sabtu",
+  "time": "21:00",
+  "series": "Teka Bilik #18",
+  "asal": "2027-01-09 21:00",
+  "site": "Batu Belah 1",
+  "folder": null
+ },
+ {
+  "cwm": "CWM218",
+  "date": "2027-01-10",
+  "hari": "Ahad",
+  "time": "12:00",
+  "series": "Rumah Siap #34",
+  "asal": "2027-01-06 12:00",
+  "site": "Kajang 2",
+  "folder": null
+ },
+ {
+  "cwm": "CWM219",
+  "date": "2027-01-10",
+  "hari": "Ahad",
+  "time": "20:00",
+  "series": "Masalah Tanah #23",
+  "asal": "2027-01-06 20:00",
+  "site": "Jalan Kebun 17",
+  "folder": null
+ },
+ {
+  "cwm": "CWM240",
+  "date": "2027-01-10",
+  "hari": "Ahad",
+  "time": "21:00",
+  "series": "Teka Bilik #19",
+  "asal": "2027-01-10 21:00",
+  "site": "Johan Setia 7",
+  "folder": null
+ },
+ {
+  "cwm": "CWM223",
+  "date": "2027-01-11",
+  "hari": "Isnin",
+  "time": "12:00",
+  "series": "Rumah Siap #35",
+  "asal": "2027-01-07 12:00",
+  "site": "Sabak Bernam 9",
+  "folder": null
+ },
+ {
+  "cwm": "CWM224",
+  "date": "2027-01-11",
+  "hari": "Isnin",
+  "time": "20:00",
+  "series": "Masalah Tanah #24",
+  "asal": "2027-01-07 20:00",
+  "site": "Belimbing 4",
+  "folder": null
+ },
+ {
+  "cwm": "CWM245",
+  "date": "2027-01-11",
+  "hari": "Isnin",
+  "time": "21:00",
+  "series": "Teka Bilik #20",
+  "asal": "2027-01-11 21:00",
+  "site": "Pulau Indah 15",
+  "folder": null
+ },
+ {
+  "cwm": "CWM228",
+  "date": "2027-01-12",
+  "hari": "Selasa",
+  "time": "12:00",
+  "series": "Rumah Siap #36",
+  "asal": "2027-01-08 12:00",
+  "site": "Bestari Jaya 2",
+  "folder": null
+ },
+ {
+  "cwm": "CWM229",
+  "date": "2027-01-12",
+  "hari": "Selasa",
+  "time": "20:00",
+  "series": "Masalah Tanah #25",
+  "asal": "2027-01-08 20:00",
+  "site": "Hulu Selangor",
+  "folder": null
+ },
+ {
+  "cwm": "CWM233",
+  "date": "2027-01-13",
+  "hari": "Rabu",
+  "time": "12:00",
+  "series": "Rumah Siap #37",
+  "asal": "2027-01-09 12:00",
+  "site": "Rantau Panjang 4",
+  "folder": null
+ },
+ {
+  "cwm": "CWM234",
+  "date": "2027-01-13",
+  "hari": "Rabu",
+  "time": "20:00",
+  "series": "Masalah Tanah #26",
+  "asal": "2027-01-09 20:00",
+  "site": "Johan Setia 8",
+  "folder": null
+ },
+ {
+  "cwm": "CWM238",
+  "date": "2027-01-14",
+  "hari": "Khamis",
+  "time": "12:00",
+  "series": "Rumah Siap #38",
+  "asal": "2027-01-10 12:00",
+  "site": "Pulau Indah 12",
+  "folder": null
+ },
+ {
+  "cwm": "CWM239",
+  "date": "2027-01-14",
+  "hari": "Khamis",
+  "time": "20:00",
+  "series": "Masalah Tanah #27",
+  "asal": "2027-01-10 20:00",
+  "site": "Labohan Dagang 3",
+  "folder": null
+ },
+ {
+  "cwm": "CWM243",
+  "date": "2027-01-15",
+  "hari": "Jumaat",
+  "time": "12:00",
+  "series": "Rumah Siap #39",
+  "asal": "2027-01-11 12:00",
+  "site": "Jenjarom 13",
+  "folder": null
+ },
+ {
+  "cwm": "CWM244",
+  "date": "2027-01-15",
+  "hari": "Jumaat",
+  "time": "20:00",
+  "series": "Masalah Tanah #28",
+  "asal": "2027-01-11 20:00",
+  "site": "Sg Penchala 3",
+  "folder": null
+ }
+]
