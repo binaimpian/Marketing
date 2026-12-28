@@ -74,3 +74,29 @@ Struktur:
 1. Gaji pertama saya, banyak habis untuk family. Selebihnya reward diri sendiri. Dah lama tahan 😂 / Gaji kedua baru saya mula atur.
 2. Sebab saya pernah terkena. Ada kecemasan, perlu duit banyak sekali gus. / Dari situ saya belajar: duit yang tak dirancang, cepat hilang.
 3. Sekarang setiap bulan saya bahagi macam ni: 20% kecemasan, 10% mak ayah, 20% belanja, 10% simpanan, 20% belajar skill & cari pengalaman, 20% reward diri. / Korang bahagi gaji macam mana? Komen 👇
+
+## Draf B v2 (28 Dis): nada "masih belajar", bukan "dah bagus"
+**CWM185 · 30 Dis**
+1. Umur 20-an, saya sibuk kejar dua benda: cinta dan duit. / Satu benda saya terlepas pandang. Mak ayah makin berumur.
+2. Cinta remaja tu akhirnya tinggal rasa sakit dan menyesal. Baru saya faham kenapa Allah suruh jaga batas. / Cari duit pun sama. Sibuk sangat, sampai jarang luang masa dengan keluarga.
+3. Saya belum pandai susun semua ni. Masih belajar. / Tapi satu yang saya cuba ingat: utamakan yang patut diutamakan, sebelum masa tu habis. / Korang pernah tersilap susun keutamaan? 👇
+
+**CWM195 · 1 Jan**
+1. Satu silap saya tahun 2026: senang mula, susah konsisten.
+2. Makan, jam tidur, workout. Semua saya pernah mula dengan semangat. / Sampai sekarang pun saya masih bergelut nak teruskan.
+3. Tahun 2027 saya nak cuba satu je: jangan tangguh. Nak buat, terus buat. / Tak janji sempurna. Asalkan lebih baik dari tahun lepas. / Azam 2027 korang apa? Komen 👇
+
+**CWM205 · 3 Jan**
+1. Gaji pertama saya, banyak habis untuk family. Selebihnya reward diri sendiri. Dah lama tahan 😂 / Gaji kedua baru saya mula atur.
+2. Saya juga pernah terkena kecemasan, perlu duit banyak sekali gus. / Dari situ saya belajar, duit yang tak dirancang cepat hilang.
+3. Sekarang saya cuba bahagi gaji macam ni. Bukan cara terbaik, cara yang saya tengah belajar: 20% kecemasan, 10% mak ayah, 20% belanja, 10% simpanan, 20% belajar skill & cari pengalaman, 20% reward diri. / Korang bahagi macam mana? Saya nak belajar dari korang juga 👇
+
+**5 Jan (slot CWM215)**
+1. Sebelum ni, saya rider Grab Food je.
+2. Sekarang pun saya masih belajar. / Setiap bulan saya cuba asingkan sikit duit untuk belajar skill baru dan cari pengalaman.
+3. Saya belum sampai mana-mana pun. Tapi saya nak jadi lebih baik dari semalam. / Korang tengah belajar skill apa sekarang? Bagi idea sikit 👇
+
+**7 Jan (slot CWM220)**
+1. Satu benda yang bantu confidence saya: workout dan cardio.
+2. Bila badan rasa kuat, confidence pun naik sikit. / Tapi jujur, nak konsisten tu yang susah. Saya masih belajar.
+3. Korang workout macam mana? Gym, lari, atau main bola? Share tips, saya nak belajar 👇
