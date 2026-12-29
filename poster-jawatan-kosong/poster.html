@@ -22,14 +22,14 @@
     background-size:100px 100px,100px 100px,20px 20px,20px 20px;
     -webkit-mask-image:linear-gradient(to bottom, #000 70%, transparent); }
   /* diagonal stripes */
-  .stripe-y { position:absolute; top:-40px; left:830px; width:40px; height:700px; background:var(--yellow); transform:skewX(-28deg); }
+  .stripe-y { position:absolute; top:-40px; left:520px; width:40px; height:330px; background:var(--yellow); transform:skewX(-28deg); }
   .logo-panel { position:absolute; top:0; left:0; width:430px; height:215px; background:#fff;
     clip-path:polygon(0 0, 100% 0, 78% 100%, 0 100%); }
   .logo-panel img { position:absolute; top:24px; left:44px; width:240px; }
 
-  .visual { position:absolute; right:0; top:0; width:560px; height:640px; }
+  .visual { position:absolute; right:40px; top:40px; width:440px; height:270px; z-index:2; }
   .visual img.person { position:absolute; bottom:-20px; right:0px; height:var(--ph,500px); filter:drop-shadow(-10px 10px 24px rgba(0,0,0,.35)); }
-  .visual svg { position:absolute; right:30px; top:110px; width:500px; }
+  .visual svg { width:100%; height:100%; }
 
   .head { position:absolute; left:50px; top:212px; color:#fff; z-index:3; }
   .head .kicker { font-size:36px; font-weight:800; letter-spacing:.5px; }
@@ -102,70 +102,70 @@
 const FAEDAH = ['Peluang membina kerjaya','Cuti tahunan','Cuti sakit','KWSP, PERKESO, SIP','Bonus tahunan',
   'Jamuan & trip syarikat','Elaun','Kenaikan gaji','Kereta syarikat disediakan'];
 
-const HOUSE_SVG = `
-<svg viewBox="0 0 500 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <g stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="6 6">
-    <path d="M70 400H470"/>
+const SALES_SVG = `
+<svg viewBox="0 0 460 280" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="#fff" stroke-width="5">
+    <path d="M225 72V40H250V92"/>
+    <path d="M80 150L180 62L280 150"/>
+    <path d="M100 134V265H260V134"/>
+    <rect x="160" y="195" width="40" height="70"/>
+    <rect x="118" y="160" width="32" height="28"/><rect x="210" y="160" width="32" height="28"/>
+    <path d="M40 265H300"/>
   </g>
-  <!-- dimension lines -->
-  <g stroke="#ffd400" stroke-width="2">
-    <path d="M90 430H450"/><path d="M90 420V440M450 420V440"/>
-    
+  <g stroke="rgba(255,255,255,.4)" stroke-width="2" stroke-dasharray="6 7"><path d="M20 275H440"/></g>
+  <!-- chat bubbles -->
+  <g>
+    <rect x="0" y="40" width="96" height="52" rx="16" fill="#fff"/>
+    <path d="M60 92L76 110L80 92Z" fill="#fff"/>
+    <circle cx="27" cy="66" r="6" fill="#0d2a6e"/><circle cx="48" cy="66" r="6" fill="#0d2a6e"/><circle cx="69" cy="66" r="6" fill="#0d2a6e"/>
   </g>
-  <g fill="#ffd400" font-family="Poppins" font-weight="700" font-size="16" stroke="none">
-    <text x="240" y="455">12 000</text>
-    
+  <!-- key -->
+  <g transform="translate(360 150) rotate(-28)">
+    <circle cx="0" cy="-60" r="44" fill="#ffd400" stroke="#0d2a6e" stroke-width="5"/>
+    <circle cx="0" cy="-60" r="16" fill="#1a4fc0" stroke="#0d2a6e" stroke-width="5"/>
+    <path d="M-10 -18H10V110H-10Z" fill="#ffd400" stroke="#0d2a6e" stroke-width="5"/>
+    <path d="M10 60H34V76H10M10 88H28V104H10" fill="#ffd400" stroke="#0d2a6e" stroke-width="5"/>
   </g>
-  <!-- house elevation -->
-  <g stroke="#fff" stroke-width="4">
-    <path d="M90 400V230L190 150L290 230V400"/>
-    <path d="M70 245L190 140L310 245"/>
-    <path d="M290 400V200H450V400"/>
-    <path d="M275 200H465"/>
-    <path d="M90 400H450"/>
+</svg>`;
+
+const DESIGN_SVG = `
+<svg viewBox="0 0 460 280" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="rgba(255,255,255,.4)" stroke-width="2" stroke-dasharray="6 7">
+    <path d="M60 200L190 145L330 190"/><path d="M190 145V55"/>
+  </g>
+  <g stroke="#fff" stroke-width="5">
+    <path d="M60 200L180 250L330 190"/>
+    <path d="M60 200V115M180 250V165M330 190V105"/>
+    <path d="M180 165L330 105"/>
+    <path d="M60 115L120 70L180 165"/>
+    <path d="M120 70L270 10L330 105"/>
   </g>
   <g stroke="#fff" stroke-width="3">
-    <rect x="160" y="290" width="60" height="110"/>
-    <rect x="115" y="250" width="35" height="40"/><rect x="230" y="250" width="35" height="40"/>
-    <rect x="315" y="235" width="110" height="70"/><path d="M370 235V305M315 270H425"/>
-    <rect x="315" y="325" width="110" height="75"/>
-    <path d="M330 325V400M345 325V400M360 325V400M375 325V400M390 325V400M405 325V400" stroke-width="1.5"/>
-    <circle cx="208" cy="348" r="3" fill="#fff"/>
-    <rect x="160" y="185" width="60" height="30" rx="2"/>
+    <path d="M90 185V150L120 162V197Z"/>
+    <path d="M210 238V198L235 188V228Z"/>
+    <path d="M260 186V158L300 142V170Z"/><path d="M280 150V178"/>
   </g>
-  <!-- roof hatch -->
-  <g stroke="rgba(255,255,255,.45)" stroke-width="1.5">
-    <path d="M300 200l20-20M330 200l20-20M360 200l20-20M390 200l20-20M420 200l20-20"/>
-  </g>
-  <!-- pencil -->
-  <g transform="translate(395 40) rotate(40)">
-    <rect x="0" y="0" width="22" height="150" rx="3" fill="#ffd400" stroke="#0d2a6e" stroke-width="3"/>
-    <path d="M0 150L11 180L22 150Z" fill="#f4d7a8" stroke="#0d2a6e" stroke-width="3"/>
-    <path d="M7 168L11 180L15 168Z" fill="#0d2a6e"/>
-    <rect x="0" y="-18" width="22" height="18" rx="3" fill="#ff8a8a" stroke="#0d2a6e" stroke-width="3"/>
-  </g>
-  <!-- 3D badge -->
-  <g transform="translate(200 40)">
-    <rect width="130" height="54" rx="27" fill="#ffd400"/>
-    <text x="65" y="36" text-anchor="middle" font-family="Poppins" font-weight="900" font-size="24" fill="#0d2a6e">2D &amp; 3D</text>
+  <g stroke="#ffd400" stroke-width="3"><path d="M60 225L180 275M60 218V232M180 268V282"/></g>
+  <g font-family="Poppins" font-weight="800" font-size="19" text-anchor="middle">
+    <rect x="350" y="70" width="110" height="40" rx="20" fill="#ffd400"/><text x="405" y="97" fill="#0d2a6e">REVIT</text>
+    <rect x="350" y="122" width="110" height="40" rx="20" fill="#ffd400"/><text x="405" y="149" fill="#0d2a6e">LUMION</text>
+    <rect x="350" y="174" width="110" height="40" rx="20" fill="#ffd400"/><text x="405" y="201" fill="#0d2a6e">AUTOCAD</text>
   </g>
 </svg>`;
 
 const JOBS = {
   sales: {
-    title:'EKSEKUTIF<br>JUALAN', sub:'SALES EXECUTIVE', tsize:'116px', ph:'470px',
-    salary:'BERMULA RM1800',
-    visual:'<img class="person" src="sales.png" alt="">',
+    title:'SALES<br>CONSULTANT', sub:'PERUNDING JUALAN', tsize:'118px',
+    salary:'BERMULA RM1800', visual:SALES_SVG,
     kel:['Diploma / Ijazah dalam bidang berkaitan','Tiada pengalaman atau minimum 1 tahun pengalaman jualan',
-         'Kemahiran komunikasi & persembahan yang baik','Sikap positif, bermotivasi & berorientasikan sasaran','Mempunyai lesen memandu'],
+         'Kemahiran komunikasi & persembahan yang baik','Pengetahuan asas Revit, Lumion & AutoCAD adalah kelebihan','Mempunyai lesen memandu'],
     skop:['Melayan pertanyaan & mengurus prospek pelanggan','Menerangkan pakej, pelan rumah & sebut harga',
           'Membuat susulan sehingga tempahan & tandatangan kontrak','Membantu urusan dokumen & pinjaman pelanggan',
           'Menjalankan promosi, ekspo & pemasaran media sosial'],
   },
   design: {
-    title:'PEREKA<br>RUMAH', sub:'HOUSE DESIGNER', tsize:'122px', ph:'500px',
-    salary:'BERMULA RM1800',
-    visual:'<img class="person" src="design.png" alt="">',
+    title:'PEREKA<br>RUMAH', sub:'HOUSE DESIGNER', tsize:'126px',
+    salary:'BERMULA RM1800', visual:DESIGN_SVG,
     kel:['Diploma / Ijazah Senibina, Rekabentuk Dalaman atau setaraf','Tiada pengalaman atau minimum 1 tahun pengalaman',
          'Mahir perisian Revit, Lumion & AutoCAD','Kreatif, teliti & boleh bekerja dalam pasukan','Mempunyai lesen memandu'],
     skop:['Menyediakan pelan lantai, pandangan sisi & keratan rentas','Menghasilkan rekaan 3D & render rumah untuk pelanggan',
@@ -177,7 +177,6 @@ const key = (location.hash || '#sales').slice(1);
 const j = JOBS[key];
 const p = document.getElementById('p');
 p.style.setProperty('--tsize', j.tsize);
-p.style.setProperty('--ph', j.ph);
 document.getElementById('title').innerHTML = j.title;
 document.getElementById('sub').textContent = j.sub;
 document.getElementById('salary').innerHTML = j.salary;
