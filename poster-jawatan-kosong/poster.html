@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Jawatan Kosong – Bina Impian Empire</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0d2a6e; --blue:#1543a8; --yellow:#ffd400; --ink:#0b1b3f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { width:1080px; height:1350px; overflow:hidden; font-family:'Poppins',sans-serif; background:var(--navy); }
+  .poster { position:relative; width:1080px; height:1350px; overflow:hidden;
+    background:
+      radial-gradient(circle at 80% 20%, #2b63d6 0%, transparent 55%),
+      linear-gradient(160deg, #1a4fc0 0%, #0d2a6e 70%); }
+  /* blueprint grid */
+  .grid { position:absolute; inset:0 0 auto 0; height:640px;
+    background-image:
+      linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px),
+      linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+    background-size:100px 100px,100px 100px,20px 20px,20px 20px;
+    -webkit-mask-image:linear-gradient(to bottom, #000 70%, transparent); }
+  /* diagonal stripes */
+  .stripe-y { position:absolute; top:-40px; left:560px; width:46px; height:700px; background:var(--yellow); transform:skewX(-28deg); }
+  .logo-panel { position:absolute; top:0; left:0; width:430px; height:215px; background:#fff;
+    clip-path:polygon(0 0, 100% 0, 78% 100%, 0 100%); }
+  .logo-panel img { position:absolute; top:24px; left:44px; width:240px; }
+
+  .visual { position:absolute; right:0; top:0; width:560px; height:640px; }
+  .visual img.person { position:absolute; bottom:-30px; right:10px; height:640px; filter:drop-shadow(-10px 10px 24px rgba(0,0,0,.35)); }
+  .visual svg { position:absolute; right:30px; top:110px; width:500px; }
+
+  .head { position:absolute; left:56px; top:238px; color:#fff; z-index:3; }
+  .head .kicker { font-size:38px; font-weight:800; letter-spacing:.5px; }
+  .head .bar { width:260px; height:8px; background:var(--yellow); margin:8px 0 16px; }
+  .head h1 { font-size:var(--tsize,84px); line-height:.95; font-weight:900; letter-spacing:-1px; text-shadow:0 4px 18px rgba(0,0,0,.25); }
+  .head .sub { font-size:24px; font-weight:600; color:var(--yellow); margin-top:8px; letter-spacing:2px; }
+  .salary { display:inline-block; margin:14px 0 0 -26px; background:var(--yellow); color:var(--ink);
+    font-size:44px; font-weight:900; padding:8px 56px 8px 44px; clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);
+    box-shadow:0 8px 20px rgba(0,0,0,.25); }
+  .salary small { font-size:.62em; font-weight:800; }
+
+  .boxes { position:absolute; left:40px; right:40px; top:648px; display:flex; flex-direction:column; gap:16px; z-index:4; }
+  .box { background:#fff; display:flex; align-items:center; padding:14px 22px 14px 0; box-shadow:0 6px 18px rgba(0,0,0,.25); }
+  .label { flex:0 0 240px; display:flex; justify-content:center; align-items:center; position:relative; align-self:stretch; }
+  .label span { background:var(--navy); color:var(--yellow); font-weight:900; font-size:27px; padding:10px 26px; letter-spacing:.5px;
+    clip-path:polygon(7% 0,100% 0,93% 100%,0 100%); white-space:nowrap; }
+  .label::after { content:''; position:absolute; right:0; top:4px; bottom:4px; width:4px; background:var(--navy); }
+  ul { list-style:none; padding-left:22px; color:var(--ink); font-size:21px; font-weight:600; line-height:1.45; }
+  ul li { position:relative; padding-left:24px; }
+  ul li::before { content:''; position:absolute; left:0; top:11px; width:10px; height:10px; border-radius:50%; background:var(--navy); }
+  ul.two { display:grid; grid-template-columns:1fr 1fr; column-gap:14px; font-size:20px; line-height:1.36; }
+  ul.two li::before { top:10px; }
+
+  .footer { position:absolute; left:0; right:0; bottom:0; height:130px; }
+  .footer .yl { position:absolute; left:0; bottom:0; width:610px; height:130px; background:var(--yellow); clip-path:polygon(0 0, 100% 0, 92% 100%, 0 100%); }
+  .footer .t { position:absolute; left:48px; top:14px; color:var(--navy); font-weight:900; font-size:32px; }
+  .footer .mail { position:absolute; left:48px; top:66px; color:var(--ink); font-weight:800; font-size:27px; display:flex; align-items:center; gap:14px; }
+  .footer .web { position:absolute; right:30px; top:62px; color:#fff; font-weight:700; font-size:24px; display:flex; align-items:center; gap:14px; }
+  .footer .sep { position:absolute; left:622px; top:60px; width:2px; height:52px; background:rgba(255,255,255,.7); }
+  .ico { width:34px; height:34px; }
+</style>
+</head>
+<body>
+<div class="poster" id="p">
+  <div class="grid"></div>
+  <div class="stripe-y"></div>
+  <div class="logo-panel"><img src="logo.svg" alt="Bina Impian Empire"></div>
+  <div class="visual" id="visual"></div>
+
+  <div class="head">
+    <div class="kicker">JAWATAN KOSONG!</div>
+    <div class="bar"></div>
+    <h1 id="title"></h1>
+    <div class="sub" id="sub"></div>
+    <div class="salary" id="salary"></div>
+  </div>
+
+  <div class="boxes">
+    <div class="box"><div class="label"><span>KELAYAKAN</span></div><ul id="kel"></ul></div>
+    <div class="box"><div class="label"><span>SKOP KERJA</span></div><ul id="skop"></ul></div>
+    <div class="box"><div class="label"><span>FAEDAH</span></div><ul class="two" id="faedah"></ul></div>
+  </div>
+
+  <div class="footer">
+    <div class="yl"></div>
+    <div class="t">HANTAR RESUME KE:</div>
+    <div class="mail">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#0d2a6e" stroke-width="2.2"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M3 6.5l9 6.5 9-6.5"/></svg>
+      binaimpian.1hr@gmail.com
+    </div>
+    <div class="sep"></div>
+    <div class="web">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 3 16 0 19M12 2.5c-3 3-3 16 0 19"/></svg>
+      www.binaimpianempire.com
+    </div>
+  </div>
+</div>
+
+<script>
+const FAEDAH = ['Peluang membina kerjaya','Cuti tahunan','Cuti sakit','KWSP, PERKESO, SIP','Bonus tahunan',
+  'Jamuan & trip syarikat','Elaun','Kenaikan gaji','Kereta syarikat disediakan'];
+
+const HOUSE_SVG = `
+<svg viewBox="0 0 500 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="rgba(255,255,255,.35)" stroke-width="1.5" stroke-dasharray="6 6">
+    <path d="M70 400H470"/>
+  </g>
+  <!-- dimension lines -->
+  <g stroke="#ffd400" stroke-width="2">
+    <path d="M90 430H450"/><path d="M90 420V440M450 420V440"/>
+    
+  </g>
+  <g fill="#ffd400" font-family="Poppins" font-weight="700" font-size="16" stroke="none">
+    <text x="240" y="455">12 000</text>
+    
+  </g>
+  <!-- house elevation -->
+  <g stroke="#fff" stroke-width="4">
+    <path d="M90 400V230L190 150L290 230V400"/>
+    <path d="M70 245L190 140L310 245"/>
+    <path d="M290 400V200H450V400"/>
+    <path d="M275 200H465"/>
+    <path d="M90 400H450"/>
+  </g>
+  <g stroke="#fff" stroke-width="3">
+    <rect x="160" y="290" width="60" height="110"/>
+    <rect x="115" y="250" width="35" height="40"/><rect x="230" y="250" width="35" height="40"/>
+    <rect x="315" y="235" width="110" height="70"/><path d="M370 235V305M315 270H425"/>
+    <rect x="315" y="325" width="110" height="75"/>
+    <path d="M330 325V400M345 325V400M360 325V400M375 325V400M390 325V400M405 325V400" stroke-width="1.5"/>
+    <circle cx="208" cy="348" r="3" fill="#fff"/>
+    <rect x="160" y="185" width="60" height="30" rx="2"/>
+  </g>
+  <!-- roof hatch -->
+  <g stroke="rgba(255,255,255,.45)" stroke-width="1.5">
+    <path d="M300 200l20-20M330 200l20-20M360 200l20-20M390 200l20-20M420 200l20-20"/>
+  </g>
+  <!-- pencil -->
+  <g transform="translate(395 40) rotate(40)">
+    <rect x="0" y="0" width="22" height="150" rx="3" fill="#ffd400" stroke="#0d2a6e" stroke-width="3"/>
+    <path d="M0 150L11 180L22 150Z" fill="#f4d7a8" stroke="#0d2a6e" stroke-width="3"/>
+    <path d="M7 168L11 180L15 168Z" fill="#0d2a6e"/>
+    <rect x="0" y="-18" width="22" height="18" rx="3" fill="#ff8a8a" stroke="#0d2a6e" stroke-width="3"/>
+  </g>
+  <!-- 3D badge -->
+  <g transform="translate(200 40)">
+    <rect width="130" height="54" rx="27" fill="#ffd400"/>
+    <text x="65" y="36" text-anchor="middle" font-family="Poppins" font-weight="900" font-size="24" fill="#0d2a6e">2D &amp; 3D</text>
+  </g>
+</svg>`;
+
+const JOBS = {
+  sales: {
+    title:'EKSEKUTIF<br>JUALAN', sub:'SALES EXECUTIVE', tsize:'84px',
+    salary:'BERMULA RM1800 <small>+ KOMISEN</small>', saltop:'520px',
+    visual:'<img class="person" src="sales.png" alt="">',
+    kel:['Diploma / Ijazah dalam bidang berkaitan','Tiada pengalaman atau minimum 1 tahun pengalaman jualan',
+         'Kemahiran komunikasi & persembahan yang baik','Sikap positif, bermotivasi & berorientasikan sasaran','Mempunyai lesen memandu'],
+    skop:['Melayan pertanyaan & mengurus prospek pelanggan','Menerangkan pakej, pelan rumah & sebut harga',
+          'Membuat susulan sehingga tempahan & tandatangan kontrak','Membantu urusan dokumen & pinjaman pelanggan',
+          'Menjalankan promosi, ekspo & pemasaran media sosial'],
+  },
+  design: {
+    title:'PEREKA<br>RUMAH', sub:'HOUSE DESIGNER', tsize:'96px',
+    salary:'BERMULA RM1800', saltop:'520px',
+    visual:HOUSE_SVG,
+    kel:['Diploma / Ijazah Senibina, Rekabentuk Dalaman atau setaraf','Tiada pengalaman atau minimum 1 tahun pengalaman',
+         'Mahir AutoCAD, SketchUp & perisian render 3D','Kreatif, teliti & boleh bekerja dalam pasukan','Mempunyai lesen memandu'],
+    skop:['Menyediakan pelan lantai, pandangan sisi & keratan rentas','Menghasilkan rekaan 3D & render rumah untuk pelanggan',
+          'Berbincang dengan pelanggan tentang keperluan rekaan','Menyediakan lukisan untuk kelulusan PBT & pembinaan',
+          'Menyelaras rekaan dengan pasukan tapak & sebut harga'],
+  }
+};
+const key = (location.hash || '#sales').slice(1);
+const j = JOBS[key];
+const p = document.getElementById('p');
+p.style.setProperty('--tsize', j.tsize);
+document.getElementById('title').innerHTML = j.title;
+document.getElementById('sub').textContent = j.sub;
+document.getElementById('salary').innerHTML = j.salary;
+document.getElementById('visual').innerHTML = j.visual;
+const li = a => a.map(t => `<li>${t.replace(/&/g,'&amp;')}</li>`).join('');
+document.getElementById('kel').innerHTML = li(j.kel);
+document.getElementById('skop').innerHTML = li(j.skop);
+document.getElementById('faedah').innerHTML = li(FAEDAH);
+</script>
+</body>
+</html>
