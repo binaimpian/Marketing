@@ -22,22 +22,22 @@
     background-size:100px 100px,100px 100px,20px 20px,20px 20px;
     -webkit-mask-image:linear-gradient(to bottom, #000 70%, transparent); }
   /* diagonal stripes */
-  .stripe-y { position:absolute; top:-40px; left:560px; width:46px; height:700px; background:var(--yellow); transform:skewX(-28deg); }
+  .stripe-y { position:absolute; top:-40px; left:830px; width:40px; height:700px; background:var(--yellow); transform:skewX(-28deg); }
   .logo-panel { position:absolute; top:0; left:0; width:430px; height:215px; background:#fff;
     clip-path:polygon(0 0, 100% 0, 78% 100%, 0 100%); }
   .logo-panel img { position:absolute; top:24px; left:44px; width:240px; }
 
   .visual { position:absolute; right:0; top:0; width:560px; height:640px; }
-  .visual img.person { position:absolute; bottom:-30px; right:10px; height:640px; filter:drop-shadow(-10px 10px 24px rgba(0,0,0,.35)); }
+  .visual img.person { position:absolute; bottom:-20px; right:0px; height:var(--ph,500px); filter:drop-shadow(-10px 10px 24px rgba(0,0,0,.35)); }
   .visual svg { position:absolute; right:30px; top:110px; width:500px; }
 
-  .head { position:absolute; left:56px; top:238px; color:#fff; z-index:3; }
-  .head .kicker { font-size:38px; font-weight:800; letter-spacing:.5px; }
-  .head .bar { width:260px; height:8px; background:var(--yellow); margin:8px 0 16px; }
-  .head h1 { font-size:var(--tsize,84px); line-height:.95; font-weight:900; letter-spacing:-1px; text-shadow:0 4px 18px rgba(0,0,0,.25); }
-  .head .sub { font-size:24px; font-weight:600; color:var(--yellow); margin-top:8px; letter-spacing:2px; }
-  .salary { display:inline-block; margin:14px 0 0 -26px; background:var(--yellow); color:var(--ink);
-    font-size:44px; font-weight:900; padding:8px 56px 8px 44px; clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);
+  .head { position:absolute; left:50px; top:212px; color:#fff; z-index:3; }
+  .head .kicker { font-size:36px; font-weight:800; letter-spacing:.5px; }
+  .head .bar { width:260px; height:8px; background:var(--yellow); margin:6px 0 12px; }
+  .head h1 { font-size:var(--tsize,84px); line-height:.9; font-weight:900; letter-spacing:-2px; text-shadow:0 4px 18px rgba(0,0,0,.25); }
+  .head .sub { font-size:23px; font-weight:600; color:var(--yellow); margin-top:8px; letter-spacing:2px; }
+  .salary { display:inline-block; margin:10px 0 0 -26px; background:var(--yellow); color:var(--ink);
+    font-size:42px; font-weight:900; padding:6px 56px 6px 44px; clip-path:polygon(4% 0,100% 0,96% 100%,0 100%);
     box-shadow:0 8px 20px rgba(0,0,0,.25); }
   .salary small { font-size:.62em; font-weight:800; }
 
@@ -153,8 +153,8 @@ const HOUSE_SVG = `
 
 const JOBS = {
   sales: {
-    title:'EKSEKUTIF<br>JUALAN', sub:'SALES EXECUTIVE', tsize:'84px',
-    salary:'BERMULA RM1800 <small>+ KOMISEN</small>', saltop:'520px',
+    title:'EKSEKUTIF<br>JUALAN', sub:'SALES EXECUTIVE', tsize:'116px', ph:'470px',
+    salary:'BERMULA RM1800',
     visual:'<img class="person" src="sales.png" alt="">',
     kel:['Diploma / Ijazah dalam bidang berkaitan','Tiada pengalaman atau minimum 1 tahun pengalaman jualan',
          'Kemahiran komunikasi & persembahan yang baik','Sikap positif, bermotivasi & berorientasikan sasaran','Mempunyai lesen memandu'],
@@ -163,11 +163,11 @@ const JOBS = {
           'Menjalankan promosi, ekspo & pemasaran media sosial'],
   },
   design: {
-    title:'PEREKA<br>RUMAH', sub:'HOUSE DESIGNER', tsize:'96px',
-    salary:'BERMULA RM1800', saltop:'520px',
-    visual:HOUSE_SVG,
+    title:'PEREKA<br>RUMAH', sub:'HOUSE DESIGNER', tsize:'122px', ph:'500px',
+    salary:'BERMULA RM1800',
+    visual:'<img class="person" src="design.png" alt="">',
     kel:['Diploma / Ijazah Senibina, Rekabentuk Dalaman atau setaraf','Tiada pengalaman atau minimum 1 tahun pengalaman',
-         'Mahir AutoCAD, SketchUp & perisian render 3D','Kreatif, teliti & boleh bekerja dalam pasukan','Mempunyai lesen memandu'],
+         'Mahir perisian Revit, Lumion & AutoCAD','Kreatif, teliti & boleh bekerja dalam pasukan','Mempunyai lesen memandu'],
     skop:['Menyediakan pelan lantai, pandangan sisi & keratan rentas','Menghasilkan rekaan 3D & render rumah untuk pelanggan',
           'Berbincang dengan pelanggan tentang keperluan rekaan','Menyediakan lukisan untuk kelulusan PBT & pembinaan',
           'Menyelaras rekaan dengan pasukan tapak & sebut harga'],
@@ -177,6 +177,7 @@ const key = (location.hash || '#sales').slice(1);
 const j = JOBS[key];
 const p = document.getElementById('p');
 p.style.setProperty('--tsize', j.tsize);
+p.style.setProperty('--ph', j.ph);
 document.getElementById('title').innerHTML = j.title;
 document.getElementById('sub').textContent = j.sub;
 document.getElementById('salary').innerHTML = j.salary;
