@@ -20,9 +20,10 @@ LAYOUTS = {
                      CARDS={"ukuran": (1225, 312, 495, 180), "luas": (1225, 517, 495, 188),
                             "susun": (1225, 730, 495, 225)}),
     # TikTok: elak 220 px atas, 420 px bawah (caption) dan 120 px kanan (butang)
-    "tiktok": dict(W=1080, H=1920, DIM_Y=318, NAME_Y=356, TAG=(60, 236), BGC=(540, 900),
-                   CARDS={"ukuran": (60, 1118, 430, 172), "luas": (510, 1118, 430, 172),
-                          "susun": (60, 1308, 880, 192)}),
+    # blok kandungan 250-1670 = berpusat menegak pada y 960, mendatar pada x 540
+    "tiktok": dict(W=1080, H=1920, DIM_Y=392, NAME_Y=424, TAG=("center", 250), TAG_SIZE=34, BGC=(540, 960),
+                   CARDS={"ukuran": (100, 1318, 430, 160), "luas": (550, 1318, 430, 160),
+                          "susun": (100, 1496, 880, 174)}),
 }
 LY = LAYOUTS[C.get("FORMAT", "landskap")]
 W, H = LY["W"], LY["H"]
@@ -260,7 +261,7 @@ class Floor:
         # nama aras
         if s.name_chip is not None:
             na = eo((u - 0.3) / 0.35)
-            paste(img, s.name_chip, (L, LY['NAME_Y']), na)
+            paste(img, s.name_chip, ((L + R) / 2 - s.name_chip.width / 2 if C.get('FORMAT') == 'tiktok' else L, LY['NAME_Y']), na)
         # garis dimensi
         tw, th = (1.4, 2.2) if intro else (0.7, 1.0)
         dt = eo((u - tw) / 0.45)
@@ -313,15 +314,18 @@ CARD_IMG = {k: card_img(CARDS[k][2], CARDS[k][3], lb) for k, lb in
 def cy_(key, v):  # kedudukan menegak isi kad, diskala ikut tinggi kad
     return CARDS[key][1] + v * CARDS[key][3] / H0[key]
 
-def tag_img():
-    f = F(800, 21)
-    w = int(f.getlength("PELAN LANTAI")) + 40
-    im = rgba(w + 20 + int(f.getlength(LOKASI)) + 10, 40); d = ImageDraw.Draw(im)
-    d.rounded_rectangle([0, 2, w, 37], 18, fill=GOLD)
-    d.text((w / 2, 20), "PELAN LANTAI", font=f, fill=NAVY_TXT, anchor="mm")
-    d.text((w + 16, 20), LOKASI, font=f, fill=(235, 240, 255), anchor="lm")
+def tag_img(fs=21):
+    k = fs / 21
+    f = F(800, fs)
+    w = int(f.getlength("PELAN LANTAI") + 40 * k)
+    hh = int(40 * k)
+    im = rgba(int(w + 26 * k + f.getlength(LOKASI) + 4), hh); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 2 * k, w, hh - 3 * k], int(18 * k), fill=GOLD)
+    d.text((w / 2, hh / 2), "PELAN LANTAI", font=f, fill=NAVY_TXT, anchor="mm")
+    d.text((w + 16 * k, hh / 2), LOKASI, font=f, fill=(235, 240, 255), anchor="lm")
     return im
-TAG = tag_img()
+TAG = tag_img(LY.get("TAG_SIZE", 21))
+TAG_X = (W - TAG.width) / 2 if LY["TAG"][0] == "center" else LY["TAG"][0]
 
 _bs = 96
 while True:  # saiz nombor ukuran supaya muat dalam kad
@@ -368,7 +372,7 @@ def frame(i):
 
     # --- tag
     ta = eo((t - 0.3) / 0.35)
-    paste(img, TAG, (LY['TAG'][0] - 20 * (1 - ta), LY['TAG'][1]), ta)
+    paste(img, TAG, (TAG_X - 20 * (1 - ta), LY['TAG'][1]), ta)
 
     def card(key, t0):
         a = eo((t - t0) / 0.3)
@@ -412,12 +416,13 @@ def frame(i):
             cnt = sum(1 for tr in times if t >= tr)
             if cnt:
                 bc = GROUP_COL[gc][1]
-                ni = num_img(str(cnt), 110, bc); cx = PX + colw * (gi + 0.5)
+                nsz = 110 if sc >= 0.95 else int(110 * sc * 1.1)
+                ni = num_img(str(cnt), nsz, bc); cx = PX + colw * (gi + 0.5)
                 tl = max(tr for tr in times if t >= tr)     # pop setiap kali nombor naik
                 a0 = (t - tl) / 0.25
-                paste(img, ni, (cx - ni.width / 2, y + 55 * sc - (1 - sc) * 20), 1, back(a0) if a0 < 1 else 1)
+                paste(img, ni, (cx - ni.width / 2, y + (55 if sc >= 0.95 else 54)), 1, back(a0) if a0 < 1 else 1)
                 li = GROUP_LBL[gi]
-                paste(img, li, (cx - li.width / 2, y + 172 * sc + (1 - sc) * 8), eo((t - times[0]) / 0.25))
+                paste(img, li, (cx - li.width / 2, y + (172 if sc >= 0.95 else ch - 40)), eo((t - times[0]) / 0.25))
 
     # --- pudar ke gelap di hujung
     fo = eio((t - (DUR - 0.55)) / 0.5)

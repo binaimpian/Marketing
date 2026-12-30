@@ -3,7 +3,7 @@ import os
 exec(open(os.path.join(os.path.dirname(__file__), "sg_manggis_3.py")).read())
 FORMAT = "tiktok"
 OUT = "video-pelan-sg-manggis-3-tiktok.mp4"
-FIT = (60, 410, 800, 680)        # plan di tengah atas; kad di bawahnya
+FIT = (90, 452, 900, 838)        # pelan berpusat di x=540; kad di bawahnya
 FIT_H_UNITS = 35
-DIM_GAP = 70
-LABEL_SCALE = 0.8
+DIM_GAP = 60
+LABEL_SCALE = 1.0

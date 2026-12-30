@@ -17,7 +17,7 @@ Edit fail rumah, kemudian:
 python3 render_pelan.py rumah/sg_manggis_3.py
 ```
 
-Versi TikTok (1080×1920): letak `FORMAT = "tiktok"` dalam fail rumah, contoh `rumah/sg_manggis_3_tiktok.py`. Teks dijauhkan dari zon butang & caption TikTok (220 px atas, 420 px bawah, 120 px kanan).
+Versi TikTok (1080×1920): letak `FORMAT = "tiktok"` dalam fail rumah, contoh `rumah/sg_manggis_3_tiktok.py`. Kandungan berpusat di tengah frame (x 540, y 960) dan dijauhkan dari bahagian paling atas TikTok.
 
 Rumah dua aras: guna `FLOORS` + `SWITCH` (masa tukar aras) dan `DUR`, contoh `rumah/bangi_5.py`. Audio template dipanjangkan sendiri bila `DUR` lebih 9.8 s.
 
