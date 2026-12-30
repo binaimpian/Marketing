@@ -9,11 +9,23 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-W, H, FPS = 1920, 1080, 30
+FPS = 30
 SS = 2  # supersample untuk lapisan statik
 AUDIO = os.path.join(HERE, "template-audio.m4a")  # audio dari video contoh (9.8 s)
 
 C = runpy.run_path(sys.argv[1])
+# susun atur skrin: "landskap" 1920x1080 (asal) atau "tiktok" 1080x1920
+LAYOUTS = {
+    "landskap": dict(W=1920, H=1080, DIM_Y=68, NAME_Y=112, TAG=(1245, 258), BGC=(1100, 600),
+                     CARDS={"ukuran": (1225, 312, 495, 180), "luas": (1225, 517, 495, 188),
+                            "susun": (1225, 730, 495, 225)}),
+    # TikTok: elak 220 px atas, 420 px bawah (caption) dan 120 px kanan (butang)
+    "tiktok": dict(W=1080, H=1920, DIM_Y=318, NAME_Y=356, TAG=(60, 236), BGC=(540, 900),
+                   CARDS={"ukuran": (60, 1118, 430, 172), "luas": (510, 1118, 430, 172),
+                          "susun": (60, 1308, 880, 192)}),
+}
+LY = LAYOUTS[C.get("FORMAT", "landskap")]
+W, H = LY["W"], LY["H"]
 LOKASI, LEBAR, PANJANG, KELUASAN = C["LOKASI"], C["LEBAR"], C["PANJANG"], C["KELUASAN"]
 DUR = C.get("DUR", 9.8)
 
@@ -111,7 +123,7 @@ def chip(text, vertical=False, size=36, h=48, fill=GOLD, col=NAVY_TXT):
 
 def background():
     y, x = np.mgrid[0:H, 0:W]
-    d = np.sqrt(((x - 1100) / 1300) ** 2 + ((y - 600) / 900) ** 2).clip(0, 1)[..., None]
+    d = np.sqrt(((x - LY['BGC'][0]) / (W * 0.68)) ** 2 + ((y - LY['BGC'][1]) / (H * 0.83)) ** 2).clip(0, 1)[..., None]
     arr = np.array(BG1) * (1 - d) + np.array(BG2) * d
     im = Image.fromarray(arr.astype(np.uint8))
     g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
@@ -148,8 +160,11 @@ class Floor:
         s.rooms = []  # (group idx, mask, num, label, badge)
         for gi, box, n, name in d.get("ROOMS", []):
             rc, bc, tc = GROUP_COL[GROUPS_DEF[gi][1]]
+            b = badge(n, bc, tc)
+            k = d.get("LABEL_SCALE", 1.0)
+            if k != 1.0: b = b.resize((int(52 * k), int(52 * k)), Image.LANCZOS)
             s.rooms.append([gi, s.mask_polys([[(box[0], box[1]), (box[2], box[1]), (box[2], box[3]), (box[0], box[3])]]),
-                            n, name, badge(n, bc, tc), 0.0])
+                            n, name, b, 0.0])
         s.chip_w = chip(d.get("DIM_W", f"{LEBAR} KAKI"))
         s.chip_h = chip(d.get("DIM_H", f"{PANJANG} KAKI"), True)
         s.name_chip = chip(s.name, size=22, h=36, fill=(255, 255, 255), col=NAVY_TXT) if s.name else None
@@ -203,9 +218,9 @@ class Floor:
     def text_layer(s):
         im = mk(); d = ImageDraw.Draw(im)
         for name, (x, y) in s.d["LABELS"].items():
-            fs = s.d.get("LABEL_SIZE", {}).get(name, 22 if "\n" in name else 25)
+            fs = s.d.get("LABEL_SIZE", {}).get(name, 22 if "\n" in name else 25) * s.d.get("LABEL_SCALE", 1.0)
             txt = name.split("#")[0]  # '#' untuk bezakan label sama
-            d.multiline_text(s.sP(x, y), txt, font=F(800, fs * SS), fill=(255, 255, 255), anchor="mm",
+            d.multiline_text(s.sP(x, y), txt, font=F(800, int(fs * SS)), fill=(255, 255, 255), anchor="mm",
                              align="center", spacing=2 * SS)
         return np.array(down(im)).astype(np.float32)
 
@@ -238,17 +253,19 @@ class Floor:
             a = (t - tr) / 0.25
             if a > 0:
                 x, y = s.P(*s.d["LABELS"][name])
+                k = s.d.get("LABEL_SCALE", 1.0)
                 dx, dy = s.d.get("BADGE_OFFSET", {}).get(name, (0, -82 if "\n" in name else -72))
-                paste(img, bimg, (x - 26 + dx, y + dy), eo(a), back(a))
+                bw = bimg.width
+                paste(img, bimg, (x - bw / 2 + dx * k, y + dy * k - (52 - bw) * 0.5 * (dy < -40)), eo(a), back(a))
         # nama aras
         if s.name_chip is not None:
             na = eo((u - 0.3) / 0.35)
-            paste(img, s.name_chip, (L, 112), na)
+            paste(img, s.name_chip, (L, LY['NAME_Y']), na)
         # garis dimensi
         tw, th = (1.4, 2.2) if intro else (0.7, 1.0)
         dt = eo((u - tw) / 0.45)
         if dt > 0:
-            cx, yy = (L + R) / 2, 68
+            cx, yy = (L + R) / 2, LY['DIM_Y']
             hw = (R - L) / 2 * dt
             draw_line(img, (cx - hw, yy), (cx + hw, yy), 3, GOLD)
             if dt > 0.95:
@@ -282,17 +299,19 @@ for fi, fl in enumerate(FLOORS):
 ALL_ROOMS = [(r[0], r[5]) for fl in FLOORS for r in fl.rooms]
 
 # ---------------- ELEMEN PANEL KANAN ----------------
-PX = 1225; PW = 495
-CARDS = {"ukuran": (312, 180), "luas": (517, 188), "susun": (730, 225)}
+CARDS = LY["CARDS"]
+H0 = {"ukuran": 180, "luas": 188, "susun": 225}   # tinggi kad asal (rujukan kedudukan isi)
 
-def card_img(h, label):
-    im = rgba(PW * SS, h * SS); d = ImageDraw.Draw(im)
-    d.rounded_rectangle([2, 2, PW * SS - 3, h * SS - 3], 22 * SS, fill=CARD_FILL + (235,), outline=CARD_BORDER, width=3 * SS)
+def card_img(w, h, label):
+    im = rgba(w * SS, h * SS); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([2, 2, w * SS - 3, h * SS - 3], 22 * SS, fill=CARD_FILL + (235,), outline=CARD_BORDER, width=3 * SS)
     d.rounded_rectangle([24 * SS, 22 * SS, 29 * SS, 44 * SS], 3 * SS, fill=GOLD)
     d.text((40 * SS, 33 * SS), label, font=F(700, 21 * SS), fill=SUB, anchor="lm")
-    return im.resize((PW, h), Image.LANCZOS)
-CARD_IMG = {"ukuran": card_img(180, "UKURAN RUMAH"), "luas": card_img(188, "KELUASAN"),
-            "susun": card_img(225, "SUSUN ATUR")}
+    return im.resize((w, h), Image.LANCZOS)
+CARD_IMG = {k: card_img(CARDS[k][2], CARDS[k][3], lb) for k, lb in
+            (("ukuran", "UKURAN RUMAH"), ("luas", "KELUASAN"), ("susun", "SUSUN ATUR"))}
+def cy_(key, v):  # kedudukan menegak isi kad, diskala ikut tinggi kad
+    return CARDS[key][1] + v * CARDS[key][3] / H0[key]
 
 def tag_img():
     f = F(800, 21)
@@ -304,8 +323,13 @@ def tag_img():
     return im
 TAG = tag_img()
 
-BIG = F(900, 96)
-N_L, N_X, N_P = text_img(f"{LEBAR}'", BIG, GOLD), text_img("×", F(900, 84), (255, 255, 255)), text_img(f"{PANJANG}'", BIG, GOLD)
+_bs = 96
+while True:  # saiz nombor ukuran supaya muat dalam kad
+    N_L, N_X, N_P = (text_img(f"{LEBAR}'", F(900, _bs), GOLD), text_img("×", F(900, int(_bs * 0.875)), (255, 255, 255)),
+                     text_img(f"{PANJANG}'", F(900, _bs), GOLD))
+    _gap = int(_bs * 0.3)
+    if N_L.width + N_X.width + N_P.width + 2 * _gap <= CARDS["ukuran"][2] - 66 or _bs <= 50: break
+    _bs -= 2
 SUBTXT = text_img(C.get("SUBTXT", "lebar × panjang (kaki)"), F(600, 23), SUB)
 KPS = text_img("kaki", F(800, 38), (225, 232, 255)), text_img("persegi", F(800, 38), (225, 232, 255))
 GROUP_LBL = [text_img(g[0], F(800, 25 if len(GROUPS_DEF) < 3 else 21), (225, 232, 255)) for g in GROUPS_DEF]
@@ -315,7 +339,7 @@ def num_img(s, size, col):
     if k not in _num_cache: _num_cache[k] = text_img(s, F(900, size), col)
     return _num_cache[k]
 LUAS_FS = 118
-while LUAS_FS > 60 and num_img(f"{KELUASAN:,}", LUAS_FS, GOLD).width + 22 + KPS[1].width > PW - 60:
+while LUAS_FS > 60 and num_img(f"{KELUASAN:,}", LUAS_FS, GOLD).width + 22 + KPS[1].width > CARDS["luas"][2] - 60:
     LUAS_FS -= 2
 
 # ---------------- FRAME ----------------
@@ -344,39 +368,46 @@ def frame(i):
 
     # --- tag
     ta = eo((t - 0.3) / 0.35)
-    paste(img, TAG, (1245 - 20 * (1 - ta), 258), ta)
+    paste(img, TAG, (LY['TAG'][0] - 20 * (1 - ta), LY['TAG'][1]), ta)
 
     def card(key, t0):
         a = eo((t - t0) / 0.3)
-        y, h = CARDS[key]
-        paste(img, CARD_IMG[key], (PX, y + 14 * (1 - a)), a)
+        x, y, w, h = CARDS[key]
+        paste(img, CARD_IMG[key], (x, y + 14 * (1 - a)), a)
         return a
     # --- kad ukuran
     if card("ukuran", 1.35) > 0:
-        y = CARDS["ukuran"][0]
-        for im, x, t0 in ((N_L, 1258, 1.6), (N_X, 1430, 2.0), (N_P, 1505, 2.4)):
+        x0 = CARDS["ukuran"][0] + 33
+        xs = (x0, x0 + N_L.width + _gap, x0 + N_L.width + N_X.width + 2 * _gap)
+        for im, x, t0 in ((N_L, xs[0], 1.6), (N_X, xs[1], 2.0), (N_P, xs[2], 2.4)):
             a = (t - t0) / 0.22
-            if a > 0: paste(img, im, (x, y + 52 + (8 if im is N_X else 0)), eo(a), back(a))
-        paste(img, SUBTXT, (1256, y + 140), eo((t - 2.75) / 0.3))
+            if a > 0:
+                yy = cy_("ukuran", 52) + (96 - _bs) * 0.5 + ((N_L.height - N_X.height) / 2 if im is N_X else 0)
+                paste(img, im, (x, yy), eo(a), back(a))
+        paste(img, SUBTXT, (x0 - 2, cy_("ukuran", 140)), eo((t - 2.75) / 0.3))
     # --- kad keluasan
     if card("luas", 3.0) > 0:
-        y = CARDS["luas"][0]
+        x0 = CARDS["luas"][0] + 31
         n = int(round(KELUASAN * eo((t - 3.1) / 1.3)))
         ni = num_img(f"{n:,}", LUAS_FS, GOLD)
-        paste(img, ni, (1256, y + 52 + (118 - LUAS_FS) * 0.6))
+        nf = num_img(f"{KELUASAN:,}", LUAS_FS, GOLD)
+        ny = cy_("luas", 52) + (118 - LUAS_FS) * 0.6 * CARDS["luas"][3] / 188
+        paste(img, ni, (x0, ny))
         ka = eo((t - 4.3) / 0.3)
         if ka > 0:
-            fx = 1256 + num_img(f"{KELUASAN:,}", LUAS_FS, GOLD).width + 22
-            paste(img, KPS[0], (fx, y + 70 - 6 * (1 - ka)), ka)
-            paste(img, KPS[1], (fx, y + 112 - 6 * (1 - ka)), ka)
+            fx = x0 + nf.width + 22
+            ky = ny + nf.height / 2 - (KPS[0].height + KPS[1].height + 4) / 2
+            paste(img, KPS[0], (fx, ky - 6 * (1 - ka)), ka)
+            paste(img, KPS[1], (fx, ky + KPS[0].height + 4 - 6 * (1 - ka)), ka)
     # --- kad susun atur
     if card("susun", 5.0) > 0:
-        y = CARDS["susun"][0]
+        PX, y, PW, ch = CARDS["susun"]
+        sc = ch / 225
         dv = eo((t - 5.2) / 0.3)
         ng = len(GROUPS_DEF); colw = PW / ng
         for gi, (gl, gc) in enumerate(GROUPS_DEF):
             if gi and dv > 0:
-                draw_line(img, (PX + colw * gi, y + 40), (PX + colw * gi, y + 40 + 165 * dv), 2, (60, 90, 190))
+                draw_line(img, (PX + colw * gi, y + 40 * sc), (PX + colw * gi, y + (40 + 165 * dv) * sc), 2, (60, 90, 190))
             times = sorted(tr for g, tr in ALL_ROOMS if g == gi)
             cnt = sum(1 for tr in times if t >= tr)
             if cnt:
@@ -384,9 +415,9 @@ def frame(i):
                 ni = num_img(str(cnt), 110, bc); cx = PX + colw * (gi + 0.5)
                 tl = max(tr for tr in times if t >= tr)     # pop setiap kali nombor naik
                 a0 = (t - tl) / 0.25
-                paste(img, ni, (cx - ni.width / 2, y + 55), 1, back(a0) if a0 < 1 else 1)
+                paste(img, ni, (cx - ni.width / 2, y + 55 * sc - (1 - sc) * 20), 1, back(a0) if a0 < 1 else 1)
                 li = GROUP_LBL[gi]
-                paste(img, li, (cx - li.width / 2, y + 172), eo((t - times[0]) / 0.25))
+                paste(img, li, (cx - li.width / 2, y + 172 * sc + (1 - sc) * 8), eo((t - times[0]) / 0.25))
 
     # --- pudar ke gelap di hujung
     fo = eio((t - (DUR - 0.55)) / 0.5)

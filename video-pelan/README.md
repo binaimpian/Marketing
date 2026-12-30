@@ -6,6 +6,7 @@ Video animasi pelan lantai 1920×1080 (9.8 saat, atau ikut `DUR` dalam fail ruma
 |---|---|
 | `video-pelan-slim-river.mp4` | Slim River: 35' × 37', 1,075 kps, 3 bilik tidur, 2 bilik air |
 | `video-pelan-sg-manggis-3.mp4` | Sg. Manggis 3: 20' × 30', 560 kps, 1 bilik tidur, 1 bilik air, surau |
+| `video-pelan-sg-manggis-3-tiktok.mp4` | Sg. Manggis 3 versi TikTok (1080×1920) |
 | `video-pelan-bangi-5.mp4` | Bangi 5 (dua aras, 12 s): 42' × 43', 1,571 kps, 5 bilik tidur, 3 bilik air |
 
 ## Cara buat semula / tukar data
@@ -15,6 +16,8 @@ Edit fail rumah, kemudian:
 ```bash
 python3 render_pelan.py rumah/sg_manggis_3.py
 ```
+
+Versi TikTok (1080×1920): letak `FORMAT = "tiktok"` dalam fail rumah, contoh `rumah/sg_manggis_3_tiktok.py`. Teks dijauhkan dari zon butang & caption TikTok (220 px atas, 420 px bawah, 120 px kanan).
 
 Rumah dua aras: guna `FLOORS` + `SWITCH` (masa tukar aras) dan `DUR`, contoh `rumah/bangi_5.py`. Audio template dipanjangkan sendiri bila `DUR` lebih 9.8 s.
 
