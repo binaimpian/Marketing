@@ -42,6 +42,7 @@ Kalau tiada harga +5% untuk site tu, tanya Meor dulu sebelum balas.
 ## 9. Cara bayaran / loan
 - Bayaran boleh lump sum, atau ikut progress pembinaan. Personal loan pun boleh 😊 Detail lanjut, contact kami melalui link di bio.
   (Disahkan Meor 9 Dis: lump sum pun boleh, jangan tulis "bukan sekali gus".)
+  (Disahkan Meor 30 Dis: kita TAK ambil loan LPPSA. Kalau orang tanya LPPSA, beritahu dengan sopan dan tawarkan lump sum / ikut progress / personal loan.)
 
 ## 10. Tanya soalan teknikal (tak pasti jawapan)
 - Soalan bagus! Saya semak dengan team dulu, nanti saya balas balik ya 🤍
